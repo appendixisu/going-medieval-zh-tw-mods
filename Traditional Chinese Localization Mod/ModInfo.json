@@ -1,0 +1,11 @@
+{
+    "id": "bluetail.traditional_chinese_localization_mod",
+    "name": "Traditional Chinese Localization Mod",
+    "description": "Traditional Chinese Localization Mod (Taiwanese usage)",
+    "author": "BlueTail",
+    "modVersion": "1.0",
+    "gameVersion": "1.1.12",
+    "tags": [
+        "Localization"
+    ]
+}

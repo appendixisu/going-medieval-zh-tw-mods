@@ -1,0 +1,11 @@
+{
+    "id": "bluetail.animal_people_village_name_traditionalChinese",
+    "name": "Traditional Chinese Naming of Animals, People, and Villages",
+    "description": "To be used with the TraditionalChinese Localization mod. A localization naming expansion for Traditional Chinese players. Features over 1,400 sets of pet, character, and village names with Taiwanese cultural and medieval fantasy elements.",
+    "author": "BlueTail",
+    "modVersion": "0.1",
+    "gameVersion": "1.0.52",
+    "tags": [
+        "General"
+    ]
+}

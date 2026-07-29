@@ -1,0 +1,11 @@
+# Ignore everything in root by default
+/*
+
+# Whitelist .gitignore and README.md
+!.gitignore
+!README.md
+
+# Whitelist the 3 specific mod directories
+!/English Localization Mod/
+!/Traditional Chinese Localization Mod/
+!/Traditional Chinese Naming of Animals People and Villages Mod/
