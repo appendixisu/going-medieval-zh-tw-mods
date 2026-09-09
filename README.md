@@ -1,7 +1,7 @@
 # 🏰 Going Medieval 繁體中文模組集合 (Traditional Chinese Mods)
 
-![Game Version](https://img.shields.io/badge/Game%20Version-1.1.12-blue.svg)
-![Mod Version](https://img.shields.io/badge/Mod%20Version-1.0-brightgreen.svg)
+![Game Version](https://img.shields.io/badge/Game%20Version-1.1.19-blue.svg)
+![Mod Version](https://img.shields.io/badge/Mod%20Version-1.1-brightgreen.svg)
 ![Language](https://img.shields.io/badge/Language-繁體中文%20%28zh--TW%29-orange.svg)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey.svg)
 
@@ -12,8 +12,8 @@
 ## 📦 模組內容說明
 
 ### 1. 🇹🇼 Traditional Chinese Localization Mod (繁體中文在地化模組)
-* **相容遊戲版本**：`v1.1.12`
-* **模組版本**：`1.0`
+* **相容遊戲版本**：`v1.1.19`
+* **模組版本**：`1.1`
 * **特色說明**：
   - 完整修復與優化繁體中文翻譯，符合台灣玩家習慣用語與語感。
   - 100% 同步官方最新英文語系檔（共 8,650 筆本地化條目），保持行號與鍵值 1 對 1 對齊。

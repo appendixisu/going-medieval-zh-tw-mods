@@ -1,4 +1,4 @@
-﻿Key,Type,Desc,TraditionalChinese
+Key,Type,Desc,TraditionalChinese
 AllLayers_apply_order,Text,,所有圖層
 All_apply_order,Text,,套用至全部
 Awful,Text,,糟糕
@@ -3286,7 +3286,7 @@ effector_name_ChurlNegativeMoodEnter,Text,,令人不快的存在
 effector_name_Cold,Text,,寒冷
 effector_name_ColdPositivePerkEffector,Text,,寒冷（耐寒特性）
 effector_name_ComfortableExtremely,Text,,非常舒適
-effector_name_ComfortableLow,Text,,極度不適
+effector_name_ComfortableLow,Text,,非常不舒服
 effector_name_ComfortableMedium,Text,,不舒服
 effector_name_ComfortableVery,Text,,舒適
 effector_name_ConLoseMotor,Text,,部分運動能力喪失
@@ -3414,7 +3414,7 @@ effector_name_InPaganChapelMoodPlusMediocre,Text,,踏入橡木信徒的神殿（
 effector_name_InPaganChapelMoodPlusSlightlyImpressive,Text,,踏入橡木信徒的神殿（上等）
 effector_name_InPaganChapelMoodPlusSomewhatImpressive,Text,,踏入橡木信徒的神殿（豪華）
 effector_name_InPaganChapelMoodPlusVeryImpressive,Text,,踏入橡木信徒的神殿（奢華）
-effector_name_InSmallRoom,Text,,牆壁正在逼近
+effector_name_InSmallRoom,Text,,空間狹窄令人窒息
 effector_name_InSpaciousRoom,Text,,多麼寬敞的房間
 effector_name_In_water,Text,,在水中
 effector_name_IndustriousWorkSpeedForAll,Text,,激勵人心的存在
@@ -4271,7 +4271,7 @@ forest_bandit_heavy_hard,Text,,兇殘暴徒
 forest_bandit_heavy_medium,Text,,殘暴暴徒
 forest_bandit_heavy_very_hard,Text,,惡魔暴徒
 forest_bandits_center,Text,,無固定據點
-forest_bandits_info,Text,,他們潛行於古老橡林間，以野味、蕁麻與根莖維生。對許多罪犯而言，林中生活早已成自然圍著營火談天、講述「赫恩」與「狂獵」的傳說，並策畫下一場掠襲。
+forest_bandits_info,Text,,他們潛行於古老橡林間，以野味、蕁麻與根莖維生。對許多罪犯而言，林中生活早已成自然圍著營火談天、講述「赫恩」與「狂獵」的傳說，並策劃下一場襲擊。
 forest_bandits_name,Text,,森林盜匪
 fractured_arm_name,Text,,手臂扭傷
 fractured_leg_name,Text,,腿部扭傷
@@ -4340,16 +4340,16 @@ game_event_type_animalRaid,Text,,毀滅性野生動物
 game_event_type_attack,Text,,攻擊
 game_event_type_end,Text,,故事的終章
 game_event_type_end_game,Text,,恭喜！
-game_event_type_enviroment,Text,,環境事件
+game_event_type_enviroment,Text,,天候
 game_event_type_final,Text,,最後一步
 game_event_type_grand_objective,Text,,宏偉目標
 game_event_type_influence,Text,,區域影響力
 game_event_type_new_worker,Text,,新拓民
-game_event_type_nuisance,Text,,干擾事件
+game_event_type_nuisance,Text,,滋擾
 game_event_type_player_triggered,Text,,<village_name> 事件
-game_event_type_raid,Text,,掠襲
+game_event_type_raid,Text,,襲擊
 game_event_type_season_start,Text,,新季節
-game_event_type_shakedown,Text,,勒索事件
+game_event_type_shakedown,Text,,勒索
 game_event_type_visitor,Text,,友善訪客
 game_files_not_accessible_warning,Text,,Going Medieval 無法存取部分遊戲檔案。這通常是因防毒或安全軟體（例如 Windows Defender 的受控資料夾存取）阻止讀取所致。\n\n請將 Going Medieval 加入防毒或安全軟體的例外清單後重新啟動遊戲。若問題仍未解決，請聯絡 support@foxyvoxel.io。
 game_fox_event,Text,,狐狸
@@ -4362,7 +4362,7 @@ game_mode_builder_narrative_2_single,Text,,<name> 深知 [他/她] 想建造一�
 game_mode_builder_narrative_3,Text,,<random_villager> 打量著這群半餓不死的同伴，直言不諱：『我們現在的狀態，可打不了仗。』眾人還想辯解時，[他/她] 接著說：『那不如專心建造吧？打造屬於我們的家，一個能抵禦風霜的庇護所。』 [他/她] 心想：『何必主動尋仇，不如打造溫暖的爐邊。』
 game_mode_builder_narrative_3_single,Text,,<name> 看著自己瘦弱的身軀，不得不承認：『我現在這副樣子，可打不了仗。』權衡片刻， [他/她] 下定決心：『不如專注於建設吧？打造一個屬於我的家，一個能抵禦風霜的避風港。』 [他/她] 心想：『何必尋戰，不如打造一處溫馨的爐邊。』
 game_mode_builder_title,Text,,<style=DefaultBlue>和平模式</style>
-game_mode_standard_info,Text,,你的聚落將面臨敵人掠襲與自然事件。掠襲會定期發生，難度會隨遊戲進度逐漸提升。
+game_mode_standard_info,Text,,你的聚落將面臨敵軍襲擊與環境事件。襲擊會定期發生，難度會隨遊戲進度逐漸提升。
 game_mode_standard_narrative_1,Text,,這片土地仍待重建。四方的居民都懷抱希望，盼能將過去幾年的恐怖留在歷史之中。戰爭、乾旱、疾病與飢餓或許仍將到來但又如何？『生活還得繼續。』<random_villager> 說道，『我們也必須繼續。』
 game_mode_standard_narrative_1_single,Text,,這片土地仍待重建。四方的居民都懷抱希望，盼能將過去幾年的恐怖留在歷史之中。戰爭、乾旱、疾病與飢餓或許仍將到來但又如何？『生活還得繼續。』<name> 在心中低語，『我也必須繼續。』
 game_mode_standard_narrative_2,Text,,<random_villager> 滿懷信心地說：『我們一定能成功！我們要奪回土地、建立家園、並守護它！』許多人曾嘗試，有人倒下於盜匪之手，有人敗於旱災。然而，也有不少人成功了。『相信吧我們的聚落會屹立百年，子孫仍會在此生活。』
@@ -4370,7 +4370,7 @@ game_mode_standard_narrative_2_single,Text,,<name> 滿懷信心地說：『我�
 game_mode_standard_narrative_3,Text,,<distant_toponym> 的鐵匠說，有難民從被洗劫的村落逃出；而 <origin> 的牧師卻說，他為更多健康嬰兒施洗，並收到了拓民送來的豐收穀物。<random_villager> 認為命運多變無常。『無論風險如何，我們都得向前。』 [他/她] 聳了聳肩，『不入虎穴，焉得虎子。』
 game_mode_standard_narrative_3_single,Text,,<distant_toponym> 的鐵匠說，有難民從被洗劫的村落逃出；而 <origin> 的牧師卻說，他為更多健康嬰兒施洗，並收到了拓民送來的豐收穀物。<name> 認為命運多變無常。『無論風險如何，我都得向前。』 [他/她] 聳聳肩，『不入虎穴，焉得虎子。』
 game_mode_standard_title,Text,,<style=DefaultYellow>標準模式</style>
-game_mode_survival_info,Text,,此模式下敵人掠襲頻繁，且難度會隨時間提升。
+game_mode_survival_info,Text,,此模式下敵軍襲擊相當頻繁，且難度會隨時間提升。
 game_mode_survival_narrative_1,Text,,有些冒險者唯有在挑戰與危險中才能感到活著。面對接連襲來的敵軍，為了守護土地、收成與拓民這條路不是人人都能走的。『我們難道不是立誓走上戰士之道嗎？』<random_villager> 問道，眾人圍著微弱的營火，遠離故土。
 game_mode_survival_narrative_1_single,Text,,有些冒險者唯有在挑戰與危險中才能感到活著。為了守護土地、收成與村民而戰，並非人人能做到。『我不就是立誓走上戰士之道的人嗎？』<name> 獨自坐在微弱的營火旁，如此思索，遠離一切熟悉的事物。
 game_mode_survival_narrative_2,Text,, [他/她] 雙腿穩立，對眾人說：『我們都戰過這些傷疤便是證明。』旅人們齊聲點頭。在這瘟疫肆虐的年代，每個人都比自己想像的更堅強。<random_villager> 壓低聲音說：『沒有人能奪走我們的堡壘。我們將建造它，並誓死守護。』接著 [他/她] 咆哮道：『讓魔鬼來試試吧！』
@@ -4402,7 +4402,7 @@ gameplay_tips_farming_info,Text,,- 播種作物以確保冬季食物來源穩定
 gameplay_tips_forbid,Text,,禁用／允許
 gameplay_tips_forbid_info,Text,,#NAME?
 gameplay_tips_friendliness,Text,,陣營關係
-gameplay_tips_friendliness_info,Text,,- 陣營關係決定該勢力對你的態度是友好、中立或敵對。\n- 敵對勢力會掠襲你的聚落；友好或中立勢力則偶爾派商人前來交易。\n
+gameplay_tips_friendliness_info,Text,,- 陣營關係決定該勢力對你的態度是友好、中立或敵對。\n- 敵對陣營會對你的聚落發動襲擊；友好或中立陣營則會不時派遣商人前來交易。\n
 gameplay_tips_game_speed,Text,,遊戲速度
 gameplay_tips_game_speed_info,Text,,"- 你可以加快時間流速。\n- 點擊速度按鈕。\n- 或使用 [<style=Shortcut>[input:GameSpeedNormal](input:GameSpeedNormal)</style>],[<style=Shortcut>[input:GameSpeedFast](input:GameSpeedFast)</style>],[<style=Shortcut>[input:GameSpeedFaster](input:GameSpeedFaster)</style>]。\n- 按 [<style=Shortcut>[input:GamePause](input:GamePause)</style>] 可暫停遊戲。\n- 暫停時仍可下達指令、放置建築與徵召拓民。\n<style=AlmParagraph>\n提示</style>- <style=Desc>在混亂時刻特別實用。</style>"
 gameplay_tips_initiate_trading,Text,,開始易貨
@@ -5853,7 +5853,7 @@ news_name_broker,Text,,掮客抵達
 news_name_pilgrim,Text,,朝聖者抵達
 news_name_runaway,Text,,暴力敲詐者
 news_name_scholar,Text,,遊歷學者抵達
-news_name_shakedown,Text,,勒索事件
+news_name_shakedown,Text,,強索物資
 no_active_productions,Text,,目前無生產活動
 no_ammo_loaded,Text,,請裝填彈藥以使用此攻城武器
 no_animalparticipant_message,Text,,沒有可加入事件的家畜。
@@ -6562,8 +6562,8 @@ quit_game_prompt_info,Text,,你確定嗎？
 quit_prompt_info,Text,,你確定嗎？所有未儲存的進度都將遺失。
 raid_lost,Text,,準備不足且寡不敵眾，<village_name> 在這場戰鬥中敗北。
 raid_lost_name,Text,,敗北
-raid_outcome,Text,,在 <year> 年的 <season> ，飽受折磨的定居者遭到攻擊。他們的煎熬持續了 <raid_duration> 。 \n<if_all_villagers_survived> 所幸這次的突襲中，所有定居者都倖存。 \n</if_all_villagers_survived>\n<if_not_all_villagers_survived> 並非人人都撐過這場劫難。 <village_name> 失去了 <villagers_died_count> 名居民。 <style=DefaultOrange><villagers_died></style> 在攻擊中喪生。 \n</if_not_all_villagers_survived>\n<if_enemy_died> 共有 <style=DefaultRed><enemy_dead_count></style> 名誓敵在戰鬥中陣亡。 \n</if_enemy_died>\n<if_most_active_in_fight><style=DefaultOrange><most_active_in_fight></style> 表現最為英勇，對敵人造成最多打擊。 \n</if_most_active_in_fight>\n<if_no_most_active_in_fight> 定居者選擇不與敵交鋒這是出於潛行策略，而非懦弱。 \n</if_no_most_active_in_fight>\n<if_most_damage_taken><style=DefaultOrange><most_damage_taken></style> 為守護 <village_name> 不惜承受最多傷害。 \n</if_most_damage_taken>\n<if_no_most_damage_taken> 值得慶幸的是，沒有定居者受敵軍武器所傷。 \n</if_no_most_damage_taken>\n<if_most_hits_blocked><style=DefaultOrange><most_hits_blocked></style> 格擋了最多次攻擊，應予以記錄。 \n</if_most_hits_blocked>\n<if_buildings_destroyed><village_name> 的部分建築在敵軍轟擊下被摧毀： <style=AltColor><buildings_destroyed></style></if_buildings_destroyed>\n
-raid_outcome_resources,Text,,敵人攜走了 <resource_list> 
+raid_outcome,Text,,<year> 年 <season>，定居者們遭到了敵襲。這場苦戰持續了 <raid_duration>。\n<if_all_villagers_survived>萬幸的是，所有定居者都在這場突襲中保住了性命。</if_all_villagers_survived>\n<if_not_all_villagers_survived>並非所有人都能在這場浩劫中倖存。<village_name> 失去了 <villagers_died_count> 名居民，<style=DefaultOrange><villagers_died></style> 在戰鬥中不幸陣亡。</if_not_all_villagers_survived>\n<if_enemy_died>戰鬥中共有 <style=DefaultRed><enemy_dead_count></style> 名敵軍被擊斃。</if_enemy_died>\n<if_most_active_in_fight><style=DefaultOrange><most_active_in_fight></style> 表現最為英勇，給予了敵人最沉重的打擊。</if_most_active_in_fight>\n<if_no_most_active_in_fight>定居者們選擇暫避鋒芒、不與敵人正面交鋒，此乃潛行之計，絕非怯懦。</if_no_most_active_in_fight>\n<if_most_damage_taken><style=DefaultOrange><most_damage_taken></style> 為了在危急之際保衛 <village_name>，挺身承受了最多的傷害。</if_most_damage_taken>\n<if_no_most_damage_taken>值得慶幸的是，沒有任何定居者被敵軍兵刃所傷。</if_no_most_damage_taken>\n<if_most_hits_blocked><style=DefaultOrange><most_hits_blocked></style> 格擋了最多次敵軍攻擊，其英勇表現值得銘記。</if_most_hits_blocked>\n<if_buildings_destroyed><village_name> 的部分建築在敵軍猛烈攻擊下遭到摧毀：<style=AltColor><buildings_destroyed></style></if_buildings_destroyed>
+raid_outcome_resources,Text,,敵人搶走了 <resource_list>
 raid_tie,Text,,<village_name> 與敵方勢均力敵，誰也未占上風。
 raid_tie_name,Text,,平手
 raid_time,Text,,突襲持續時間
@@ -8477,7 +8477,7 @@ warning_message_info_AvailableResearch,Text,,你已獲得足夠知識，可解�
 warning_message_info_Bleeding,Text,,在工作面板中指派『療養』，以便其他居民替他們包紮傷口並止血。
 warning_message_info_Cold,Text,,製作適當的衣物以抵禦寒冷。
 warning_message_info_CriticalCondition,Text,,你的居民生命值偏低。休養與睡眠能幫助恢復。
-warning_message_info_DefensiveStructure,Text,,建造防禦性建築，如城垛與陷阱，以防禦可能的掠襲。
+warning_message_info_DefensiveStructure,Text,,建造城垛與陷阱等防禦設施，以防禦潛在的敵軍襲擊。
 warning_message_info_EndGameEvent,Text,,你已觸發終局活動。很快地，其他人將抵達扮演他們的角色，而你將實現你的命運。
 warning_message_info_FinalRaidCountdown,Text,,做好準備，<faction_name> 正在前往你的聚落途中
 warning_message_info_Hunger,Text,,採收更多食物或利用營火、爐灶等設備烹煮餐點。
