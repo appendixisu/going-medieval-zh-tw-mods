@@ -1,6 +1,12 @@
-Key,Type,Desc,TraditionalChinese
+﻿Key,Type,Desc,TraditionalChinese
+Abundant_info,Text,,此陣營的成員擁有充足的該物品庫存，因此價格略為降低。
+Abundant_name,Text,,供過於求
 AllLayers_apply_order,Text,,所有圖層
 All_apply_order,Text,,套用至全部
+AutumnAbundant_info,Text,,此物品因季節性盛產，目前的交易價格較低。
+AutumnAbundant_name,Text,,當季盛產
+AutumnScarce_info,Text,,此物品在每年這個時節較為短缺，因此價值有所提升。
+AutumnScarce_name,Text,,短缺
 Awful,Text,,糟糕
 BlankBehaviour,Text,,預設
 Blueprints_apply_order,Text,,藍圖階段
@@ -8,8 +14,12 @@ BuildingWealth_info,Text,,隨時間累積的建築總價值
 BuildingWealth_title,Text,,建築價值
 Day Time,Text,,時間（白天/夜晚）
 DefaultFont,Text,,UIResources/Base/Fonts/DefaultFont
+Disliked_info,Text,,來自此陣營的商人對這項資源評價不高，只願意以低價交易。
+Disliked_name,Text,,不受青睞
 Dull,Text,,平淡
 EnemyBehaviour,Text,,敵人
+Exclusive_info,Text,,此物品由該陣營獨家提供，沒有其他陣營販售。
+Exclusive_name,Text,,獨佔
 ExtremelyImpressive,Text,,氣派非凡
 FoodAmount_info,Text,,隨時間累積的食物庫存量
 FoodAmount_title,Text,,食物儲量
@@ -18,14 +28,22 @@ Good,Text,,良好
 Inebriated_effector,Text,,醉酒
 InfluenceAmount_info,Text,,隨著你的聚落成長，你在此地區的影響力也會提升。\n\n想要獲得影響力，你必須透過累積資源與興建建築來提升財富。\n在戰鬥中取勝或擊退敵軍的襲擊，更能快速增加你的影響力。\n\n當影響力達到 100% 時，代表你的聚落已成為此地區最具影響力的勢力。
 InfluenceAmount_title,Text,,影響力
+Loved_info,Text,,來自此陣營的商人非常看重這項資源，願意支付高價收購；同時他們向你出售此物品時也會索取較高價格。
+Loved_name,Text,,高價搶手
 Mediocre,Text,,普通
 MoodAverage_info,Text,,隨時間變化的平均心情
 MoodAverage_title,Text,,居民心情
 Piles_apply_order,Text,,資源
 PopulationCount_info,Text,,隨時間變化的居民數量
 PopulationCount_title,Text,,人口數量
+Rare_info,Text,,此陣營難以取得這項物品。由於不易維持庫存，他們對其評價更高。
+Rare_name,Text,,稀有
 ResourceWealth_info,Text,,隨時間累積的資源總價值
 ResourceWealth_title,Text,,資源價值
+SeasonalAbundant_info,Text,,此物品因季節性盛產，目前的交易價格較低。
+SeasonalAbundant_name,Text,,當季盛產
+SeasonalScarce_info,Text,,此物品在每年這個時節較為短缺，因此價值有所提升。
+SeasonalScarce_name,Text,,短缺
 Seasons,Text,,季節
 Set Autumn,Text,,設定為秋季
 Set Dawn,Text,,設定為黃昏
@@ -41,6 +59,10 @@ Set snow,Text,,開始下雪
 SingleLayer_apply_order,Text,,單一圖層
 SlightlyImpressive,Text,,優越
 SomewhatImpressive,Text,,奢華
+SummerAbundant_info,Text,,此物品因季節性盛產，目前的交易價格較低。
+SummerAbundant_name,Text,,當季盛產
+SummerScarce_info,Text,,此物品在每年這個時節較為短缺，因此價值有所提升。
+SummerScarce_name,Text,,短缺
 TitleFont,Text,,UIResources/Base/Fonts/DefaultFonts/Almendra-Bold SDF
 TotalWealth_info,Text,,隨時間累積的資源與建築總價值
 TotalWealth_title,Text,,總財富
@@ -53,9 +75,14 @@ TwitchMysteryGiftWindowTitle,Text,,神祕禮物
 TwitchRerollName,Text,,重骰 Twitch 名稱
 VeryImpressive,Text,,華麗
 Weather,Text,,天氣
+WinterAbundant_info,Text,,此物品因季節性盛產，目前的交易價格較低。
+WinterAbundant_name,Text,,當季盛產
+WinterScarce_info,Text,,此物品在每年這個時節較為短缺，因此價值有所提升。
+WinterScarce_name,Text,,短缺
 abort_event_participation_confirm,Text,,提前離開活動可能會使此居民的心情受到負面影響。確定要繼續嗎？
 action_AbortEventParticipation,Text,,離開活動
 action_AllowFlammableProjectile,Text,,使用火焰箭
+action_ClaimUnownedBuilding,Text,,佔領
 action_ExpandZone,Text,,擴大區域
 action_FlammableProjectileAllowed,Text,,停止使用火焰箭
 action_RecruitPrisoner,Text,,招募
@@ -85,8 +112,10 @@ action_cutallvegetation,Text,,清除所有植被
 action_cutting,Text,,砍伐
 action_deactivateBell,Text,,停止
 action_deconstructing,Text,,拆除中
+action_dismount,Text,,下馬
 action_draft,Text,,徵召
 action_drafted,Text,,已徵召
+action_endemployment,Text,,結束雇用
 action_equipping,Text,,裝備中
 action_exittrebuchet,Text,,離開攻城器
 action_fishing,Text,,釣魚
@@ -97,6 +126,7 @@ action_hunting,Text,,狩獵
 action_installbuilding,Text,,安裝
 action_list,Text,,可用動作
 action_mining,Text,,挖礦
+action_mountassigned,Text,,騎乘指派動物
 action_movebuilding,Text,,重新安置
 action_negative_1,Text,,談到以下話題時變得相當激動：
 action_negative_2,Text,,提出了以下話題：
@@ -113,6 +143,7 @@ action_neutral_6,Text,,開啟了關於……的話題
 action_neutral_7,Text,,抽空聊了聊
 action_neutral_8,Text,,談到了這個話題：
 action_neutral_9,Text,,聊到了
+action_petcharge,Text,,指揮寵物攻擊目標
 action_positive_1,Text,,很想聊聊關於
 action_positive_2,Text,,展開了友好的討論，主題是
 action_positive_3,Text,,輕鬆地開玩笑談起
@@ -141,6 +172,8 @@ action_verypositive_2,Text,,特別喜歡聊到
 action_verypositive_3,Text,,愉快地閒聊關於
 action_verypositive_4,Text,,能聊上好幾個小時的話題是
 activate_objective_confirm,Text,,接受此目標意味著在本局遊戲中無法選擇其他潛在目標。確定要繼續嗎？
+active_favors,Text,,生效中的人情
+active_objective,Text,,進行中的目標
 active_productin_paused,Text,,生產已暫停
 add_conditions,Text,,新增條件
 add_new,Text,,新增
@@ -159,6 +192,7 @@ all_enemies_killed,Text,,區域內的威脅已被清除
 allbuildings_deconstruct,Text,,選取所有建築
 almanac_found_in,Text,,出處
 almanac_group_name_Ammo,Text,,彈藥
+almanac_group_name_Animalarmor,Text,,動物裝備
 almanac_group_name_Animals,Text,,動物
 almanac_group_name_Apparel,Text,,服裝
 almanac_group_name_Armor,Text,,護甲
@@ -230,6 +264,8 @@ ambush_load_desc,Text,,毫無預警之下，<faction_name> 盜匪襲擊了商隊
 ambush_load_title,Text,,伏擊
 ambush_negotiate_tooltip,Text,,談判
 ambush_negotiator,Text,,談判者
+ambush_opportunity_value,Text,,預估伏擊價值：
+ambush_opportunity_weight,Text,,預估伏擊重量：
 amount_met,Text,,已達成數量
 ancrene_disciples_archer_easy,Text,,弓手
 ancrene_disciples_archer_hard,Text,,神射手
@@ -247,6 +283,8 @@ ancrene_disciples_heavy_very_hard,Text,,殘虐暴徒
 ancrene_disciples_info,Text,,一群傳教的基督教神秘主義者，宣揚隱修女曼瑞達的異象教義。她在十五歲時被封入維格莫爾修道院的石室中度過一生。她晦澀的靈視啟示在瘟疫年代被凝結成僵化的教條。其信徒常以焚燒活人之刑懲罰被指控與惡魔勾結者，認為那是瘟疫的根源。
 ancrene_disciples_name,Text,,安克勒教派
 and_more,Text,,還有更多……
+animal_apparel_cant_find_items,Text,,找不到可供此動物穿戴的裝備。
+animal_assign_label,Text,,指派給
 animal_cant_attend_event_prompt,Text,,<animal_name> 無法參加 <event_name>，這可能對結果造成負面影響。是否要取消活動以避免懲罰？
 animal_color_albino,Text,,白化
 animal_color_bear_back_spot,Text,,肩部斑紋
@@ -388,7 +426,10 @@ animal_color_wolf_default,Text,,棕色
 animal_color_wolf_grey_white,Text,,淡黃色
 animal_color_wolf_light,Text,,米色
 animal_color_wolf_light_brown,Text,,奶油色
+animal_handle_difficulty,Text,,馴獸容量
+animal_handle_max_pool,Text,,最大馴獸容量
 animal_haul_info,Text,,受過搬運訓練的動物會不定時自行挑選堆放物品進行搬運。
+animal_haul_info_additional,Text,,動物必須指派給一名居民，由該居民引導搬運的物品與目的地，否則不會進行搬運。
 animal_idle_in_rooms_allowed,Text,,允許室內閒逛
 animal_idle_in_rooms_allowed_info,Text,,若關閉，動物將更偏向於在室外閒逛。
 animal_info_badger,Text,,這些夜行生物通常我行我素，但什麼都吃，被激怒時會變得極具攻擊性。
@@ -408,6 +449,7 @@ animal_info_fish_trout,Text,,棲息於清澈水域、昆蟲豐富之處。炸或
 animal_info_fox,Text,,老狐狸雷納德是狡猾的竊賊，專偷雞與羊。
 animal_info_goat,Text,,提供奶、肉與皮革的多用途牲畜，幾乎什麼都吃，能在貧瘠之地生存。
 animal_info_hare,Text,,膽小但敏捷，難以捕捉。是餐桌與毛皮的極佳來源。
+animal_info_horse,Text,,坐騎、幫手與摯友。自人類文明黎明以來，馬匹一直是我們忠實的夥伴。
 animal_info_london_pigs,Text,,倫敦成為廢墟後，聖安東尼醫院養的豬變得野性，甚至開始吃人。
 animal_info_mallard,Text,,涉水鴨類。雌鴨為褐色，雄鴨則閃耀翠綠與藍色羽毛。
 animal_info_pet,Text,,寵物可在聚落中自由活動，牠們能通過居民能進出的門。
@@ -424,6 +466,8 @@ animal_info_wolf,Text,,儘管愛德華一世曾竭力滅絕牠們，狼群仍再
 animal_is_domestic_message,Text,,<settler> 已成功馴化：<animal>
 animal_is_pet_message,Text,,<settler> 已成功訓練：<animal>
 animal_life_phase,Text,,年齡
+animal_manage_gear_info,Text,,設定每隻動物允許穿戴的裝備。\n若擁有合適的裝備，負責「馴獸」工作的居民將會為動物穿戴整裝。\n並非所有動物物種與年齡階段都能穿戴裝備。
+animal_manage_gear_info_single,Text,,設定此動物允許穿戴的裝備。\n若擁有合適的裝備，負責「馴獸」工作的居民將會為動物穿戴整裝。
 animal_name_badger,Text,,獾
 animal_name_bear,Text,,熊
 animal_name_boar,Text,,野豬
@@ -439,6 +483,7 @@ animal_name_fish_trout,Text,,鱒魚
 animal_name_fox,Text,,狐狸
 animal_name_goat,Text,,山羊
 animal_name_hare,Text,,野兔
+animal_name_horse,Text,,馬
 animal_name_hound,Text,,野犬
 animal_name_london_pigs,Text,,倫敦豬
 animal_name_mallard,Text,,綠頭鴨
@@ -454,6 +499,7 @@ animal_pen_panel_description,Text,,選擇要飼養的動物種類。
 animal_pen_panel_title,Text,,畜欄
 animal_pest_control,Text,,害獸控制
 animal_pest_control_info,Text,,某些動物可以訓練來清除聚落中的害蟲，例如會破壞糧食的老鼠。
+animal_pet_assigned_after_petting,Text,,<animal_name> 已與 <settler_name> 建立深厚羈絆，現在成為了 [他/她] 的寵物
 animal_roped_to,Text,,被繩索牽引至
 animal_sleep_Anywhere,Text,,任何地方
 animal_sleep_InQuarters,Text,,在臥室內
@@ -474,9 +520,11 @@ any_chest,Text,,箱子
 armor_damage,Text,,護甲傷害
 armor_hitpoints_percentage,Text,,護甲耐久百分比
 armor_rating,Text,,護甲等級
+assign_pet_over_pool_limit_confirm,Text,,此居民若不先解除其他動物的指派，將無法再收養這隻寵物。你仍要強制指派給他嗎？
 assign_role_info,Text,,為此居民分配一個社群職責
 assigned_to,Text,,分配給
 assigned_to_info,Text,,選擇要將寵物分配給哪位居民。每位居民只能擁有一隻寵物。
+assigned_to_info_new,Text,,"選擇你要將寵物指派給哪位居民。請注意，某些動物對部分居民而言可能難以負荷。若居民擁有足夠高的 <sprite="animalhandling" name="animalhandling"> 馴獸技能，便能同時擁有並駕馭多隻寵物。"
 atb_info_AffectionNegativeMultiplier,Text,,負面社交互動強度倍率
 atb_info_AffectionPositiveMultiplier,Text,,正面社交互動強度倍率
 atb_info_AgentBeautyInput,Text,,此存在為世界帶來的美感值，與所穿戴物品的審美價值相加。
@@ -485,6 +533,7 @@ atb_info_AgentFaceBeautyInput,Text,,該生物帶給世界的面部美觀數值�
 atb_info_AgentFireDamageMultiplier,Text,,火焰傷害乘以此數值
 atb_info_AgentFlammability,Text,,此人、動物或物體的可燃性。數值越高，越容易著火。
 atb_info_AnimalCritChance,Text,,狩獵時造成致命一擊的機率。
+atb_info_AnimalHandlingPool,Text,,居民可擁有的寵物上限。每隻寵物都有各自的駕馭難度。提升居民的「馴獸」技能，可讓他們同時管理更多寵物。
 atb_info_AnimalHarvestYeald,Text,,從活體動物身上可獲得的資源數量。
 atb_info_AnimalTameChance,Text,,馴化嘗試成功的機率（執行馴化的居民屬性也會影響此值）。
 atb_info_AnimalTrainChance,Text,,訓練嘗試成功的機率（執行訓練的居民屬性也會影響此值）。
@@ -595,6 +644,7 @@ atb_name_AgentFaceBeautyInput,Text,,美觀價值（面部）
 atb_name_AgentFireDamageMultiplier,Text,,火焰傷害倍率
 atb_name_AgentFlammability,Text,,可燃性
 atb_name_AnimalCritChance,Text,,動物致命一擊機率
+atb_name_AnimalHandlingPool,Text,,馴獸容量
 atb_name_AnimalHarvestYeald,Text,,動物採收量
 atb_name_AnimalTameChance,Text,,馴化成功機率
 atb_name_AnimalTrainChance,Text,,訓練成功機率
@@ -697,6 +747,9 @@ atb_name_XpDecayMultiplier,Text,,經驗衰減速率
 atb_name_fishing_failed,Text,,釣魚失敗機率
 atb_name_fishing_yeald,Text,,釣獲量
 atb_name_recruitPrisonerChance,Text,,招募囚犯成功機率
+attack_bandit_camp_fulfillment_message,Text,,<faction_name> 已應你的要求摧毀了該強盜營地。
+attack_bandits_favour_button_info,Text,,動用人情，請你的盟友摧毀這座強盜營地。事後你可以派出商隊前往搜刮戰利品。\n此人情將會被消耗。\n
+attack_bandits_favour_button_name,Text,,動用人情
 attack_duration,Text,,攻擊持續時間
 attack_oil_blob,Text,,點燃
 attack_oil_blob_tooltip,Text,,使用燃燒彈點燃
@@ -704,6 +757,7 @@ attack_outcome,Text,,<village_name> 的居民在 <year> 年的 <season> 與敵�
 attribute_group_Combat,Text,,戰鬥相關
 attribute_group_General,Text,,一般
 attribute_group_Jobs,Text,,工作相關
+auto_equip_animal_gear,Text,,管理動物裝備
 auto_equip_apparel,Text,,管理服裝
 auto_equip_apparel_info,Text,,為每位居民設定自動穿搭衣物
 auto_equip_armor,Text,,管理護甲
@@ -746,6 +800,7 @@ band_of_the she_wolf_info,Text,,由各地男爵領導的鬆散派系，因對前
 band_of_the she_wolf_name,Text,,母狼之眾
 bandit_camp_load_desc,Text,,一處裝備精良的 <faction_name> 營地藏身於此，被濃密植被巧妙遮掩。
 bandit_camp_load_title,Text,,盜匪營地
+banish_mercenary_confirm,Text,,你確定要結束與這名雇工的雇傭關係嗎？
 banish_worker_confirm,Text,,放逐此居民將對其他居民造成負面影響。確定要繼續嗎？
 banished_effector,Text,,放逐
 banished_friend_pattern,Text,,<agent_name> 得知 <target_name> 被放逐後十分崩潰
@@ -761,14 +816,21 @@ base_yield_peak,Text,,產量高峰時的基礎產量
 battle_balance,Text,,戰力平衡
 battled_together_pattern,Text,,<agent_name> 與 <target_name> 並肩作戰
 bbt_animal_not_available,Text,,無法選取此動物
+bbt_cant_empty_frozen,Text,,結凍的木桶無法清空。
 bbt_enemy_not_available,Text,,無法選取此敵人
 bbt_has_become_item,Text,,<agent_name> 的遺骸被製作成一件 <item>
+bbt_mercenaries_fully_paid,Text,,已全額支付雇工薪資。
+bbt_mercenaries_partially_paid,Text,,僅部分支付雇工薪資。
+bbt_mercenary_cannot_perform,Text,,雇工無法執行此動作。
 bbt_new_room_unlocked,Text,,已解鎖新房間類型： 
 bbt_no_cell_exists,Text,,沒有被指定為牢房的房間。
+bbt_no_gold_to_pay_mercenaries,Text,,金幣不足，無法支付雇工薪資。
 bbt_no_one_surrender,Text,,無人在敗北後投降
 bbt_plan_mode_off,Text,,藍圖規劃模式：關閉
 bbt_plan_mode_on,Text,,藍圖規劃模式：開啟
+bbt_player_stole_mount,Text,,你的聚落偷走了一匹坐騎
 bbt_prisoner_gone,Text,,<name> 已抵達地圖邊緣並成功逃脫。
+bbt_prisoner_handed_over,Text,,已交出 <name>
 bbt_prisoner_has_recruited,Text,,<name> 決定加入你的聚落，不再是囚犯。
 bbt_prisoner_released,Text,,<name> 已被釋放
 bbt_prisoner_run,Text,,<name> 正試圖逃跑！
@@ -899,6 +961,7 @@ bg_old_info_quacksalver,Text,,<name> 用戲法和拼湊的祈禱來治病，有�
 bg_old_info_quartermaster,Text,,自內維爾十字之戰對抗蘇格蘭人以來，<name> 便深知維持補給的重要。[他/她] 能包紮傷口、給人穿衣，或討價還價買個桶子，卻從未射過一支箭。
 bg_old_info_recuperant,Text,,<name> 在縫合傷口與等待呼吸回來的日子裡學會了耐心。世事滄桑， [他/她] 修得少有人察覺的沉著與韌性。
 bg_old_info_squire,Text,,<name> 打磨甲械、學會謙卑，夢想有朝一日扛起旗幟。 [他/她] 學著拭刃、受傷、早起。
+bg_old_info_tanner,Text,,<name> 懂得如何以動物腦髓，配合木灰、糞便與腐爛樹皮的秘法來鞣製皮革。要是沒有 <name>，大家就沒有鞋子、護甲或馬鞍可用。但 [他/她] 卻不太受歡迎——就工作而言，<name> 的差事實在臭不可聞。
 bg_old_info_turnkey,Text,,餵食、清掃、審問<name> 熟悉鑰匙的份量與潮草的氣味。囚犯已經嚇不倒 [他/她] 了。
 bg_old_info_tutor,Text,,若 <name> 能將[他/她]對學習的熱愛灌輸給學生，那本身就是回報。遺憾的是那些年輕的少爺都是被寵壞的小鬼，沒什麼出息。
 bg_old_info_wright,Text,,大火之後，<name> 幾乎重建了半座城。煤煙成了第二層皮膚，每根落下的樑木，都是向火焰祈禱的護符。
@@ -966,6 +1029,7 @@ bg_old_name_quacksalver,Text,,江湖郎中
 bg_old_name_quartermaster,Text,,軍需官
 bg_old_name_recuperant,Text,,復健者
 bg_old_name_squire,Text,,侍從
+bg_old_name_tanner,Text,,鞣皮匠
 bg_old_name_turnkey,Text,,獄卒
 bg_old_name_tutor,Text,,家庭教師
 bg_old_name_wright,Text,,工匠
@@ -1142,21 +1206,26 @@ building_error_not_reachable,Text,,無法到達該建築
 building_heat_damage,Text,,每秒熱量傷害
 building_heat_damage_threshold,Text,,耐熱閾值
 building_info_advanced_research_table,Text,,運用數學與自然哲學的極致智慧，揭開新發現背後的秘密與奧妙。
+building_info_ale_cask_tap,Text,,用於從酒桶汲取麥酒的龍頭設備。
+building_info_ale_stake,Text,,標示酒館營業與供應新釀麥酒的傳統木樁標誌。
 building_info_animal_rug_large,Text,,將動物皮革製成衣物，不僅能禦寒，更是一種風格的展現。
 building_info_animal_sleeping_spot,Text,,供馴化動物躺下休息的舒適地點。
 building_info_apothecary_bench,Text,,用於將天然素材轉化為治癒藥物的工作台。
 building_info_apple_cropfield,Text,,結出清脆誘人的秋季果實，其木材亦適合旋削與雕刻。
 building_info_archery_range,Text,,設有固定圓靶的訓練場，用於弓箭練習。
+building_info_archery_range_tournament,Text,,專為舉辦射箭錦標賽而設的競技靶場。
 building_info_armour_rack,Text,,可懸掛裝備與頭飾，讓服裝井然有序，著裝更為方便。
 building_info_armourer_table,Text,,打造各式盔甲的工作台。
 building_info_backgammon_table,Text,,兩位居民可在此享受雙陸棋帶來的娛樂時光。
 building_info_banner,Text,,一面飽經風霜的戰旗，其破損邊緣隨風飄揚，述說著悠久的歷史。
+building_info_bards_podium,Text,,供吟遊詩人登台獻藝、取悅賓客的表演高台。
 building_info_barley_cropfield,Text,,可製成麵包、粥或清爽的啤酒，也能作為禽類的上好飼料。
 building_info_barn_door,Text,,能抵擋風雨，但無法防止野獸或敵人的侵入。
 building_info_barrel_large,Text,,厚實的水桶，以蠟繩巧妙綑綁。火災時蠟繩燃盡即釋放水以滅火。
 building_info_barrel_small,Text,,小型水桶，以蠟繩巧妙綑綁。火災時蠟繩燃盡即釋放水以滅火。
 building_info_basic_research_table,Text,,探索新物品的起點，學問由此展開。
 building_info_beet_cropfield,Text,,堅韌且容易栽種，無論貧民小屋或貴族莊園皆可種植。
+building_info_bench,Text,,供眾人共用的長凳，可用於進餐或在辛勤勞作之餘稍作歇息。
 building_info_birch_cropfield,Text,,象徵重生的樺木，即使潮濕也能燃燒，適合燻製食物，亦可作為染料與藥材。
 building_info_blacksmith_station,Text,,將鐵料鍛造成可用之物，別忘了祈求鐵匠之神韋蘭的庇佑。
 building_info_book_stand,Text,,這不是普通書架，而是承載聖典、維護主之聖言的講台。
@@ -1168,6 +1237,7 @@ building_info_camp_fire,Text,,提供光亮、溫暖與烹飪用途的營火。�
 building_info_candle,Text,,以燭光驅散黑暗，讓居所增添溫馨氣氛。
 building_info_caravan_post,Text,,居民在此聚集，等待商隊的抵達或啟程。
 building_info_carrot_cropfield,Text,,色彩鮮豔且美味的根莖蔬菜，可貯藏以備後用。
+building_info_chandelier,Text,,懸掛於天花板的華麗吊燈，能照亮寬敞的大廳並提升房間氣派。
 building_info_chess_piece,Text,,PH
 building_info_chest,Text,,用於存放物品的箱子，能抵禦風雨，但無法防止溫度變化。
 building_info_clay_brazier,Text,,盛滿燃燒木炭或木柴的陶製火盆，用以取暖。
@@ -1186,7 +1256,9 @@ building_info_clay_shingle_roof,Text,,以陶瓦鋪成的屋頂，質樸溫暖，
 building_info_clay_stair,Text,,由泥土塑形而成的簡易階梯。
 building_info_clay_wall_element,Text,,以黏土構築的簡陋隔牆，雖粗糙但相當實用。
 building_info_clay_window,Text,,直接在泥牆上開出的窗孔，簡單卻堪用。
+building_info_column,Text,,用於支撐上方橫樑或樓板的承重柱。
 building_info_compost_making_station,Text,,在此將腐敗的植物與廢料回收再利用，製成肥沃的堆肥。
+building_info_cups_hang,Text,,懸掛展示的裝飾酒杯架，能為酒館或大廳增添熱鬧氛圍。
 building_info_default_stockpile,Text,,指定的區域，用於存放各類資源堆。
 building_info_dirt_slope,Text,,以泥土堆築而成的簡易坡道，方便通行。
 building_info_dirt_voxel,Text,,人類自古以來便在挖掘與搬運泥土，塑造出自己的世界。
@@ -1203,19 +1275,26 @@ building_info_fletchers_table,Text,,備有木料、工具與繩索的工作台�
 building_info_foxy_statue,Text,,相當狡詰……
 building_info_foxy_statue2,Text,,非常像狐狸……
 building_info_gallows,Text,,橫木樑架，用以懸掛絞索。罪人於其下“起舞”，死亡陰影隨風搖曳。
+building_info_grand_ trophy_rack_wall,Text,,氣派的壁掛式大型戰利品展示架。
 building_info_grand_research_table,Text,,一張沾滿墨漬的古老厚重桌子。非常適合彙集大量手稿並參考撰寫具影響力的論文。
 building_info_grated_door,Text,,帶有鐵柵的門，可在開啟前先確認門外是誰或是什麼。
 building_info_grave,Text,,生命的終點於此標記。安息吧，旅人。
+building_info_hanging_canopy_decoration,Text,,固定於兩點之間的懸垂布幔，不僅能提供舒適的遮蔭，還能遮擋雨水。
+building_info_hanging_canopy_net,Text,,固定於兩點之間的懸掛網篷，既具鄉村純樸風情，又能抵擋冰雹。
+building_info_hanging_decoration,Text,,以繩索固定於兩點之間的懸垂裝飾，為環境增添一抹節慶的華麗感。
+building_info_hanging_decoration_placeholder,Text,,簡單的懸掛裝飾，日後可替換為更加氣派的飾品。
 building_info_hay_cropfield,Text,,青草隨風生長，翠綠翻動。可割下製成乾草供動物食用或鋪設寢具。
 building_info_hay_roof,Text,,以成束乾草平鋪並以木桿固定的屋頂，質樸又防水。
 building_info_hay_sleeping_spot,Text,,僅比睡在地上好一些的休息處，鋪上茅草便可暫憩。
 building_info_hay_wood_bed,Text,,以木架支撐、內填乾草的簡易床鋪，雖樸實但尚稱舒適。
 building_info_herbs_cropfield,Text,,從自然中採集的草本植物，用於調味、療傷、釀造與染色等多種用途。
 building_info_hook,Text,,牆上的金屬掛鉤，用於懸掛待處理的屍體，避免接觸地面而腐壞。
+building_info_horn_lantern,Text,,以薄獸角製成的提燈，能透出溫暖柔和的光芒。
 building_info_human_rug_large,Text,,生前不該讓人踐踏，死後或許已無選擇。
 building_info_ice_station,Text,,用木箱盛水凍結，為聚落製造冰塊的設施。
 building_info_iron_brazier,Text,,以金屬籠盛裝燃燒木柴或炭火，提供熱能。
 building_info_iron_chair,Text,,以鐵打造的座椅，造型獨特且優美，幾乎如同王座。
+building_info_jousting_tournament,Text,,專為舉辦騎士長槍比武大會而設的競技場地。
 building_info_kiln,Text,,用於燒製陶器、磚塊與瓦片的特殊窯爐。
 building_info_large_bell,Text,,大型警鐘，可用於召集居民至集結點；多個鐘可分別控制不同的集結區域。
 building_info_librarian_book_stand,Text,,學者將珍貴的教科書置於此處，並在讀書會時為居民朗讀有時還翻譯拉丁文或法文。
@@ -1237,11 +1316,13 @@ building_info_limestone_stair,Text,,以粗鑿石塊製成的堅實階梯，簡�
 building_info_limestone_stove,Text,,粗鑿石製的壁爐，既溫暖又實用。
 building_info_limestone_wall_element,Text,,以天然石灰岩與灰漿築起的厚重牆體，堅固可靠。
 building_info_limestone_window,Text,,石牆上的開口，可引入清風或射出利箭。
+building_info_log_stool,Text,,居民可以把屁股歇在樹樁上——最質樸粗獷的座位。
 building_info_map_table,Text,,這張堅固的桌上攤開著已知地區的地圖，可用於辨識方向與規劃行動。
 building_info_maple_cropfield,Text,,相傳以楓枝掠過孩童可驅除邪咒。楓木堅硬，極適合製作樂器與建材。
 building_info_market_centar_marker,Text,,每個繁榮的市鎮都渴望建立一座石造市集十字架，作為貿易、公告與司法的樞紐。
 building_info_medical_bed,Text,,供病弱與傷者休養的病床，若祈禱蒙應，或能痊癒康復。
 building_info_medical_shelf,Text,,用於安全存放草藥、藥膏及其他醫療用品的架子。
+building_info_melee_pit_tournament,Text,,專為舉辦近戰格鬥錦標賽而設的競技場地。
 building_info_merchant_table,Text,,表面拋光精細，適合結算帳本與數錢幣，甚至收稅！
 building_info_merchants_stall,Text,,簡陋的遮棚，標示物品交易之地，流動商販常於此聚集。
 building_info_metal_grated_platform,Text,,金屬柵格平台，可供通風、排水並觀察上下層。
@@ -1256,6 +1337,8 @@ building_info_movable_organ_gun,Text,,「風琴炮」是一種地獄機械，排
 building_info_oak_cropfield,Text,,森林之王橡樹，亦為德魯伊的聖木，適合雕刻與木構建築。
 building_info_oil_blob,Text,,潑灑油跡以連成燃燒鏈，點燃後形成火焰之路。
 building_info_oil_blob_greek_fire,Text,,塗抹希臘火的燃料，點燃後將化為無法撲滅的烈焰。
+building_info_oil_lamp,Text,,燃燒易燃油料以提供照明的油燈；亦可使用希臘火配方發出綠焰光芒。
+building_info_oil_lamp_wall,Text,,安裝於牆面上的油燈，燃燒油料以照亮室內空間。
 building_info_oil_press,Text,,可將原料壓榨成油的實用裝置。
 building_info_oil_trap,Text,,設置殘酷的火焰陷阱，看著敵人葬身火海。
 building_info_oil_trap_greek_fire,Text,,這種地獄般的陷阱燃起後，水也無法撲滅。務必小心！
@@ -1263,11 +1346,13 @@ building_info_ornate_bookshelf,Text,,按字母順序排列，學者最珍貴的�
 building_info_pagan_ritual_circle,Text,,通往異界的入口。這些神聖的環狀遺址建於靈氣薄弱之地，由被遺忘的祖先所造。
 building_info_painting_vertical_wall,Text,,以繽紛色彩表達自我，當畫作懸掛牆上時，成就與欣賞的愉悅更勝創作本身。
 building_info_pen_marker,Text,,將此標記放置於圍欄內，點擊以指定要圈養的動物種類。
+building_info_pewter_display_shelf,Text,,展示精緻錫器的陳列架，能彰顯聚落的富足與品味。
 building_info_pine_cropfield,Text,,喀里多尼亞最大的樹木，高聳筆直，可製作船桅與木板。蘇格蘭人常以其標記漂泊者的墓地。
 building_info_practice_dummy,Text,,茅草人練習近戰技藝的理想對手。
 building_info_prison_marker,Text,,謹慎地標註此地，以確保囚犯被正確關押於內。
 building_info_pyre,Text,,將遺體交給貪婪的火焰，使凡身化為塵與灰。
 building_info_quality_bed,Text,,以旋木框架與繩網支撐的精製木床，舒適而奢華。
+building_info_quality_bench,Text,,做工精良並鋪有布墊的長椅，可讓數人舒適地入座。
 building_info_quality_chair,Text,,工藝精緻的椅子，也許屬於某位重要之人。
 building_info_quality_table_large,Text,,由細緻木材打造的大型桌子，工藝精湛，氣派非凡。
 building_info_quality_table_medium,Text,,由細緻木材打造的中型桌子，工藝精湛，典雅大方。
@@ -1305,6 +1390,7 @@ building_info_smokehouse,Text,,用於懸掛肉類並以煙燻方式保存的建�
 building_info_sparing_area,Text,,讓他們決鬥，群眾則在一旁圍觀叫囂。有些人是自願練習，有些人則是被丟進坑裡供人娛樂。
 building_info_spirit_destilary,Text,,發酵之後，蒸餾廠將進行煉金般的提煉，產出生命之水強烈而具藥效的酒精。
 building_info_stage,Text,,世界是個舞台……但吟遊詩人和雜耍藝人表演時，還是偏好裝飾帳篷裡的架高平台。
+building_info_standing_barrel,Text,,可作為立桌使用的直立木桶，人們可以圍坐在吧台凳上或站在一旁暢飲。
 building_info_standing_bookshelf,Text,,沒有書的房間就像沒有靈魂的身體。自豪地展示你的知識成果吧。
 building_info_standing_decoration_pagan,Text,,還是動物？這優美的自然形態難以歸類，卻令人心生崇敬。
 building_info_statue_fate_stone,Text,,三位石雕女子紡線那線，便是生命本身。
@@ -1328,19 +1414,24 @@ building_info_stonemasons_bench,Text,,石匠工作台，備有所有加工石材
 building_info_strategy_table,Text,,小型的城堡模型與軍隊看似玩具，但這張戰略桌上策劃的遊戲可是攸關生死。
 building_info_sundial,Text,,日晷的晷針如僧侶的手指般傾斜，以陰影記錄著時間。刻上的數字提醒每一個路過的人，日光是有限的資源。
 building_info_tapestry_vertical_wall,Text,,以精細工藝織成的掛毯，既能防風又為牆面增色。
+building_info_tavern_counter,Text,,酒館掌櫃接待賓客、供應酒水與餐點的服務櫃台。
 building_info_torch,Text,,黑暗中的光明之源。
 building_info_torch_wall,Text,,固定於牆上的火炬，穩定地照亮四周。
 building_info_trophy_rack_wall,Text,,狩獵的故事展示榮耀與回憶的獵物架。
 building_info_trough,Text,,用於盛放牲畜飼料的食槽。
 building_info_unmarked_grave,Text,,卑微的安息之地，一抔黃土足矣。塵歸塵，土歸土。
+building_info_viewing_stands,Text,,供觀眾入座欣賞競技比賽的看台座位。
 building_info_wall_bookshelf,Text,,書籍珍貴稀有，值得一個美觀的歸宿。
+building_info_wall_bottle_rack,Text,,固定於牆面上的酒瓶收納架。
 building_info_wall_decoration_christian,Text,,閃耀的金色聖牌，在信徒維護的燭光下更加明亮。
 building_info_wall_decoration_pagan,Text,,粗獷的橡木雕刻，上刻古老符文與生命之輪的象徵。
 building_info_wall_instrument_shelf,Text,,堅固的架子，可用於展示樂器。
 building_info_wall_mirror,Text,,誰是世上最美之人？透過這面童話鏡可見分曉。
+building_info_wall_panel,Text,,裝飾護牆板能為室內牆面增添格調與質感，同時遮掩牆體瑕疵。
 building_info_wall_pottery_shelf,Text,,精緻的餐具在閒置時也值得展示，這個架子正好派上用場。
 building_info_wall_stone_lion_head,Text,,石雕獅首，彰顯力量與威嚴。
 building_info_wall_tapestry,Text,,以精細工藝織成的掛毯，防風且為牆面增添色彩。
+building_info_wall_tavern_sign,Text,,懸掛於牆上的酒館招牌，指引旅人前來歇腳暢飲。
 building_info_wall_tool_shelf,Text,,實用的牆上工具架，讓工具觸手可及且井然有序。
 building_info_war_chest,Text,,一個巨大的保險箱，將用於經紀與類似用途的金幣鎖在裡面。
 building_info_wardrobe,Text,,小型木質衣櫃，用於存放衣物。
@@ -1351,6 +1442,7 @@ building_info_weapon_rack_wall,Text,,刀劍與鎚棒應當被展示。這套裝�
 building_info_wicker_bed,Text,,比茅草床略勝一籌，但依然簡陋且不算舒適。
 building_info_wicker_door,Text,,以柔韌枝條編成的脆弱門扉，略具保暖性，防禦力低但開關方便。
 building_info_wicker_floor,Text,,以枝條編製的地板，可作為二樓的平台使用。
+building_info_wicker_hanging_decoration,Text,,結合編織與籃編工藝的柳條裝飾，固定於兩個支點之間。
 building_info_wicker_mesh_floor,Text,,橫向的木格地板，能通風、排水並觀察上下層。
 building_info_wicker_roof,Text,,由成束枝條構成的屋頂，輕盈簡樸。
 building_info_wicker_stool,Text,,簡單的編織凳子。
@@ -1361,6 +1453,7 @@ building_info_wood_door,Text,,木門堅實且易於維修，提供良好的防�
 building_info_wood_floor,Text,,將粗糙木板平鋪並打磨，可成為平整的地板。
 building_info_wood_gate,Text,,以鉸鏈連接的木柵門，可雙開以拓寬通道。
 building_info_wood_gate_tall,Text,,高大堅固的木門，可有效阻擋牲畜與不速之客。
+building_info_wood_hanging_decoration,Text,,橫跨兩個支點之間的木造格柵裝飾，展現木質的溫潤與紋理。
 building_info_wood_ladder,Text,,雖不如樓梯穩固，但節省許多空間。
 building_info_wood_merlon,Text,,木製防禦柵欄，歷來皆能有效抵禦外敵入侵。
 building_info_wood_normal_grave,Text,,木製墓碑雖不長久，卻足以寄託哀思。
@@ -1388,10 +1481,13 @@ building_mesh_var_rotate,Text,,旋轉形狀
 building_mesh_var_shape,Text,,造型變化
 building_mesh_var_title,Text,,外觀變化
 building_name_advanced_research_table,Text,,高級研究桌
+building_name_ale_cask_tap,Text,,酒桶龍頭
+building_name_ale_stake,Text,,麥酒標樁
 building_name_animal_sleeping_spot_hay,Text,,動物休息處（乾草）
 building_name_apothecary_bench,Text,,藥劑師工作台
 building_name_apple_cropfield,Text,,蘋果樹
 building_name_archery_range,Text,,射箭場
+building_name_archery_range_tournament,Text,,射箭競技場
 building_name_armour_rack,Text,,盔甲架
 building_name_armourer_table,Text,,盔甲製作台
 building_name_backgammon_table,Text,,西洋雙陸棋桌
@@ -1406,6 +1502,7 @@ building_name_banner_leather_donkey,Text,,旗幟（驢皮）
 building_name_banner_leather_fox,Text,,旗幟（狐狸皮）
 building_name_banner_leather_goat,Text,,旗幟（山羊皮）
 building_name_banner_leather_hare,Text,,旗幟（野兔皮）
+building_name_banner_leather_horse,Text,,旗幟（馬皮）
 building_name_banner_leather_human,Text,,旗幟（人皮）
 building_name_banner_leather_polecat,Text,,旗幟（臭鼬皮）
 building_name_banner_leather_rat,Text,,旗幟（老鼠皮）
@@ -1425,6 +1522,7 @@ building_name_banner_wall_leather_donkey,Text,,牆旗（驢皮）
 building_name_banner_wall_leather_fox,Text,,牆旗（狐狸皮）
 building_name_banner_wall_leather_goat,Text,,牆旗（山羊皮）
 building_name_banner_wall_leather_hare,Text,,牆旗（野兔皮）
+building_name_banner_wall_leather_horse,Text,,牆旗（馬皮）
 building_name_banner_wall_leather_human,Text,,牆旗（人皮）
 building_name_banner_wall_leather_polecat,Text,,牆旗（臭鼬皮）
 building_name_banner_wall_leather_rat,Text,,牆旗（老鼠皮）
@@ -1434,6 +1532,7 @@ building_name_banner_wall_leather_wolf,Text,,牆旗（狼皮）
 building_name_banner_wall_linen,Text,,牆旗（亞麻布）
 building_name_banner_wall_wool,Text,,牆旗（羊毛）
 building_name_banner_wool,Text,,旗幟（羊毛）
+building_name_bards_podium,Text,,吟遊詩人舞台
 building_name_barley_cropfield,Text,,大麥田
 building_name_barn_door,Text,,穀倉門
 building_name_barrel_large,Text,,大型水桶
@@ -1470,6 +1569,7 @@ building_name_clay_brick_beam,Text,,紅磚拱樑
 building_name_clay_brick_blacksmith_station,Text,,鐵匠鋪（紅磚）
 building_name_clay_brick_brazier,Text,,火盆（紅磚）
 building_name_clay_brick_chimney,Text,,紅磚煙囪
+building_name_clay_brick_column,Text,,柱子（黏土磚）
 building_name_clay_brick_fire_pit,Text,,火坑（紅磚）
 building_name_clay_brick_fire_pit_round,Text,,圓形火坑（紅磚）
 building_name_clay_brick_floor,Text,,紅磚地板
@@ -1486,6 +1586,7 @@ building_name_clay_stair,Text,,黏土階梯
 building_name_clay_wall_element,Text,,黏土牆
 building_name_clay_window,Text,,黏土窗
 building_name_compost_making_station,Text,,堆肥堆
+building_name_cups_hang,Text,,懸掛裝飾杯架
 building_name_default_stockpile,Text,,預設儲物區
 building_name_dirt_slope,Text,,土坡
 building_name_dirt_voxel,Text,,土方
@@ -1528,11 +1629,18 @@ building_name_general_window,Text,,窗戶
 building_name_gold_brazier,Text,,火盆（金）
 building_name_gold_candle,Text,,燭台（金）
 building_name_gold_candle_wall,Text,,壁燭燈（金）
+building_name_gold_chandelier_hang,Text,,吊燈（金）
+building_name_gold_horn_lantern_hang,Text,,懸掛角燈（金）
+building_name_gold_horn_lantern_wall,Text,,壁掛角燈（金）
+building_name_gold_oil_lamp,Text,,油燈（金）
+building_name_gold_oil_lamp_wall,Text,,壁掛油燈（金）
 building_name_gold_torch,Text,,火炬（金）
 building_name_gold_torch_wall,Text,,壁掛火炬（金）
+building_name_grand_ trophy_rack_wall,Text,,大型戰利品掛架
 building_name_grand_research_table,Text,,宏偉研究桌
 building_name_grated_door,Text,,柵門
 building_name_grave,Text,,墳墓
+building_name_hanging_canopy_net,Text,,懸垂網篷
 building_name_hay_cropfield,Text,,高草叢
 building_name_hay_roof_half,Text,,茅草單斜屋頂
 building_name_hay_roof_whole,Text,,茅草屋頂
@@ -1540,14 +1648,21 @@ building_name_hay_rug_large,Text,,茅草墊
 building_name_hay_sleeping_spot,Text,,茅草床
 building_name_hay_wood_bed,Text,,木製茅草床
 building_name_herbs_cropfield,Text,,藥草田
+building_name_hex_hanging_decoration,Text,,異教符文花環
 building_name_hook,Text,,肉鉤
 building_name_ice_station,Text,,製冰盒
 building_name_iron_brazier,Text,,火盆（鐵）
 building_name_iron_candle,Text,,燭台（鐵）
 building_name_iron_candle_wall,Text,,壁燭燈（鐵）
 building_name_iron_chair,Text,,鐵椅
+building_name_iron_chandelier_hang,Text,,吊燈（鐵）
+building_name_iron_horn_lantern_hang,Text,,懸掛角燈（鐵）
+building_name_iron_horn_lantern_wall,Text,,壁掛角燈（鐵）
+building_name_iron_oil_lamp,Text,,油燈（鐵）
+building_name_iron_oil_lamp_wall,Text,,壁掛油燈（鐵）
 building_name_iron_torch,Text,,火炬（鐵）
 building_name_iron_tourch_wall,Text,,壁掛火炬（鐵）
+building_name_jousting_tournament,Text,,長槍比武競技場
 building_name_kiln,Text,,窯爐（黏土）
 building_name_large_bell,Text,,大鐘
 building_name_large_shrine_christian,Text,,大型贖罪教神壇
@@ -1566,6 +1681,7 @@ building_name_leather_donkey_rug_large,Text,,地毯（驢皮）
 building_name_leather_fox_rug_large,Text,,地毯（狐狸皮）
 building_name_leather_goat_rug_large,Text,,地毯（山羊皮）
 building_name_leather_hare_rug_large,Text,,地毯（野兔皮）
+building_name_leather_horse_rug_large,Text,,地毯（馬皮）
 building_name_leather_human_rug_large,Text,,地毯（人皮）
 building_name_leather_polecat_rug_large,Text,,地毯（臭鼬皮）
 building_name_leather_rat_rug_large,Text,,地毯（老鼠皮）
@@ -1575,6 +1691,7 @@ building_name_leather_wolf_rug_large,Text,,地毯（狼皮）
 building_name_librarian_book_stand,Text,,學者講台
 building_name_limestone_block_beam,Text,,石灰岩磚拱樑
 building_name_limestone_block_chimney,Text,,石灰岩磚煙囪
+building_name_limestone_block_column,Text,,柱子（石灰岩磚）
 building_name_limestone_block_floor,Text,,石灰岩磚地板
 building_name_limestone_block_merlon,Text,,石灰岩磚垛口
 building_name_limestone_block_stair,Text,,石灰岩磚階梯
@@ -1595,12 +1712,17 @@ building_name_limestone_stair,Text,,石灰岩階梯
 building_name_limestone_stove,Text,,爐灶（石灰岩）
 building_name_limestone_wall_element,Text,,石灰岩牆
 building_name_limestone_window,Text,,石灰岩窗
+building_name_linen_hanging_canopy_decoration,Text,,懸垂布幔（亞麻）
+building_name_linen_hanging_decoration,Text,,彩旗掛飾（亞麻）
 building_name_linen_rug_large,Text,,地毯（亞麻）
+building_name_log_bench,Text,,原木長凳
+building_name_log_stool,Text,,樹樁凳
 building_name_map_table,Text,,製圖桌
 building_name_maple_cropfield,Text,,野楓
 building_name_marble_decorative_floor,Text,,裝飾大理石地磚
 building_name_market_centar_marker,Text,,市集十字架
 building_name_medical_bed,Text,,醫療病床
+building_name_melee_pit_tournament,Text,,近戰格鬥競技場
 building_name_merchant_table,Text,,商人桌
 building_name_merchants_stall,Text,,商販攤位
 building_name_metal_grated_platform,Text,,金屬格柵平台
@@ -1620,11 +1742,17 @@ building_name_oil_press,Text,,榨油機
 building_name_oil_trap,Text,,火焰陷阱
 building_name_oil_trap_greek_fire,Text,,希臘火陷阱
 building_name_ornate_bookshelf,Text,,華麗書架
+building_name_ornate_clay_brick_column,Text,,華麗柱子（黏土磚）
+building_name_ornate_limestone_block_column,Text,,華麗柱子（石灰岩磚）
 building_name_ornate_wood_beam,Text,,雕飾木樑
+building_name_ornate_wood_column,Text,,華麗柱子（木）
+building_name_ornate_wood_wall_panel,Text,,華麗花窗格護牆板
 building_name_pagan_ritual_circle,Text,,橡木教儀式環
 building_name_painting_vertical_wall,Text,,畫作
 building_name_pen_marker,Text,,畜欄標記
+building_name_pewter_display_shelf,Text,,錫器展示架
 building_name_pine_cropfield,Text,,蘇格蘭松
+building_name_plaster_wall_panel,Text,,木條灰泥護牆板
 building_name_portcullis,Text,,吊閘
 building_name_practice_dummy,Text,,練習假人
 building_name_prison_marker,Text,,牢房標記
@@ -1636,6 +1764,8 @@ building_name_pyre,Text,,柴堆火葬台
 building_name_quality_bed,Text,,優質床
 building_name_quality_bed_linen,Text,,優質床（亞麻）
 building_name_quality_bed_wool,Text,,優質床（羊毛）
+building_name_quality_bench_linen,Text,,優質靠背長椅（亞麻）
+building_name_quality_bench_wool,Text,,優質靠背長椅（羊毛）
 building_name_quality_chair,Text,,優質椅
 building_name_quality_chair_linen,Text,,優質椅（亞麻）
 building_name_quality_chair_wool,Text,,優質椅（羊毛）
@@ -1674,7 +1804,12 @@ building_name_sign_wall,Text,,牆面招牌
 building_name_silver_brazier,Text,,火盆（銀）
 building_name_silver_candle,Text,,燭台（銀）
 building_name_silver_candle_wall,Text,,壁燭燈（銀）
+building_name_silver_chandelier_hang,Text,,吊燈（銀）
+building_name_silver_horn_lantern_hang,Text,,懸掛角燈（銀）
+building_name_silver_horn_lantern_wall,Text,,壁掛角燈（銀）
 building_name_silver_mirror_wall,Text,,壁掛鏡
+building_name_silver_oil_lamp,Text,,油燈（銀）
+building_name_silver_oil_lamp_wall,Text,,壁掛油燈（銀）
 building_name_silver_torch,Text,,火炬（銀）
 building_name_silver_torch_wall,Text,,壁掛火炬（銀）
 building_name_skep,Text,,蜂籠
@@ -1686,6 +1821,7 @@ building_name_smokehouse_default,Text,,煙燻屋
 building_name_sparing_area,Text,,對練場
 building_name_spirit_destilary,Text,,蒸餾酒廠
 building_name_stage,Text,,舞台
+building_name_standing_barrel,Text,,直立木桶桌
 building_name_standing_bookshelf,Text,,立式書架
 building_name_standing_decoration_pagan,Text,,橡木教神像
 building_name_statue_fate_stone,Text,,命運石像
@@ -1697,8 +1833,11 @@ building_name_statue_pagan_stone,Text,,異教石雕像
 building_name_statue_pagan_wood,Text,,異教木雕像
 building_name_statue_wall,Text,,牆面浮雕
 building_name_statue_woman,Text,,女子雕像
+building_name_stick_column,Text,,柱子（木枝）
 building_name_stick_ladder,Text,,木棍梯
 building_name_stick_trap,Text,,木樁陷阱
+building_name_stone_bench,Text,,長凳（石）
+building_name_stone_bench_back,Text,,靠背長椅（石）
 building_name_stone_brazier,Text,,火盆（石灰岩）
 building_name_stone_brick_brazier,Text,,火盆（石灰岩磚）
 building_name_stone_brick_fire_pit,Text,,火坑（石灰岩磚）
@@ -1723,10 +1862,15 @@ building_name_strategy_table,Text,,戰略桌
 building_name_sundial,Text,,日晷
 building_name_tall_gate,Text,,高的大門
 building_name_tapestry_vertical_wall,Text,,壁掛掛毯
+building_name_tavern_counter,Text,,酒館櫃台
 building_name_trophy_rack_wall,Text,,裝飾獎盃架
 building_name_trough,Text,,飼料槽
 building_name_unmarked_grave,Text,,無名墓
+building_name_viewing_stands_quality_linen,Text,,優質觀賽看台
+building_name_viewing_stands_quality_wool,Text,,優質觀賽看台
+building_name_viewing_stands_wood,Text,,觀賽看台
 building_name_wall_bookshelf,Text,,壁掛書架
+building_name_wall_bottle_rack,Text,,壁掛酒瓶架
 building_name_wall_decoration_christian,Text,,贖罪教牆飾
 building_name_wall_decoration_pagan,Text,,橡木教牆飾
 building_name_wall_instrument_shelf,Text,,樂器架
@@ -1735,6 +1879,7 @@ building_name_wall_mirror,Text,,壁掛鏡
 building_name_wall_pottery_shelf,Text,,陶器架
 building_name_wall_stone_lion_head,Text,,石獅頭雕
 building_name_wall_tapestry,Text,,壁掛掛毯
+building_name_wall_tavern_sign,Text,,酒館招牌
 building_name_wall_tool_shelf,Text,,工具架
 building_name_war_chest,Text,,戰爭箱
 building_name_warden_desk,Text,,典獄長書桌
@@ -1744,25 +1889,33 @@ building_name_weapon_rack,Text,,武器架
 building_name_weapon_rack_single_wall,Text,,裝飾用武器架
 building_name_weapon_rack_wall,Text,,壁掛武器架
 building_name_wicker_bed,Text,,柳編床
+building_name_wicker_bench,Text,,長凳（柳條）
+building_name_wicker_bench_back,Text,,靠背長椅（柳條）
 building_name_wicker_door,Text,,藤門
 building_name_wicker_fence,Text,,籬笆（柳編）
 building_name_wicker_fence_gate,Text,,籬笆門（柳編）
 building_name_wicker_floor,Text,,柳編地板
+building_name_wicker_hanging_decoration,Text,,柳條花環掛飾
 building_name_wicker_mesh_floor,Text,,柳編格柵地板
 building_name_wicker_roof_half,Text,,柳編單斜屋頂
 building_name_wicker_roof_whole,Text,,柳編屋頂
 building_name_wicker_stool,Text,,柳編凳
+building_name_wicker_wall_panel,Text,,編織柳條護牆板
 building_name_willow_cropfield,Text,,柳樹
 building_name_wood_beam,Text,,木樑
+building_name_wood_bench,Text,,長凳（木）
+building_name_wood_bench_back,Text,,靠背長椅（木）
 building_name_wood_candle,Text,,燭台（木）
 building_name_wood_candle_wall,Text,,壁燭燈（木）
 building_name_wood_chair,Text,,木椅
+building_name_wood_column,Text,,柱子（木）
 building_name_wood_door,Text,,木門
 building_name_wood_fence,Text,,籬笆（木）
 building_name_wood_fence_gate,Text,,籬笆門（木）
 building_name_wood_floor,Text,,木地板
 building_name_wood_gate,Text,,大門
 building_name_wood_gate_tall,Text,,高的大門
+building_name_wood_hanging_decoration,Text,,木造裝飾橫樑
 building_name_wood_ladder,Text,,木梯
 building_name_wood_merlon,Text,,木垛口
 building_name_wood_normal_grave,Text,,木製墓碑
@@ -1783,12 +1936,16 @@ building_name_wood_torch,Text,,火炬（木）
 building_name_wood_torch_wall,Text,,壁掛火炬（木）
 building_name_wood_trap,Text,,木製陷阱
 building_name_wood_wall_element,Text,,木牆
+building_name_wood_wall_panel,Text,,木板條護牆板
 building_name_wood_window,Text,,木窗
 building_name_wooden_stair_square,Text,,木方形階梯
 building_name_wooden_well,Text,,木製水井
 building_name_woodwork_bench,Text,,木工工作台
+building_name_wool_hanging_canopy_decoration,Text,,懸垂布幔（羊毛）
+building_name_wool_hanging_decoration,Text,,彩旗掛飾（羊毛）
 building_name_wool_rug_large,Text,,地毯（羊毛）
 building_no_material_info,Text,,尚無法建造 {0} 。缺少所需材料。
+building_part_of_event_warning,Text,,在 <event_name> 進行期間無法執行此操作
 building_phase_0,Text,,藍圖
 building_phase_1,Text,,藍圖階段
 building_phase_2,Text,,建造階段
@@ -1818,16 +1975,19 @@ can_not_draft_defeated_worker,Text,,在獲勝的敵人離開地圖之前，你�
 can_not_draft_fist_fight_hour,Text,,正在鬥毆中的居民無法被徵召。
 can_not_execute_order_on_self,Text,,無法對自己執行指令
 cancel_caravan_confirm,Text,,此操作將中止商隊組成，是否繼續？
+cannot_assign_mount_reasons,Text,,無法指派為坐騎：<reasons>
 cannot_build_on_edge,Text,,無法在地圖邊緣放置建築
 cannot_build_on_top_layer,Text,,已達最高高度，無法再建造
 cannot_change_during_raid,Text,,攻擊期間無法加速遊戲速度
 cannot_dig_bedrock,Text,,已達基岩層，無法繼續開挖
 cannot_dig_edge,Text,,無法在地圖邊緣標記開採
 cannot_extingush_greek_fire,Text,,希臘火無法撲滅
+cannot_mount_reasons,Text,,無法騎乘此動物：<reasons>
 cannot_negotiate_broker_level_too_low,Text,,只有你的掮客能進行談判
 cannot_negotiate_with_leaving_npc,Text,,無法與離開中的角色談判
 cannot_negotiate_with_non_broker,Text,,只有你的掮客能進行談判
 cannot_passive_production,Text,,無法優先處理被動生產
+cannot_pet_tournament_animal,Text,,牠正在參加競技大會。
 cannot_place_stockpile_on_edge,Text,,無法在地圖邊緣放置儲藏區
 cannot_plant_on_edge,Text,,無法在地圖邊緣種植作物
 cannot_refuel,Text,,無法補充燃料，資源不足
@@ -1858,6 +2018,7 @@ caravan_food_info_animals,Text,,商隊中的動物會沿途自行覓食
 caravan_form,Text,,組成商隊
 caravan_gift_giving_more,Text,,你確定要繼續交易嗎？你提供的物品價值高於所獲得的物品。
 caravan_gift_message,Text,,給予商人比收到更多的價值將被視為禮物，並會改善與 <faction_name> 的關係。
+caravan_haste_tooltip,Text,,指示商隊急行軍。這會大幅降低載貨容量，但能加快抵達速度並降低遭遇伏擊的機率。
 caravan_is_already_forming,Text,,已有商隊正在組建前往該目的地
 caravan_is_already_going,Text,,已有商隊正在前往該目的地
 caravan_leave_map,Text,,離開此地
@@ -1878,11 +2039,17 @@ caravan_message_no_gifts,Text,,<faction_name> 不再接受你的任何禮物
 caravan_message_one_settler,Text,,至少需選擇一名健康的居民組成商隊
 caravan_message_settler,Text,,定居點中必須至少保留一名健康居民
 caravan_message_wont_barter,Text,,<faction_name> 不願與你的商隊交易。
+caravan_mount_count_info,Text,,商隊中可供騎乘的動物數量
+caravan_mounts_count,Text,,坐騎數量
+caravan_mounts_tooltip,Text,,指示商隊成員在旅途中騎乘動物。部分坐騎能帶來更高的速度加成。商隊的行進速度取決於最慢的坐騎；被騎乘的動物無法發揮完整的載貨容量。
 caravan_prisoner_already_forming,Text,,此囚犯已屬於另一支商隊
 caravan_prisoner_stuck,Text,,此囚犯無法加入商隊，因為他無法到達地圖邊緣離開
+caravan_protected_by,Text,,前往此地點的商隊受到 <faction_name> 的保護
 caravan_return_home_in,Text,,商隊將於以下時間開始返程
 caravan_send_home_tooltip,Text,,返回
 caravan_send_tooltip,Text,,派出商隊
+caravan_speed_percentage,Text,,商隊速度
+caravan_speed_percentage_info,Text,,商隊速度取決於行進最慢的成員
 caravan_status,Text,,商隊狀態
 caravan_status_arrived,Text,,已抵達
 caravan_status_beingambushed,Text,,遭伏擊
@@ -1900,8 +2067,10 @@ caravan_trip_info,Text,,商隊前往目的地所需的時間。返程所需時�
 caravan_value,Text,,物品總價值
 caravan_value_info,Text,,商隊所載物資的總價值
 caravan_worker_already_forming,Text,,此居民已屬於另一支商隊
+caravan_worker_count_info,Text,,商隊中的人類成員數量
 caravan_worker_stuck,Text,,此居民無法加入商隊，因為他無法到達地圖邊緣離開
 caravan_workers,Text,,商隊成員
+caravan_workers_count,Text,,成員數量
 carcass_effector,Text,,屍體
 carried_to_bed_pattern,Text,,<agent_name> 將昏迷的 <target_name> 抬到床上
 carrying_adjective _1,Text,,昏迷
@@ -1929,6 +2098,13 @@ carrying_verb_6,Text,,快速救回
 carrying_verb_7,Text,,抓起
 carrying_verb_8,Text,,收集
 carrying_verb_9,Text,,帶回
+celebration_couple,Text,,新婚佳偶
+celebration_fight_started,Text,,慶典上爆發了鬥毆衝突！
+celebration_guest,Text,,賓客
+celebration_guest_warrior,Text,,戰士賓客
+celebration_priest,Text,,牧師
+celebration_shaman,Text,,德魯伊
+celebration_troubadour,Text,,吟遊詩人
 center_of_power,Text,,權力中心
 character_advanced_customization,Text,,進階自訂
 character_facial_hair,Text,,鬍鬚
@@ -1978,6 +2154,7 @@ circle_of_avalon_heavy_medium,Text,,殘暴暴徒
 circle_of_avalon_heavy_very_hard,Text,,兇殘暴徒
 circle_of_avalon_info,Text,,亞瑟·潘德拉剛與他高貴的王廷象徵著不列顛的黃金時代。阿瓦隆之環堅信應重現騎士精神與榮譽之道。相傳昔日梅林以先見之明看見巨龍在沃提根城堡下爭鬥，如今，他的德魯伊繼承者們被召喚起來，誓要復興古老的信仰，為這漸入黑暗的時代帶來一縷光明。\n
 circle_of_avalon_name,Text,,阿瓦隆之環
+claim_structure_confirm,Text,,你要佔領這座建築嗎？佔領後居民即可與其互動。
 closed_window_info,Text,,關閉的窗戶能保持室內溫暖，特別適合冬季。
 clothing_effector,Text,,衣物
 cold_effector,Text,,寒冷
@@ -2133,6 +2310,8 @@ cultural_influence_unlock_in_ui,Text,,在此地區的學術聲望正提升中
 current_phase,Text,,目前生長階段
 custom_heraldry_info,Text,,將自訂的 PNG 放入：\n<b>\\StreamingAssets\\HeraldryCustomSymbols</b>\n即可在自訂圖案列表中顯示。
 cut_artery_name,Text,,動脈割裂
+daily_wage,Text,,日薪
+daily_wages_total,Text,,每日總薪資
 dam_built_bbt,Text,,河流因水壩而阻斷。
 damage,Text,,傷害
 damage_per_second,Text,,每秒傷害
@@ -2191,6 +2370,12 @@ delete_local_mod_prompt,Text,,確定要從本機刪除此模組嗎？
 delete_profile,Text,,刪除設定檔
 delete_remote_mod_prompt,Text,,確定要取消訂閱此模組嗎？這樣做也會刪除本機副本。
 delete_save_prompt,Text,,刪除此存檔？
+deliver_goods_caravan_prompt,Text,,你的商隊攜帶了 <goods>。要立即交付給 <faction_name> 嗎？
+deliver_goods_caravan_prompt_no,Text,,暫時不要
+deliver_goods_caravan_prompt_yes,Text,,是的，立即交付
+deliver_livestock_caravan_prompt,Text,,你的商隊攜帶了 <goods>。要將家畜移交給 <faction_name> 嗎？
+deliver_prisoner_caravan_prompt,Text,,你的商隊押送了 <goods>。要將他們移交給 <faction_name> 嗎？
+demand_time,Text,,指定時間
 demo_end_message,Text,,感謝您遊玩《Going Medieval》試玩版。請務必將遊戲加入願望清單或關注我們的 Discord，以掌握遊戲開發與更新的最新動態 
 demo_exit_message,Text,,"感謝您試玩《Going Medieval》！\n在完整版遊戲中繼續將您的聚落建設成強大的殖民地吧。\n請關注我們的 <link=""web_discord_link""><style=LinkWorker>Discord</style></link> 以獲取開發更新資訊。"
 demo_start_message,Text,,<b><uppercase>歡迎來到《Going Medieval》試玩版！</b></uppercase> \n每個聚落只能遊玩到第一年春天結束。\n此外，請注意試玩版中無法使用部分功能。\n希望您喜歡我們為您準備的這小部分遊戲內容。 \n您將能在完整的 v1.0 版本中繼續您的試玩版進度。
@@ -2241,6 +2426,7 @@ dev_enable_manual_commander_input,Text,,手動輸入
 dev_enable_manual_construct_commander_input,Text,,手動建造輸入
 dev_enable_manual_dig_commander_input,Text,,手動挖掘輸入
 dev_enemy_spawn,Text,,選擇要生成的 NPC：
+dev_envoys,Text,,使節要求
 dev_event_all_dead,Text,,全軍覆沒
 dev_event_all_dead_second_map,Text,,全軍覆沒（次要地圖）
 dev_event_bard_visitor,Text,,吟遊詩人
@@ -2340,6 +2526,7 @@ dev_fill_storage,Text,,填滿儲存區
 dev_fill_workers_food_storage,Text,,填滿村民食物袋
 dev_finish_all_blueprints,Text,,完成所有藍圖
 dev_fish,Text,,魚
+dev_force_animal_next_phase,Text,,強制動物進入下一成長階段
 dev_force_crop_harvest_phase_off,Text,,強制收成階段：關閉
 dev_force_crop_harvest_phase_on,Text,,強制收成階段：開啟
 dev_force_exception,Text,,強制觸發例外錯誤
@@ -2544,6 +2731,8 @@ dev_spawn_animal,Text,,生成動物
 dev_spawn_bard_visitor,Text,,生成吟遊詩人
 dev_spawn_blank_npc,Text,,生成空白 NPC
 dev_spawn_enemy,Text,,生成 1 名敵人
+dev_spawn_envoy,Text,,生成使節
+dev_spawn_envoy_random,Text,,隨機要求
 dev_spawn_event,Text,,觸發事件
 dev_spawn_fish,Text,,在指定位置生成魚類
 dev_spawn_item,Text,,在指定位置生成物品
@@ -2551,6 +2740,7 @@ dev_spawn_map_marker,Text,,生出地圖標記
 dev_spawn_materials_with_building_off,Text,,隨建築生出材料：關閉
 dev_spawn_materials_with_building_on,Text,,隨建築生出材料：開啟
 dev_spawn_mature_plant,Text,,在點上生出成熟植物
+dev_spawn_mercenary_npc,Text,,生成傭兵
 dev_spawn_particle_system,Text,,生成粒子系統
 dev_spawn_plant,Text,,在指定位置生成植物
 dev_spawn_random_raid,Text,,生成簡易突襲事件
@@ -2628,6 +2818,7 @@ dev_tooltip_fill_workers_food_storage,Text,,用 1 份便攜餐點填滿所有村
 dev_tooltip_finish_all_blueprints,Text,,將所有已完成的藍圖直接轉為建築
 dev_tooltip_finish_animal_production,Text,,滑鼠點擊時強制完成動物生產。
 dev_tooltip_fish,Text,,滑鼠點擊時生成選定的魚類。
+dev_tooltip_force_animal_next_phase,Text,,點擊動物時強制其進入下一成長階段（幼年轉為成年）
 dev_tooltip_force_crop_harvest_phase,Text,,強制作物進入收穫階段。
 dev_tooltip_force_exception,Text,,強制觸發例外錯誤。
 dev_tooltip_force_plant_crops,Text,,開啟時，放置和擴展的作物將自動播種
@@ -2711,12 +2902,15 @@ dev_tooltip_skill,Text,,滑鼠點擊時，依選定數值調整居民的此技�
 dev_tooltip_spawn_animal,Text,,滑鼠點擊時生成動物。
 dev_tooltip_spawn_blank_npc,Text,,滑鼠點擊時生成空白 NPC。
 dev_tooltip_spawn_enemy,Text,,滑鼠點擊時生成敵人。
+dev_tooltip_spawn_envoy,Text,,生成一名帶有特定外交要求的使節
+dev_tooltip_spawn_envoy_random,Text,,生成一名帶有隨機合格要求的使節（與使節遊戲事件相同）
 dev_tooltip_spawn_event,Text,,觸發所選事件。
 dev_tooltip_spawn_fish,Text,,滑鼠點擊時生成魚類。
 dev_tooltip_spawn_item,Text,,滑鼠點擊時生成物品。
 dev_tooltip_spawn_item_quality,Text,,滑鼠點擊時生成所選品質的物品。
 dev_tooltip_spawn_materials_with_building,Text,,若開啟，將在藍圖放置時生成所需材料
 dev_tooltip_spawn_mature_plant,Text,,在點上生出完全成長的植物
+dev_tooltip_spawn_mercenary_npc,Text,,在指定位置生成所選類型的傭兵
 dev_tooltip_spawn_particle_system,Text,,滑鼠點擊時生成所選的粒子效果。
 dev_tooltip_spawn_plant,Text,,滑鼠點擊時生成植物。
 dev_tooltip_spawn_resource,Text,,滑鼠點擊時生成資源堆。
@@ -2793,13 +2987,33 @@ dialogOptionEffect_AnimalRaidImminent,Text,,<style=DefaultRed>一群野獸抵達
 dialogOptionEffect_Autumn,Text,,<b>秋季</b>\n - 氣溫適中。常有降雨與濃霧。可能出現雷暴與雹暴。
 dialogOptionEffect_NegativeMood,Text,,<style=DefaultRed>部分居民可能獲得負面心情效果</style>
 dialogOptionEffect_NewWorker,Text,,<style=DefaultGreen>一名新居民將加入你的定居點</style>
+dialogOptionEffect_NpcGroupSpawn,Text,,一群旅人將出現在你的聚落
 dialogOptionEffect_PositiveMood,Text,,<style=DefaultGreen>因為伸出援手，你的居民將獲得正面心情效果</style>
 dialogOptionEffect_PossibleRaid,Text,,<style=DefaultRed>數日內可能遭受攻擊</style>
 dialogOptionEffect_RaidImminent,Text,,<style=DefaultRed>敵人已抵達並將攻擊你的定居點</style>
 dialogOptionEffect_Spring,Text,,<b>春季</b>\n - 氣溫適中。常有降雨與濃霧。小概率出現雹暴。 
 dialogOptionEffect_Summer,Text,,<b>夏季</b>\n - 高溫。可能發生熱浪。建議地下儲藏，以在炎夏保持食物新鮮。仲夏日最長，太陽最高。 
 dialogOptionEffect_Winter,Text,,<b>冬季</b>\n - 低溫。大概率降雪與暴風雪，並可能出現嚴寒。低溫下作物停止生長，務必在入冬前充分播種與收穫。仲冬夜最長，日照角度低、供熱較少。
+dialogOptionEffect_diplomacy_demand_ambush_enemy_faction_info,Text,,派遣商隊前往標記地點進行伏擊。
+dialogOptionEffect_diplomacy_demand_clear_bandit_camp_info,Text,,<faction_name> 要求清除他們領地附近的一座強盜營地。\n\n請在 <demand_time> 內摧毀區域地圖上標記的營地。
+dialogOptionEffect_diplomacy_demand_deal_with_enemy_group_info,Text,,派遣商隊前往標記地點參戰。
+dialogOptionEffect_diplomacy_demand_deliver_goods_info,Text,,<faction_name> 要求交付 <goods_demanded>。\n\n請在 <demand_time> 內將物資送往他們的任一聚落（<demand_settlements>）。
+dialogOptionEffect_diplomacy_demand_deliver_goods_to_place_info,Text,,<faction_name> 要求交付 <goods_demanded>。\n\n請在 <demand_time> 內將物資送往（<demand_settlements>）。
+dialogOptionEffect_diplomacy_demand_deliver_livestock_info,Text,,<faction_name> 要求交付 <goods_demanded>。\n\n請在 <demand_time> 內將動物趕往他們的任一聚落（<demand_settlements>）。
+dialogOptionEffect_diplomacy_demand_hand_over_prisoner_info,Text,,<faction_name> 要求你的聚落移交一名囚犯。\n\n請在 <demand_time> 內派遣商隊將囚犯押送至他們的任一聚落（<demand_settlements>）。
+dialogOptionEffect_diplomacy_demand_lend_settler_info,Text,,<faction_name> 需要一名勞工協助。\n\n請在 <demand_time> 內派遣商隊將你的一名居民送往他們的聚落（<demand_settlements>）。
+dialogOptionEffect_diplomacy_favour_attack_bandits_info,Text,,在一年期限內，你可以動用此人情請他們代為清除一座強盜營地，無需出動你自己的戰士，事後再派商隊前往搜刮即可。
+dialogOptionEffect_diplomacy_favour_caravan_protection_info,Text,,在協議有效期間，他們的戰士將巡守通往其村莊的道路，保護你的貿易商隊免受伏擊。
+dialogOptionEffect_diplomacy_favour_deliver_goods_info,Text,,你可以選擇想要獲得的物資。<goods_value>
+dialogOptionEffect_diplomacy_favour_deliver_livestock_info,Text,,你可以選擇想要獲得的動物。<goods_value>
+dialogOptionEffect_diplomacy_favour_deliver_objective_item_info,Text,,他們將尋獲你當前宏偉目標所需的稀有物品並送交給你。
+dialogOptionEffect_diplomacy_favour_help_defense_next_raid_info,Text,,當下次敵軍襲擊來臨時，他們會派遣戰士與你並肩作戰。此承諾將持續有效，直到被使用或協議到期為止。
+dialogOptionEffect_diplomacy_favour_help_offense_next_siege_info,Text,,在你下次進攻敵方聚落或強盜營地時，他們的戰士將會免費加入並與你並肩作戰。
+dialogOptionEffect_diplomacy_favour_peace_info,Text,,履行此協議以結束敵對狀態，並改善與該陣營的關係。
+dialogOptionEffect_diplomacy_favour_send_settlers_info,Text,,他們將派遣一名族人永久加入你的聚落。
 dialogOptionEffect_error_build_map_table,Text,,建造一張<style=Shortcut>地圖桌</style>以查看地區地圖。
+dialog_saturation_multiple_item,Text,,<style=DefaultOrange>交易 <items> 與 <last_item> 將使 <village> 的市場飽和度達到 <saturation></style>
+dialog_saturation_one_item,Text,,<style=DefaultOrange>交易 <item> 將使 <village> 的市場飽和度達到 <saturation></style>
 died_friend_pattern,Text,,<agent_name> 對 <target_name> 的死感到萬分悲痛
 died_neutral_pattern,Text,,<agent_name> 為 <target_name> 的死感到難過
 died_rival_pattern,Text,,<agent_name> 對 <target_name> 的死感到高興
@@ -2872,7 +3086,92 @@ difficulty_standard,Text,,標準
 difficulty_weight_info,Text,,這代表事件被觸發的加權機率。基值越大，該事件越常發生。請注意：若所有事件皆設定為最高權重，則觸發機率相等。權重還會受其他系統影響，如陣營友好度、季節、地圖類型、居民數等。
 dig_failed,Text,,開採資源損毀
 dig_resource_health,Text,,耐久度
+diplomacy_active_deals,Text,,進行中的協議
+diplomacy_bandit_camp_progress,Text,,擊敗強盜營地的敵軍
+diplomacy_cancel_deal_prompt,Text,,要背棄與 <faction_name> 的協議嗎？友好度將下降 <penalty>。
+diplomacy_deal_called_off_friendliness_notification,Text,,<faction_name> 已取消你們之間的協議，不再需要完成「<demand_name>」。
+diplomacy_deal_pending,Text,,履行協議
+diplomacy_deal_timed_out_notification,Text,,與 <faction_name> 的協議已逾期！未能在時限內完成「<demand_name>」。
+diplomacy_demand_ambush_enemy_faction_desc,Text,,<faction_name> 要求你伏擊一支敵方商隊。\n\n請在 <demand_time> 內前往區域地圖上的標記地點進行伏擊。
+diplomacy_demand_ambush_enemy_faction_name,Text,,伏擊敵對陣營
+diplomacy_demand_clear_bandit_camp_desc,Text,,派遣商隊摧毀標記的強盜營地。
+diplomacy_demand_clear_bandit_camp_name,Text,,清除強盜營地
+diplomacy_demand_deal_with_enemy_group_desc,Text,,<faction_name> 請求你在前哨衝突中支援他們。\n\n請在 <demand_time> 內進入區域地圖上的標記地點，協助他們的戰士擊敗敵軍。
+diplomacy_demand_deal_with_enemy_group_name,Text,,並肩作戰
+diplomacy_demand_deliver_goods_desc,Text,,派遣攜帶指定物資的商隊
+diplomacy_demand_deliver_goods_name,Text,,交付物資
+diplomacy_demand_deliver_goods_to_place_desc,Text,,派遣攜帶指定物資的商隊
+diplomacy_demand_deliver_goods_to_place_name,Text,,交付物資至指定地點
+diplomacy_demand_deliver_livestock_desc,Text,,派遣攜帶對方所求動物的商隊
+diplomacy_demand_deliver_livestock_name,Text,,交付家畜
+diplomacy_demand_hand_over_prisoner_desc,Text,,派遣押送指定囚犯的商隊
+diplomacy_demand_hand_over_prisoner_name,Text,,移交囚犯
+diplomacy_demand_lend_settler_caravan_will_be_abandoned,Text,,<style=Desc><settler_name> 是商隊的最後一名成員。將其借出將會解散商隊，且你將失去商隊攜帶的所有資源（<resource_list>）。</style>
+diplomacy_demand_lend_settler_desc,Text,,將商隊中的一名居民借調給他們。
+diplomacy_demand_lend_settler_name,Text,,借調居民
+diplomacy_demand_lend_settler_progress,Text,,<count> 人可用
+diplomacy_demand_prisoner_progress,Text,,<count> 人可用
+diplomacy_dialog_ambush_enemy_faction_target_info,Text,,你將伏擊的目標陣營為 <faction_name>（<friendliness>）
+diplomacy_dialog_deal_with_enemy_group_target_info,Text,,你將交戰的目標陣營為 <faction_name>（<friendliness>）
+diplomacy_dialog_demands_body,Text,,<faction_name> 詢問 <settlement_name> 願意提供什麼作為回報。
+diplomacy_dialog_demands_title,Text,,外交要求
+diplomacy_dialog_favour_cost,Text,,作為回報，你必須交付 <goods_demanded>。
+diplomacy_dialog_favours_body,Text,,<faction_name> 想知道 <settlement_name> 有什麼請求。
+diplomacy_dialog_favours_title,Text,,外交提議
+diplomacy_dialog_lend_settler_body,Text,,<settlement_name> 要從這支商隊中借調哪位居民？
+diplomacy_dialog_lend_settler_caravan_will_be_abandoned,Text,,這是商隊的最後一名成員。將其借出將會解散商隊，且你將失去商隊攜帶的所有資源。
+diplomacy_dialog_lend_settler_title,Text,,選擇要借調的居民
+diplomacy_dialog_minimum_wealth,Text,,交付物資的總價值必須至少達到 <required>
+diplomacy_dialog_owned_wealth_tooltip,Text,,你目前擁有 <value>
+diplomacy_dialog_prisoner_body,Text,,<settlement_name> 要將哪名囚犯移交給 <faction_name>？
+diplomacy_dialog_prisoner_title,Text,,選擇囚犯
+diplomacy_dialog_resource_body,Text,,<settlement_name> 要向 <faction_name> 交付哪些物資？
+diplomacy_dialog_resource_title,Text,,外交物資
+diplomacy_dialog_shipment_worth,Text,,價值 <required>
+diplomacy_dialog_trader_type_body,Text,,你偏好哪一類型的物資？<faction_name> 將根據你承諾的回報價值，為你送來相應價值的物資。
+diplomacy_dialog_trader_type_title,Text,,物資交付
+diplomacy_effect_permanent,Text,,永久
+diplomacy_favour_agreed_delivery,Text,,他們將交付 <goods_type>。<goods_value>
+diplomacy_favour_attack_bandits_name,Text,,剿滅強盜營地
+diplomacy_favour_caravan_protection_name,Text,,商隊護衛
+diplomacy_favour_deliver_goods_info,Text,,你可以選擇想要獲得的物資，價值 <goods_value>。
+diplomacy_favour_deliver_goods_name,Text,,資源
+diplomacy_favour_deliver_livestock_info,Text,,你可以選擇想要獲得的動物，價值 <goods_value>。
+diplomacy_favour_deliver_livestock_name,Text,,動物
+diplomacy_favour_deliver_objective_item_name,Text,,稀有物品
+diplomacy_favour_due_in,Text,,剩餘期限
+diplomacy_favour_expired_notification,Text,,來自 <faction_name> 的人情已過期：「<favour_name>」已失效。
+diplomacy_favour_fulfill,Text,,履行
+diplomacy_favour_help_defense_next_raid_name,Text,,協防助戰
+diplomacy_favour_help_offense_next_siege_name,Text,,助陣進攻
+diplomacy_favour_in_return,Text,,作為回報，他們提供
+diplomacy_favour_peace_name,Text,,和平協議
+diplomacy_favour_revoked_friendliness_notification,Text,,<faction_name> 已撤回他們的人情：「<favour_name>」已失效
+diplomacy_favour_send_settlers_name,Text,,新居民
+diplomacy_favour_you_must,Text,,你必須
+diplomacy_group_armour,Text,,護甲
+diplomacy_group_beverages,Text,,提神飲品
+diplomacy_group_books,Text,,書籍
+diplomacy_group_clothing,Text,,服飾
+diplomacy_group_furniture,Text,,家具
+diplomacy_group_grazing_livestock,Text,,放牧家畜
+diplomacy_group_medicine,Text,,醫藥
+diplomacy_group_pack_animals,Text,,馱獸
+diplomacy_group_poultry,Text,,家禽
+diplomacy_group_prepared_food,Text,,熟食料理
+diplomacy_group_raw_food,Text,,生鮮食材
+diplomacy_group_textiles,Text,,紡織品
+diplomacy_group_wealth_demanded,Text,,價值 <required> 的 <resource>
+diplomacy_group_wealth_progress,Text,,<resource> <stockpiled>/<required>
+diplomacy_group_weapons,Text,,武器
+diplomacy_objective_complete_notification,Text,,目標「<demand_name>」已完成！<faction_name> 將回報人情：<favour_name>。
+diplomacy_offer_in_return,Text,,作為回報，他們願意提供
+diplomacy_panel_title,Text,,外交
+diplomacy_siege_ally_offers_help,Text,,為履行你們之間的協議，他們將免費與你一同出征。
+diplomacy_target_prisoner,Text,,囚犯
+diplomacy_target_settler,Text,,居民
 dislocated_sholder_name,Text,,肩關節脫臼
+dismount,Text,,下馬
 distance_from_village,Text,,距離聚落（格）
 dont_cut,Text,,不要砍伐
 dont_harvest,Text,,不要收成
@@ -2880,6 +3179,7 @@ door_broken,Text,,此建築已損壞，在修復至最大耐久度的 80% 前無
 durability,Text,,耐久度
 early_acces_note,Text,,歡迎來到《Going Medieval》，感謝你的支持。\n請注意本作仍在積極開發中，部分內容可能尚未完成。我們會定期更新以加入新功能並持續強化體驗。若你遇到任何錯誤，請加入我們的 Discord 伺服器或透過遊戲內的回報工具告知我們。
 edit_Alcohol_profiles,Text,,編輯酒精飲品設定檔
+edit_AnimalApparel_profiles,Text,,編輯動物裝備方案
 edit_Apparel_profiles,Text,,編輯服裝設定檔
 edit_Armor_profiles,Text,,編輯護甲設定檔
 edit_Food_profiles,Text,,編輯食物設定檔
@@ -3294,6 +3594,7 @@ effector_name_ConLoseMotorHigh,Text,,嚴重的運動能力喪失
 effector_name_CongenialPositiveMoodEnter,Text,,令人安心的存在
 effector_name_CookedHumanMeat,Text,,以人肉烹調
 effector_name_DidJobWithPassion,Text,,工作熱情
+effector_name_DidntPayMercenaries,Text,,未獲勞務報酬
 effector_name_DrankAlcohol,Text,,普通酒精飲品
 effector_name_DrankHardAlcohol,Text,,烈酒
 effector_name_DrankMediumAlcohol,Text,,中度酒精
@@ -3392,6 +3693,8 @@ effector_name_Hot,Text,,炎熱
 effector_name_HotBloodedPerkEffector,Text,,過熱（熱血特性）
 effector_name_HotPositivePerkEffector,Text,,炎熱（耐熱特性）
 effector_name_Hungry,Text,,飢餓
+effector_name_HungryAustere,Text,,飢餓（清修特性）
+effector_name_HungryStout,Text,,飢餓（結實）
 effector_name_ImpairedMovementLow,Text,,輕度行動受損
 effector_name_ImpairedMovementMed,Text,,顯著行動受損
 effector_name_InChapelMoodMinus,Text,,踏入贖罪之教會的小教堂
@@ -3443,9 +3746,13 @@ effector_name_ListlessInvitedSelf,Text,,獲邀參加宴會
 effector_name_ListlessNotInvited,Text,,未獲邀參加宴會
 effector_name_MadeSomethigOutOfHumanLeather,Text,,用人皮做了東西
 effector_name_MalnutritionExtreme,Text,,營養不良（極度）
+effector_name_MalnutritionExtremeAustere,Text,,營養不良（極度）（清修特性）
 effector_name_MalnutritionMinor,Text,,營養不良（輕微）
+effector_name_MalnutritionMinorAustere,Text,,營養不良（輕微）（清修特性）
 effector_name_MalnutritionModerate,Text,,營養不良（中度）
+effector_name_MalnutritionModerateAustere,Text,,營養不良（中度）（清修特性）
 effector_name_MalnutritionSevere,Text,,營養不良（嚴重）
+effector_name_MalnutritionSevereAustere,Text,,營養不良（嚴重）（清修特性）
 effector_name_MessyEaterEnterNegative,Text,,吃相難看
 effector_name_MessyEaterEnterPositive,Text,,吃相難看
 effector_name_MessyEaterStomachDmg,Text,,吃相難看
@@ -3460,6 +3767,7 @@ effector_name_NewVillagerInitialOptimisam,Text,,初來乍到的樂觀
 effector_name_NightOwlPerkEffector,Text,,夜晚（夜貓子特性）
 effector_name_NightOwlSleptDuringNight,Text,,白天睡覺（夜貓子）
 effector_name_OutgoingPositiveMoodEnter,Text,,令人安心的存在
+effector_name_PartiallyPaidMercenaries,Text,,僅獲得部分報酬
 effector_name_PrisonerSetFree,Text,,囚犯獲釋
 effector_name_RaidLosingEffector,Text,,節節敗退
 effector_name_RaidLosingEffectorPos,Text,,敗退（正面影響）
@@ -3530,6 +3838,7 @@ effector_name_SocialNeedLow,Text,,感到孤單
 effector_name_SocialNeedMed,Text,,缺乏陪伴
 effector_name_StarvationLoosHP,Text,,失去生命值（飢餓）
 effector_name_Starving,Text,,極度飢餓
+effector_name_StarvingAustere,Text,,極度飢餓（清修特性）
 effector_name_StarvingStout,Text,,飢腸轆轆（結實）
 effector_name_StomachFoodInstaDmgLow,Text,,嚴重腸胃不適
 effector_name_StomachFoodInstaDmgVeryLow,Text,,腸胃不適
@@ -3544,9 +3853,12 @@ effector_name_SurroundingsHorrible,Text,,駭人的環境
 effector_name_SurroundingsUgly,Text,,平凡的環境
 effector_name_Sweaty,Text,,滿身是汗
 effector_name_SweatyPositivePerkEffector,Text,,滿身是汗（耐熱特性）
+effector_name_TroubadourPerformanceMood,Text,,吟遊詩人演出
 effector_name_UglyClothing,Text,,難看的衣服
 effector_name_VeryHot,Text,,過熱
 effector_name_VeryHungry,Text,,飢腸轆轆
+effector_name_VeryHungryAustere,Text,,飢腸轆轆（清修特性）
+effector_name_VeryHungryStout,Text,,飢腸轆轆（結實）
 effector_name_VigorousMerry,Text,,興高采烈（精力充沛）
 effector_name_VisibilityFog,Text,,能見度（霧）
 effector_name_VisibilityRain,Text,,能見度（雨）
@@ -3611,6 +3923,7 @@ entertaiment_treshold_02,Text,,暫無娛樂需求
 entertaiment_treshold_03,Text,,不足
 entertaiment_treshold_04,Text,,匱乏
 entertainment_effector,Text,,娛樂
+envoy_negotiator,Text,,使節
 equipment_decomposed,Text,,<equipment> 在 <settler> 身上腐壞或被毀！
 equipment_fire_damage_multiplier,Text,,火焰強化
 equipment_flammability,Text,,可燃性
@@ -3622,7 +3935,11 @@ equipment_info_bolas,Text,,看似玩具的武器。旋轉飛出的繩索鐵球�
 equipment_info_bone_bow,Text,,以獸骨、皮革與筋腱製成的短弓。
 equipment_info_buckler_shield,Text,,小巧靈活的圓盾，適合決鬥等近身戰。
 equipment_info_cap,Text,,合適的頭巾能保暖，並讓秀髮免受炊煙與虱子的侵擾。
+equipment_info_ceremonial_animal_armor_large,Text,,禮儀鞍褥能襯托你的紋章旗號，為競技大會增添華貴氣派。
+equipment_info_ceremonial_animal_armor_medium,Text,,專為中型動物設計的禮儀裝束，讓你的寵物展現十足的華麗氣派。
 equipment_info_chaperon,Text,,十四世紀的代表性頭飾披肩連帽，垂有長長的尾巾。
+equipment_info_cloth_animal_armor_large,Text,,簡單的布製披甲，為動物提供基本的保暖與防護。
+equipment_info_cloth_animal_armor_medium,Text,,簡單的布製披甲，為動物提供基本的保暖與防護。
 equipment_info_crossbow,Text,,熱那亞傭兵鍾愛之弩，發射短而沉重的弩矢，足以穿透鎖子甲。
 equipment_info_cudgel,Text,,結實的棍棒，是簡易而有效的自衛武器。
 equipment_info_curved_bow,Text,,所有弓匠皆受傳說中特里斯坦之弓「永不中」啟發；此弓的平衡與之相仿。
@@ -3647,9 +3964,12 @@ equipment_info_heavy_crossbow,Text,,難以上弦的重弩，需要強健的弓�
 equipment_info_heretic_crown,Text,,以角環取代荊冠乃是褻瀆之舉。戴上它者顛覆權威本身。
 equipment_info_heretic_helmet,Text,,這款長角頭盔為任何裝束添上魔性氣息，混沌設計師們的最愛。
 equipment_info_hood,Text,,逃犯與義賊常以之掩面潛行，承襲著羅賓漢的傳統。
+equipment_info_horseshoe,Text,,用於保護馬、驢甚至役牛的蹄部。
 equipment_info_kettle_helmet,Text,,帶有寬檐的金屬戰帽，歐陸戰場上隨處可見的熟面孔。
 equipment_info_kite_shield,Text,,高大笨重的盾牌，在騎乘時發揮所長，能同時保護騎士與坐騎。
 equipment_info_knightly_sword,Text,,雙刃劍，最適合瞄準敵人鎧甲縫隙下手。
+equipment_info_light_animal_armor_large,Text,,以水煮硬皮製成的馬鎧，能為動物提供中等程度的防護。
+equipment_info_light_animal_armor_medium,Text,,以水煮硬皮製成的獸鎧，能為動物提供中等程度的防護。
 equipment_info_light_armor,Text,,便宜且易於修補的護甲，經煮硬的皮革製成，輕巧又能擋下多數砍擊。
 equipment_info_light_crossbow,Text,,比普通弩更易使用與裝填，但威力不足，只適合補刀受傷之敵。
 equipment_info_light_helmet,Text,,堅固的頭盔，能提供對掠擊與劃傷的基本防護。
@@ -3663,6 +3983,8 @@ equipment_info_macabre_shield,Text,,飾有骨質圖紋的裝飾盾，對持有�
 equipment_info_mace,Text,,準確性欠佳，但命中時極為兇猛，可粉碎盔甲與骨骼。
 equipment_info_mail_armor,Text,,柔韌易穿的鎖甲能有效防刀劍割裂，減少戰場上的潰爛傷口。
 equipment_info_mail_helmet,Text,,鎖甲兜帽是護甲的明智補充，能偏斜劍刃，保護後頸與後腦。
+equipment_info_metal_animal_armor_large,Text,,專為大型動物打造的板甲，相當於動物版的全套板甲。
+equipment_info_metal_animal_armor_medium,Text,,專為中型動物打造的板甲，相當於動物版的全套板甲。
 equipment_info_metal_hand_ram,Text,,金屬強化的攻門槌，連最堅固的門扉也能擊碎。沉重但物有所值。
 equipment_info_military_pick,Text,,長柄尖頭鎬，專為穿透板甲而設，掄起即可貫穿敵人防禦。
 equipment_info_mouthpiece,Text,,遮面或披頭的方巾  盜賊的摯愛之物。
@@ -3673,6 +3995,7 @@ equipment_info_reinforced_flail,Text,,僅適用於近距離戰鬥，為了威懾
 equipment_info_reinforced_spear,Text,,雖不精巧，連農奴也能使用；但在老兵手中則威力驚人。
 equipment_info_reinforced_wooden_shield,Text,,這面加固盾牌提供更高防護，但也更沉重。沉重的代價，或能保命。
 equipment_info_sack_hood,Text,,粗麻袋罩頭，讓佩戴者呈現出詭異的茅草人模樣。
+equipment_info_saddle,Text,,用於騎乘成年馬、驢、鹿、牛，只要你膽子夠大，甚至連熊都能騎。
 equipment_info_savage_heavy_armor,Text,,凹陷鏽蝕，絕非光輝騎士之甲。於黑暗中勞動者避開明亮金屬。
 equipment_info_shackles,Text,,結實的鐵鎖鏈可防止俘虜逃脫或惹事。
 equipment_info_short_bow,Text,,小巧的短弓，非常適合騎射。薩拉森人所鍾愛。
@@ -3711,6 +4034,7 @@ equipment_material_leather_donkey,Text,,驢皮
 equipment_material_leather_fox,Text,,狐狸皮
 equipment_material_leather_goat,Text,,山羊皮
 equipment_material_leather_hare,Text,,野兔皮
+equipment_material_leather_horse,Text,,馬皮
 equipment_material_leather_human,Text,,人皮
 equipment_material_leather_polecat,Text,,臭鼬皮
 equipment_material_leather_rat,Text,,老鼠皮
@@ -3732,7 +4056,11 @@ equipment_name_boar_headpiece,Text,,野豬頭飾
 equipment_name_bolas,Text,,流星錘
 equipment_name_buckler_shield,Text,,小圓盾
 equipment_name_cap,Text,,便帽
+equipment_name_ceremonial_animal_armor_large,Text,,大型動物禮儀鞍褥
+equipment_name_ceremonial_animal_armor_medium,Text,,中型動物禮儀鞍褥
 equipment_name_chaperon,Text,,罩帽
+equipment_name_cloth_animal_armor_large,Text,,大型動物布製披甲
+equipment_name_cloth_animal_armor_medium,Text,,中型動物布製披甲
 equipment_name_crossbow,Text,,弩
 equipment_name_crown,Text,,王冠
 equipment_name_cudgel,Text,,短棍
@@ -3759,9 +4087,12 @@ equipment_name_heretic_helmet,Text,,異端頭盔
 equipment_name_hood,Text,,兜帽
 equipment_name_horned_helmet,Text,,角盔
 equipment_name_horned_mask,Text,,角面具
+equipment_name_horseshoe,Text,,馬蹄鐵
 equipment_name_kettle_helmet,Text,,鍋形盔
 equipment_name_kite_shield,Text,,風箏盾
 equipment_name_knightly_sword,Text,,騎士劍
+equipment_name_light_animal_armor_large,Text,,大型動物皮甲
+equipment_name_light_animal_armor_medium,Text,,中型動物皮甲
 equipment_name_light_armor,Text,,輕甲
 equipment_name_light_crossbow,Text,,輕弩
 equipment_name_light_helmet,Text,,輕盔
@@ -3776,6 +4107,8 @@ equipment_name_mace,Text,,狼牙槌
 equipment_name_mail_armor,Text,,鎖甲
 equipment_name_mail_helmet,Text,,鎖甲頭罩
 equipment_name_mask,Text,,面具
+equipment_name_metal_animal_armor_large,Text,,大型動物板甲
+equipment_name_metal_animal_armor_medium,Text,,中型動物板甲
 equipment_name_metal_hand_ram,Text,,金屬破門槌
 equipment_name_military_pick,Text,,戰鎬
 equipment_name_mirror_wall,Text,,壁鏡
@@ -3789,6 +4122,7 @@ equipment_name_reinforced_flail,Text,,強化連枷
 equipment_name_reinforced_spear,Text,,強化長矛
 equipment_name_rug_large,Text,,地毯（亞麻）
 equipment_name_sack_hood,Text,,麻布頭罩
+equipment_name_saddle,Text,,鞍具
 equipment_name_savage_heavy_armor,Text,,野蠻板甲
 equipment_name_shackles,Text,,鐐銬
 equipment_name_shield,Text,,盾
@@ -3876,7 +4210,14 @@ event_answer_beggar_give,Text,,給乞丐一些東西
 event_answer_beggar_leave,Text,,離開
 event_answer_decline_help_runaway,Text,,居民們砰地關上門，把 <name> 拒之門外。
 event_answer_decline_new_worker,Text,,居民們砰地關上門，把 <name> 拒之門外。
+event_answer_envoy_hear,Text,,聽取他們的提議
+event_answer_envoy_leave,Text,,離開
+event_answer_envoy_refuse,Text,,拒絕他們的要求
 event_answer_help_runaway,Text,,<village_name> 的居民決定幫助 [他/她]。
+event_answer_hire_heling_hand_accept,Text,,雇用他們
+event_answer_hire_heling_hand_decline,Text,,你決定打發他們離開。
+event_answer_hire_mercenaries_accept,Text,,雇用傭兵
+event_answer_hire_mercenaries_decline,Text,,你決定打發他們離開。
 event_answer_prepare_for_battle,Text,,<village_name> 的人們拿起武器，準備戰鬥
 event_answer_refuse_give_worker,Text,,<village_name> 的反抗者拒絕向襲擊者屈服的要求。
 event_answer_shakedown_decline,Text,,<village_name> 的人斷然說「不」。
@@ -3948,10 +4289,19 @@ event_consumed_drink_positive,Text,,<agent_name> 知道只要是 <target_name> �
 event_consumed_food_negative,Text,,<agent_name> 一想到輪到 <target_name> 下廚就害怕，生怕端上什麼怪東西。
 event_consumed_food_positive,Text,,<agent_name> 總是期待 <target_name> 令人食指大動的料理。
 event_cooldown_visitor_participant,Text,,加入訪客參與者與角色可緩解事件冷卻的負面影響
+event_desc_work_for_hire_arrived,Text,,來自 <village_name> 的雇工已經抵達。他們要求每日支付 <gold_amount> 的日薪。
+event_envoy_arrival_text,Text,,來自 <faction_name> 的使節已抵達你的聚落，並帶來一項要求：<resource_name>。請派遣一名居民前往聽取詳情。
+event_envoy_text,Text,,來自 <faction_name> 的使節帶著一項要求前來：<resource_name>。你願意聽取他們的條件嗎？
+event_envoy_title,Text,,使節來訪
+event_faction_chased_by_wolves_info,Text,,一群來自 <faction_name> 的獵人遭到狼群襲擊。負傷疲憊的他們正敲響 <village_name> 的大門，懇求提供安全的庇護所。
+event_faction_seeks_refuge_info,Text,,一群返回 <faction_settlement> 的 <faction_name> 旅人已長途跋涉多日。他們希望能在此借宿並補充物資，再繼續踏上旅途。
+event_friendly_gift,Text,,一名來自 <faction_name> 的訪客帶著禮物抵達，以表雙方的深厚友誼
 event_hail_01,Text,,冰冷的箭雨預告著猛烈的冰雹。 <village_name> 的居民不禁打顫，趕緊躲到屋簷下避開刺痛的轟擊。風暴過後，他們躡步而出，查看作物與未遮蔽資源的死傷。
 event_hail_warning,Text,,冰雹正在毀壞植物
 event_heat_wave_01,Text,,\n烈日當空，勞工們汗流浹背。炙熱很快耗盡他們的力氣，作物也隨之枯萎，必須趕緊照料收割，以免統統凋零。工人需要遮蔭；有人選擇日落後再工作。
 event_heat_wave_warning,Text,,氣溫極端偏高
+event_hire_mercenaries,Text,,<village_name> 迎來了一名傭兵團的訪客。你可以雇用他們來協助處理日常雜務。
+event_hire_mercenaries_title,Text,,雇用傭兵
 event_interacted_with_armour_negative,Text,,<agent_name> 早知道不該把這件 <item_name> 交給 <target_name> 製作。
 event_interacted_with_armour_positive,Text,,<agent_name> 感激 <target_name> 打造出如此堅固的 <item_name>。
 event_interacted_with_art_negative,Text,,<agent_name> 真希望 <target_name> 別做出這麼醜的 <item_name>。
@@ -3966,13 +4316,19 @@ event_interacted_with_shield_negative,Text,,這面 <item_name> 是 <target_name>
 event_interacted_with_shield_positive,Text,,<target_name> 的  <item_name> 表現得相當可靠，<agent_name> 心想。
 event_interacted_with_weapon_negative,Text,,果然不出所料，<target_name> 又做了把不中用的 <item_name>，<agent_name> 嘆道。
 event_interacted_with_weapon_positive,Text,,<agent_name> 對 <target_name> 打造的 <item_name> 始終不曾辜負自己感到佩服。
+event_mercenaries_for_hire_helping_hand_desc,Text,,一群共 <merc_number> 名技藝純熟的 <merc_type> 願意在接下來的 <employment_time> 天內為你的聚落效力。他們要求的日薪為 <wage_amount>。
 event_merchant_01,Text,,他兜售看似雞骨頭的聖人遺物，實在難以放心。但這個衣衫襤褸、面帶狡笑的流浪商若你願交易，確有更多貨色。
 event_merchant_02,Text,,香料氣息隨風傳來，預告了一支商隊的到來，令 <village_name> 的居民精神一振。會有皮草、布匹，抑或外界的消息？「我有太多好東西要賣給各位！」那位商人高呼，「來吧，做筆交易！」
 event_name_blight_01,Text,,作物枯萎
 event_name_claim_runaway_general,Text,,暴力勒索者（<faction_name>）
 event_name_cold_01,Text,,嚴寒突襲
+event_name_faction_chased_by_wolves_general,Text,,<faction_name> 尋求庇護。
+event_name_faction_seeks_refuge_general,Text,,<faction_name> 尋求款待。
+event_name_friendly_gift,Text,,<faction_name> 攜禮來訪
+event_name_friendly_gift_news,Text,,友善贈禮
 event_name_hail_01,Text,,冰雹風暴
 event_name_heat_wave_01,Text,,熱浪
+event_name_mercenaries_for_hire_helping_hand,Text,,受雇勞工
 event_name_merchant_01,Text,,狡詐商販
 event_name_merchant_02,Text,,商隊來訪
 event_name_new_worker_defoult_01,Text,,懷抱希望的幫手
@@ -4003,10 +4359,24 @@ event_name_runaway_event_name,Text,,救贖
 event_name_runaway_general,Text,,救贖（<faction_name>）
 event_name_runaway_name,Text,,失物招領
 event_name_shakedown_general,Text,,<faction_name> 的敲詐
+event_name_summer_solstice,Text,,夏至慶典
+event_name_summer_solstice_attacked,Text,,夏至慶典遇襲
+event_name_summer_solstice_summary,Text,,夏至慶典總結
 event_name_supernatural_01,Text,,牛首怪來了
 event_name_supernatural_02,Text,,狂獵
 event_name_supernatural_03,Text,,聖安東尼之火
 event_name_thunderstorm_01,Text,,索爾之錘
+event_name_tournament_summary,Text,,<tournament_name>
+event_name_troubadours,Text,,吟遊詩人演出
+event_name_troubadours_attacked,Text,,吟遊詩人遇襲
+event_name_troubadours_summary,Text,,吟遊詩人演出總結
+event_name_victory_celebration,Text,,凱旋慶典
+event_name_victory_celebration_attacked,Text,,凱旋慶典遇襲
+event_name_victory_celebration_summary,Text,,凱旋慶典總結
+event_name_wedding,Text,,婚禮慶典
+event_name_wedding_attacked,Text,,婚禮慶典遇襲
+event_name_wedding_summary,Text,,婚禮慶典總結
+event_name_work_for_hire_arrived,Text,,雇工已抵達
 event_new_worker_defoult_01,Text,,<name> 伸出手，面帶溫暖而坦率的笑容靠近。<name> 渴望了解 <village_name>，也非常願意幫忙。 [他/她] 唯一的要求只是有個安全的家。
 event_new_worker_sick_01,Text,,一名病弱的旅人蹣跚走進 <village_name>。若給予時間休養， [他/她] 稱能出力，但眼下看起來相當虛弱。允許 <name> 加入並調養身體嗎？
 event_new_worker_starving_01,Text,,當 <name> 抵達時， [他/她] 骨瘦如柴、頭髮成把脫落。<village_name> 的人望著這可憐又飢餓的靈魂；絕望寫在 <name> 臉上， [他/她] 央求不已。你願收留 [他/她] 嗎？
@@ -4024,6 +4394,8 @@ event_prayed_together_negative,Text,,<agent_name> 需要片刻靜默沉思，但
 event_prayed_together_positive,Text,,<agent_name> 喜歡與 <target_name> 一起祈禱時那份撫慰的陪伴，這使 #1[他/她] 內心安寧。
 event_prisoner_merchant,Text,,一位善於經營最冒險生意人身自由的商人。此掮客專做贖金買賣，願意替你承擔這份責任，只要價錢合適。
 event_quality_alcohol_name,Text,,人均酒水
+event_quality_bedroomImpressiveness_name,Text,,臥室氣派度
+event_quality_chapelImpressiveness_name,Text,,禮拜堂氣派度
 event_quality_cooldown,Text,,事件冷卻時間
 event_quality_foodQuality_name,Text,,食物品質
 event_quality_foodVariety_name,Text,,食物多樣性
@@ -4045,6 +4417,7 @@ event_quality_resourceAmount_name,Text,,聖餐餅與果酒
 event_quality_role_name,Text,,具有職責的參與者（<role_name>）
 event_quality_roomImpressiveness_name,Text,,房間華麗度
 event_quality_sacrificeQuality_name,Text,,祭品品質
+event_quality_tavernImpressiveness_name,Text,,酒館氣派度
 event_quality_trainEquipAmount_name,Text,,訓練裝備
 event_quality_unique_resource_count_name,Text,,擁有的教科書
 event_raid_ancrene_disciples,Text,,他們雙眼燃著聖潔的信念，邊高聲誦念邊衝鋒，將尖叫的犧牲者劈得血肉橫飛。安克萊恩門徒誓言要將惡魔逐出人間把牠在世間的每一個僕從徹底消滅。
@@ -4087,7 +4460,7 @@ event_requ_beverages,Text,,飲品
 event_requ_food,Text,,食物
 event_requ_skill_book,Text,,所需教科書
 event_requ_training,Text,,訓練裝備
-event_role_visitor,Text,,<faction_name> 的 <name> 蒞臨造訪。 [他/她] 是其定居點中的一名 <role>。舉辦一場活動，善加利用他們的停留吧。
+event_role_visitor,Text,,<faction_name> 的 <name> 蒞臨造訪。[他/她] 在自己的聚落中擔任 <role>。舉辦一場 <event_name>，善加把握他們停留的時間吧。
 event_room_flood_01,Text,,地下水滲透土牆，流入了你的地窖。請改用不同材料建造地窖牆壁以防再次發生。
 event_runaway_03,Text,,<name> 的手臂上滿是瘀青。 [他/她] 畏懼人類的觸碰，卻樂意接受食物與水。<name> 預期會被拒之門外某個在你村門外的施虐者正尋找 [他/她] ，準備再度懲罰。但你能狠心不讓 [他/她] 進門嗎？
 event_runaway_03_b,Text,,他們先是哀求、再來威逼，最後甚至威脅要殺人，若你不交出他們的配偶。那惡徒要你別再庇護 <name>……好讓他們能『重新開始』。<name> 嚇得魂不附體。
@@ -4178,16 +4551,29 @@ event_slept_in_same_room_negative,Text,,<agent_name> 是最糟的室友，鼾聲
 event_slept_in_same_room_positive,Text,,<agent_name> 感到溫暖安心，與 <target_name> 同室而眠總能睡得香甜。
 event_stash_discovered,Text,,藏匿的寶藏
 event_stash_discovered_text,Text,,在你的區域地圖上標出了可能藏有秘密儲藏物的地點。這些地方可能潛伏著野獸，甚至是敵對的人類。
+event_summer_solstice_attacked_info,Text,,夏至慶典的賓客在你的聚落遭到攻擊，慶典不歡而散。
+event_summer_solstice_info,Text,,賓客已抵達你的聚落歡慶夏至。妥善款待他們以贏得獎勵。
+event_summer_solstice_summary_info,Text,,夏至慶典已結束。以下是你的聚落接待表現與所獲獎勵的總結。
 event_supernatural_01,Text,,拓民喜愛他們的民間傳說。因此，當一個頭戴公牛角、木頭面具的怪人穿過 <village_name> 時，大家只當作一場娛樂。隔天早晨，<resource> 不翼而飛。沒人承認。是惡魔老尼克幹的嗎？
 event_supernatural_02,Text,,當聽見嚎叫與犬吠聲時，拓民們緊緊靠在一起。威爾斯人說那是格溫·阿普·努德與安努恩之獵犬，但多數 <village_name> 的人認為是沃登或赫恩。恐懼卻是真實的：每當狩獵在外，人與牲畜總會失蹤。
 event_supernatural_03,Text,,牛津的學者警告過一種病：收成季潮濕天氣後會引起癢疹、嘔吐與肢端黑化。虔誠者則將其歸咎於別西卜。無論原因如何，染病的 <village_name> 勞工都變得神智混亂、無法工作。
 event_thunderstorm_01,Text,,突如其來的雷鳴撕裂陰鬱的天空。那股暴力的氣息，如惡兆般降臨，回蕩著異教之神的餘音。閃電劈下，撕裂了一棵偉岸的橡樹。
 event_tooltip_lasts,Text,,持續時間
 event_tooltip_started,Text,,開始時間
+event_tournament_summary_info,Text,,「<tournament_name>」圓滿落幕！\n\n冠軍：<champion>（<champion_faction>）\n亞軍：<runner_up>\n參賽人數：<contestant_count>\n\n獎品：<prize>
+event_troubadours_attacked_info,Text,,吟遊詩人在你的聚落遭到攻擊，他們的造訪不歡而散。
+event_troubadours_info,Text,,一群吟遊詩人已抵達你的聚落準備獻藝。妥善款待他們以贏得獎勵。
+event_troubadours_summary_info,Text,,吟遊詩人的造訪已結束。以下是你的聚落接待表現與所獲獎勵的總結。
 event_type_point_of_interest,Text,,地點興趣點
+event_victory_celebration_attacked_info,Text,,凱旋慶典的賓客在你的聚落遭到攻擊，慶典不歡而散。
+event_victory_celebration_info,Text,,戰士們已抵達你的聚落慶祝勝利。妥善款待他們以贏得獎勵。
+event_victory_celebration_summary_info,Text,,凱旋慶典已結束。以下是你的聚落接待表現與所獲獎勵的總結。
 event_visitor,Text,,一名瘦長的商販打開背包，把各種奇特的小物鋪在亞麻布上。『我在路上收買與販賣各種有趣的東西，』 [他/她] 歪著嘴笑道，『想看看嗎？』
 event_visitor_name,Text,,孤獨旅人
 event_weapons_merchant,Text,,那武器商牽著 [他/她] 結實的小馬進入 <village_name>，貨車上滿載著軍械。『保護自己！擊倒敵人！』 [他/她] 高聲喊著，『我有大量劍與盔甲還有價格實惠的弓與盾，適合普通步兵！』
+event_wedding_attacked_info,Text,,婚禮賓客在你的聚落遭到攻擊，慶典不歡而散。
+event_wedding_info,Text,,一對新人與他們的賓客已抵達你的聚落舉行婚禮。妥善款待他們以贏得獎勵。
+event_wedding_summary_info,Text,,婚禮已結束。以下是你的聚落接待表現與所獲獎勵的總結。
 expand_zone,Text,,放置一個與 {zone} 相連的區域以擴展它。
 expires_in,Text,,即將過期:
 extortion_animal_locked,Text,,此動物無法接近
@@ -4209,8 +4595,10 @@ faction_friendliness_friendly,Text,,友好
 faction_friendliness_hostile,Text,,敵對
 faction_friendliness_neutral,Text,,中立
 faction_friendliness_permanently_hostile,Text,,永久敵對
+faction_name,Text,,該陣營
 faction_player_friendliness,Text,,關係狀態
 faction_settlements,Text,,聚落
+faction_specific_info,Text,,陣營貿易偏好
 faction_status,Text,,狀態
 faction_type_anarchy,Text,,無政府派
 faction_type_bandits,Text,,盜匪
@@ -4253,6 +4641,7 @@ food_treshold_01,Text,,微餓
 food_treshold_02,Text,,飢餓
 food_treshold_03,Text,,極餓
 food_treshold_04,Text,,挨餓中
+for_diplomacy_demand,Text,,用於外交要求
 forbidden_resource,Text,,被禁止的資源
 forbidden_resource_info,Text,,"此資源堆已被<LinkAlmanac=""Tutorialforbid"">禁止</link>。拓民在未被允許前不會互動。可透過按下『允許』或使用允許指令解除。"
 forbidden_shelf_info,Text,,"此儲架的資源存取已被<LinkAlmanac=""Tutorialforbid"">禁止</link>。拓民在未被允許前不會放置或取用。可透過按下『允許』或使用允許指令解除。"
@@ -4332,25 +4721,39 @@ game_event_season_autumn,Text,,秋季
 game_event_season_spring,Text,,春季
 game_event_season_summer,Text,,夏季
 game_event_season_winter,Text,,冬季
+game_event_summer_solstice_name,Text,,夏至慶典
 game_event_thunderstorm_end,Text,,雷雨已停止
+game_event_tournament_archery_name,Text,,射箭錦標賽
+game_event_tournament_brawling_name,Text,,格鬥錦標賽
+game_event_tournament_jousting_name,Text,,長槍比武大會
 game_event_trade_final_info,Text,,你即將觸發成為貿易中心的最後一步。這麼做將召來一群商人與顧客，前來宣讀你的貿易憲章並開啟首屆特許市集。
 game_event_trade_final_name,Text,,特許市集
+game_event_troubadours_name,Text,,吟遊詩人
 game_event_type_ambush,Text,,伏擊
 game_event_type_animalRaid,Text,,毀滅性野生動物
 game_event_type_attack,Text,,攻擊
 game_event_type_end,Text,,故事的終章
 game_event_type_end_game,Text,,恭喜！
 game_event_type_enviroment,Text,,天候
+game_event_type_faction_chased_by_wolves,Text,,藏身之處
+game_event_type_faction_seeks_refuge,Text,,歇腳之處
 game_event_type_final,Text,,最後一步
+game_event_type_friendly_gift,Text,,友善贈禮
 game_event_type_grand_objective,Text,,宏偉目標
+game_event_type_hire_mercenaries,Text,,傭兵
 game_event_type_influence,Text,,區域影響力
+game_event_type_mercenaries_helping_hand,Text,,得力幫手
 game_event_type_new_worker,Text,,新拓民
 game_event_type_nuisance,Text,,滋擾
 game_event_type_player_triggered,Text,,<village_name> 事件
 game_event_type_raid,Text,,襲擊
 game_event_type_season_start,Text,,新季節
 game_event_type_shakedown,Text,,勒索
+game_event_type_tournament,Text,,競技大會
 game_event_type_visitor,Text,,友善訪客
+game_event_type_work_for_hire_arrived,Text,,雇工抵達
+game_event_victory_celebration_name,Text,,凱旋慶典
+game_event_wedding_name,Text,,婚禮慶典
 game_files_not_accessible_warning,Text,,Going Medieval 無法存取部分遊戲檔案。這通常是因防毒或安全軟體（例如 Windows Defender 的受控資料夾存取）阻止讀取所致。\n\n請將 Going Medieval 加入防毒或安全軟體的例外清單後重新啟動遊戲。若問題仍未解決，請聯絡 support@foxyvoxel.io。
 game_fox_event,Text,,狐狸
 game_goat_event,Text,,山羊
@@ -4392,15 +4795,17 @@ gameplay_tips_camera_control_info,Text,,"- 使用 [<style=Shortcut>[input:MoveUp
 gameplay_tips_construction,Text,,建築
 gameplay_tips_construction_info,Text,,"- 你的村民仍然需要居住的地方。\n- 從基礎面板 [<style=Shortcut><input:Base></style>] 放置木牆圍成矩形。\n- 在上方加上木門與茅草屋頂（來自同一面板）。\n- 在內部放置家具面板 [<style=Shortcut><input:Furniture></style>] 中的休息處。\n- 使用藍圖規劃模式放置預設為 <LinkAlmanac=""Gameplaytipsforbid"">禁用</LinkAlmanac> 的藍圖，以做好建造準備。"
 gameplay_tips_defence,Text,,防禦
-gameplay_tips_defence_info,Text,,#NAME?
+gameplay_tips_defence_info,Text,,"- 在高處為弓箭手建立射擊位置，以提升其精準度、射程與暴擊率。\n- 使用城垛等結構保護你的弓箭手免受敵方投射物傷害。\n- 在聚落周圍策略性地布置陷阱以削弱敵人。"
 gameplay_tips_domestic_animals,Text,,家畜
 gameplay_tips_domestic_animals_info,Text,,- 一些野生動物可被馴化。\n- 馴化過程中可能遭攻擊，請注意安全。\n- 馴化需時且不可連續進行，每位拓民 24 小時內僅可嘗試一次。\n- 馴化後的動物將與拓民共同生活。可於圍欄或封閉區域內放置畜欄標記來建立畜欄。
 gameplay_tips_equipment,Text,,裝備
 gameplay_tips_equipment_info,Text,,"- 為拓民準備裝備，包括盔甲、衣物與武器。\n- 選取拓民並對物品 <sprite=""ctrl_right_click"" index=t> 下令裝備。\n<style=AlmParagraph>\n提示</style><style=Desc>- 檢查拓民擅長的戰鬥類型（近戰或遠程），並依能力分配裝備。</style>"
+gameplay_tips_factions,Text,,陣營
+gameplay_tips_factions_info,Text,,"- <b>陣營</b>面板會顯示已知的陣營、其聚落、你目前與他們的關係、其敵對勢力、進行中的目標以及生效中的人情。\n- 陣營關係決定該勢力對你的聚落是友好、中立或敵對。\n- 你的行動可以改善或惡化與某個陣營的關係。\n- 部分陣營彼此敵對，因此協助其中一方可能會影響其他陣營對你的看法。\n- 外交、貿易、贈禮、完成目標、未能履行要求以及敵對行動，都會影響陣營關係。\n- 目標可能包括交付物資、借調居民、協助作戰、清除強盜營地，或履行其他陣營請求。\n- 完成目標能增進你與該陣營的關係。\n- 目標失敗或取消則可能損害你與該陣營的關係。\n\n<style=Desc>提示：可在<b>目標</b>面板查看進行中的目標與人情，了解各方對你的期望。</style>\n"
 gameplay_tips_farming,Text,,農耕
 gameplay_tips_farming_info,Text,,- 播種作物以確保冬季食物來源穩定。\n- 從區域面板 [<style=Shortcut>[input:Zone](input:Zone)</style>] 選擇作物並拖曳設定大小。\n- 播種需要足夠的種子與樹苗。\n- 採集或交易新種子後可解鎖更多作物種類。\n- 植物需要日照，請避免在陰影下播種。冬季與早春日照短，應避免此時播種。
 gameplay_tips_forbid,Text,,禁用／允許
-gameplay_tips_forbid_info,Text,,#NAME?
+gameplay_tips_forbid_info,Text,,"- 物品分為「禁用」或「允許」兩種狀態。居民不會與被禁用的物品互動。\n- 被禁用的物品上方會顯示一個打叉的手掌圖示。\n- 你可以使用畫面右下角的指令來允許物品。\n- 選取物品後點擊禁用按鈕即可將其禁用。\n\n<style=Desc>提示：預設情況下，新地圖上的大多數散落物品皆為禁用狀態。\n提示：你可能會希望禁止居民撿取屍體或腐爛食物等物品。</style>\n"
 gameplay_tips_friendliness,Text,,陣營關係
 gameplay_tips_friendliness_info,Text,,- 陣營關係決定該勢力對你的態度是友好、中立或敵對。\n- 敵對陣營會對你的聚落發動襲擊；友好或中立陣營則會不時派遣商人前來交易。\n
 gameplay_tips_game_speed,Text,,遊戲速度
@@ -4412,7 +4817,7 @@ gameplay_tips_jobs_info,Text,,"- 在 <b>工作</b> 面板可設定拓民的任�
 gameplay_tips_layer_control,Text,,樓層與層級
 gameplay_tips_layer_control_info,Text,,"- 你可以切換建築樓層或地層視圖。\n- 使用左上角的上下層按鈕。\n- 或使用 [<style=Shortcut>[input:LayerUp](input:LayerUp)</style>] 與 [<style=Shortcut>[input:LayerDown](input:LayerDown)</style>]。\n- 按 [<style=Shortcut>Ctrl</style>] + <style=Shortcut>滑鼠滾輪</style> 可快速切換層級。\n- 按 [<style=Shortcut>Ctrl</style>] + <sprite=""ctrl_left_click"" index=t> 任一物件或地面以跳至該層。\n<style=AlmParagraph>\n提示</style><style=Desc>- 特別適合自訂多層建築時使用。</style>"
 gameplay_tips_manage,Text,,管理
-gameplay_tips_manage_info,Text,,#NAME?
+gameplay_tips_manage_info,Text,,"- 使用「管理」面板來設定居民可自動裝備與消耗的物品。\n\n<style=Desc>提示：你可以選取一名居民，然後對物品按右鍵並選擇動作，強制其裝備或消耗該物品，以覆蓋上述設定。</style>\n"
 gameplay_tips_mesh_variations,Text,,建築外觀變體
 gameplay_tips_mesh_variations_info,Text,,- 某些建築（如牆壁、圍欄和屋頂）具有外觀變體，可選擇以自訂其樣貌。這些變體純粹是美觀，不影響遊戲玩法。
 gameplay_tips_mood,Text,,心情
@@ -4420,11 +4825,11 @@ gameplay_tips_mood_info,Text,,- 心情代表拓民的幸福感。\n- 請定期�
 gameplay_tips_move,Text,,操控拓民
 gameplay_tips_move_info,Text,,"- 被徵召的拓民會前往你指示的位置並攻擊指定目標。\n- 在任意處 <sprite=""ctrl_right_click"" index=t> 可命令拓民前往該地。\n<style=AlmParagraph>\n提示</style><style=Desc>- 戰鬥時弓手會攻擊射程內敵人；近戰拓民則會等待敵人接近或攻擊時反擊。\n- 將弓手部署在高處可提升準確度、射程與爆擊率。</style>"
 gameplay_tips_move_structures,Text,,移動建築
-gameplay_tips_move_structures_info,Text,,#NAME?
+gameplay_tips_move_structures_info,Text,,"- 家具、工作站及其他小型建築皆可輕鬆重新安置。\n- 選取一件家具並點擊「重新安置」按鈕，然後選擇新位置。\n- 你也可以拆除建築結構。\n- 拆除後的結構會變回資源堆，可供儲存或交易。"
 gameplay_tips_orders,Text,,命令
 gameplay_tips_orders_info,Text,,"- 使用右下角的命令工具向拓民下達指令。\n- 試著選擇伐木工具，然後 <sprite=""ctrl_left_click"" index=t> + 拖曳以選取要砍伐的樹木。"
 gameplay_tips_pet_animals,Text,,寵物
-gameplay_tips_pet_animals_info,Text,,#NAME?
+gameplay_tips_pet_animals_info,Text,,"- 部分家畜可以訓練成為寵物。\n- 寵物可以指派給居民，牠們會跟隨主人四處走動，甚至在聚落裡幫忙搬運等工作。"
 gameplay_tips_player_triggered_events,Text,,活動
 gameplay_tips_player_triggered_events_info,Text,,"- 可觸發特定活動，如<LinkAlmanac=""Playertriggeredeventfeast"">宴會</link>或<LinkAlmanac=""Playertriggeredeventsermon"">佈道</link>。\n- 要發起這些活動，請建造相應的房間類型，並選擇其中作為活動起源的建築。\n- 每種活動類型都有條件，並根據滿足的條件有不同的品質等級。\n- 不同的品質結果將為活動參與者帶來不同的心情及其他增益或減益。\n- 某些活動若有擔任<LinkAlmanac=""Roletypes"">職責</Link>的居民在場會有所助益。\n- 活動類型：\n<event_list>"
 gameplay_tips_production,Text,,生產
@@ -4446,9 +4851,9 @@ gameplay_tips_stockpile_info,Text,,- 拓民需要空間儲存資源。\n- 你必
 gameplay_tips_structure_replacement,Text,,建築替換
 gameplay_tips_structure_replacement_info,Text,,- 特定建築可以用不同材料製成的同種建築進行替換。\n- 替換牆壁、橫樑與地板等結構不會影響建築穩定度。\n- 選擇建築並點擊右下角的「替換建築」按鈕。\n- 每次替換需要根據選擇的材料類型消耗資源。\n- 若缺少所需建築材料，部分替換選項可能無法使用。\n- 選擇替換後，負責建造的村民將會對其進行重建。\n- 舊建築拆除的材料將會返還至資源堆。
 gameplay_tips_tame_animals,Text,,馴化野生動物
-gameplay_tips_tame_animals_info,Text,,#NAME?
+gameplay_tips_tame_animals_info,Text,,"- 部分野生動物可以被馴服。\n- 請當心：有些動物可能會攻擊試圖馴服牠們的居民。\n- 馴服可能是一個漫長的過程，且無法連續不斷地進行。"
 gameplay_tips_trading,Text,,易貨交易
-gameplay_tips_trading_info,Text,,#NAME?
+gameplay_tips_trading_info,Text,,易貨貿易是透過與商人或聚落交換資源與物品來進行。\n- 你提供的物品價值應與你索求的物品相當。\n- 你可以提供高於索求價值的物品，將差額作為禮物贈予商人，這將提升該商人所屬陣營對你的好感。\n- 資源的價值取決於商人種類、陣營、陣營關係、季節以及當地市場需求。\n- 反覆向同一個聚落大量出售相同資源，可能會暫時壓低其價格。\n- 其他聚落有各自的市場需求，因此將貨物銷往別處或許仍能獲得豐厚利潤。\n- 部分陣營特別看重特定資源、排斥某些資源，或提供稀有及獨佔商品。
 gameplay_tips_wild_animals,Text,,野生動物
 gameplay_tips_wild_animals_info,Text,,- 拓民可以狩獵並屠宰野生動物以取得肉與皮革。\n- 某些動物（如狼與野豬）在被狩獵時可能會反擊。\n- 狩獵時，拓民必須裝備遠程武器。
 gender_female,Text,,女性
@@ -4462,6 +4867,7 @@ general_add_participant,Text,,新增參與者
 general_add_perk,Text,,新增
 general_add_unique_resource,Text,,新增教科書
 general_age_short,Text,,歲
+general_ally,Text,,盟友
 general_ambush,Text,,伏擊
 general_animals,Text,,動物
 general_anyone,Text,,任何人
@@ -4482,6 +4888,7 @@ general_basic_med,Text,,兇猛掠奪者
 general_basic_very_hard,Text,,野蠻掠奪者
 general_battle,Text,,戰鬥
 general_battle_info,Text,,受過戰鬥訓練的動物會在主人被徵召時跟隨並作戰。
+general_battle_info_additional,Text,,"唯有在所指派居民的 <sprite="animalhandling" name="animalhandling"> 馴獸技能高於 <skill_level> 時，此動物才會參與戰鬥"
 general_beggar,Text,,乞丐
 general_beggar_1,Text,,乞丐
 general_birthday_info,Text,,{0} 已滿
@@ -4514,7 +4921,8 @@ general_deliver_production_material,Text,,優先運送生產材料：
 general_description,Text,,描述
 general_died_old_age,Text,,<name> 在睡夢中安詳離世。
 general_diet,Text,,飲食
-general_diplomacy,Text,,外交
+general_diplomacy_deliver_goods_marker,Text,,交付地點
+general_dismiss,Text,,解雇
 general_do _not_accept,Text,,不接受
 general_dont_sow,Text,,停止播種
 general_drink,Text,,飲用
@@ -4527,6 +4935,8 @@ general_enemy,Text,,敵人
 general_enter_message,Text,,輸入訊息
 general_enter_subject,Text,,輸入主題
 general_enter_text,Text,,輸入文字
+general_envoy,Text,,使節
+general_envoy_1,Text,,使節
 general_equip,Text,,裝備
 general_evade,Text,,閃避
 general_faction,Text,,陣營
@@ -4578,6 +4988,12 @@ general_maxLevel,Text,,最大等級
 general_max_temperature,Text,,最高舒適溫度
 general_medium,Text,,中
 general_men,Text,,男性
+general_mercenary,Text,,雇工
+general_mercenary_all,Text,,全能雜工
+general_mercenary_combat,Text,,傭兵
+general_mercenary_combat_plural,Text,,傭兵
+general_mercenary_digger,Text,,礦工
+general_mercenary_fighter,Text,,戰士
 general_min_temperature,Text,,最低舒適溫度
 general_minute_short,Text,,分
 general_minute_short_duration,Text,,分
@@ -4589,6 +5005,7 @@ general_next_alamanc,Text,,下一頁
 general_no,Text,,否
 general_no_center,Text,,無中心
 general_none,Text,,無
+general_objectives,Text,,目標
 general_of,Text,,之
 general_off,Text,,關
 general_ok,Text,,確定
@@ -4612,10 +5029,12 @@ general_pillager_easy,Text,,掠奪者
 general_pillager_lvl1,Text,,強盜
 general_pillager_lvl2,Text,,兇狠強盜
 general_pillager_lvl3,Text,,殘暴強盜
+general_player_ambush_opportunity,Text,,伏擊商隊地點
 general_priority,Text,,優先順序
 general_prisoner,Text,,囚犯
 general_prisoners,Text,,囚犯
 general_refresh,Text,,重新整理
+general_refugee,Text,,難民
 general_relevant_skills,Text,,相關技能
 general_required_fields_info,Text,,必填欄位
 general_required_fields_symbol,Text,,*
@@ -4623,6 +5042,7 @@ general_requirements,Text,,需求條件
 general_reset,Text,,重設
 general_response,Text,,回應
 general_retaliate,Text,,反擊
+general_returns_in,Text,,返回時間：
 general_role,Text,,職責
 general_room_furniture_requirements,Text,,房間應包含
 general_room_requirements,Text,,需求房間類型
@@ -4635,6 +5055,8 @@ general_skill_level_up,Text,,技能等級提升為
 general_skill_requirements,Text,,需求技能
 general_sow_period,Text,,播種期
 general_spring,Text,,春季
+general_stationed_creatures,Text,,駐紮於此
+general_stationed_pattern,Text,,<general_stationed_creatures>：<settler_name>（<general_returns_in><demand_time>）
 general_stats,Text,,屬性
 general_step,Text,,步驟
 general_submit,Text,,提交
@@ -4651,6 +5073,8 @@ general_today,Text,,今天
 general_trade_with,Text,,與 <trader_name> 交易
 general_trader,Text,,商人
 general_true,Text,,是
+general_unlink,Text,,解除主人指派
+general_unlink_info,Text,,解除此動物與該居民的指派關係。
 general_unlock,Text,,解鎖
 general_unlocks,Text,,可解鎖項目
 general_untrainable,Text,,這隻動物無法被馴化
@@ -4661,6 +5085,8 @@ general_villager,Text,,居民
 general_visitor,Text,,訪客
 general_winter,Text,,冬季
 general_woman,Text,,女性
+general_work_for_hire,Text,,雇工
+general_work_for_hire_plural,Text,,雇工
 general_xp,Text,,經驗值
 general_year_short,Text,,年
 general_year_short_duration,Text,,年
@@ -4674,6 +5100,8 @@ global_stat_cultural_influence_news100,Text,,你的學術聲望已達巔峰：�
 global_stat_cultural_influence_news50,Text,,你的學術聲望提升了。對於闡述你們最偉大思想家理論的手稿，需求激增，抄寫員們幾乎應接不暇。
 global_stat_cultural_influence_tooltip,Text,,舉辦學術活動並擁有一位頂尖等級的學者，將有助於在地區內傳播你的學術聲望。\n達到 100% 將讓你有機會成為大學，確立你作為學術卓越主要據點的地位。
 global_stat_decreased,Text,,已減少
+global_stat_hospitality_name,Text,,款待度
+global_stat_hospitality_tooltip,Text,,顯示你的聚落招待顧客與賓客的完善程度。較高的款待度能吸引更多且更優質的訪客。
 global_stat_increased,Text,,已增加 
 global_stat_infamy_name,Text,,惡名
 global_stat_infamy_news100,Text,,你的惡名已增加到名譽掃地的地步。罪行必受懲罰你已成為其他陣營眼中的賤民，他們將拒絕你的商人，並抓住任何機會挑戰 <village_name>。
@@ -4762,10 +5190,31 @@ goal_preference_name_TradingPreference,Text,,交易
 goal_preference_name_TrainingPreference,Text,,戰鬥訓練
 goal_preference_name_Unwilling,Text,,抗拒
 goal_preference_name_ViolencePreference,Text,,戰鬥
+goods_demanded,Text,,指定物資
+goods_favour_armour,Text,,護甲
+goods_favour_beverages,Text,,飲品
+goods_favour_books,Text,,書籍
+goods_favour_clothing,Text,,服飾
+goods_favour_decorations,Text,,裝飾品
+goods_favour_food,Text,,食物
+goods_favour_furniture,Text,,家具
+goods_favour_grand_book,Text,,深遠巨著
+goods_favour_grand_oak_sapling,Text,,神聖橡木樹苗
+goods_favour_grand_research_table,Text,,宏偉研究桌
+goods_favour_livestock_cattle,Text,,牛隻
+goods_favour_livestock_chicken,Text,,雞隻
+goods_favour_livestock_dogs,Text,,犬隻
+goods_favour_livestock_goats,Text,,山羊
+goods_favour_livestock_sheep,Text,,綿羊
+goods_favour_medicine,Text,,醫藥
+goods_favour_relic,Text,,神聖遺物
+goods_favour_weapons,Text,,武器
 grave,Text,,長眠於此
 ground,Text,,地面
 group_skills,Text,,團體技能
 growth_halted,Text,,生長已停止
+guest_bed_info,Text,,將此床鋪設為客房床鋪後，你的居民將不會使用它，僅供商人、商隊護衛及其他訪客就寢。這同時會將所在房間變更為客房。
+guest_chamber,Text,,客房
 hair_afro_A,Text,,髮型 #6
 hair_afro_B,Text,,髮型 #7
 hair_afro_C,Text,,髮型 #8
@@ -4778,9 +5227,10 @@ hair_tail,Text,,髮型 #5
 harvest_failed,Text,,收成失敗
 has_died,Text,,<name> 已死亡
 has_fainted,Text,,<name> 已昏迷
-has_merry_state,Text,,精神煥發
+has_merry_state,Text,,額外微醺狀態
 has_rebellious_state,Text,,額外反叛狀態
 has_stability_to_build,Text,,已連接至穩定結構
+haste_mode,Text,,急行模式
 have_trade_deal_with_faction,Text,,貿易協定
 head_armor,Text,,頭部護甲
 head_long,Text,,頭型 #1
@@ -4809,6 +5259,9 @@ health_wounding_pattern,Text,,<agent_name> 對 <wound_name> 進行 <wounding>
 heatmap_legend,Text,,熱力圖圖例
 heatstroke_name,Text,,中暑
 heavy_concussion_name,Text,,嚴重腦震盪
+help_faction_with_skirmish,Text,,加入前哨戰
+help_faction_with_skirmish_load_description,Text,,你的戰士抵達了約定地點。<faction_name> 已經與敵軍交戰。
+help_faction_with_skirmish_load_title,Text,,加入前哨戰
 heraldry_background,Text,,背景
 heraldry_missing_custom_symbol,Text,,部分自訂圖像已被刪除，你的紋章設計可能缺少原本使用的自訂圖案。
 heraldry_pattern,Text,,圖樣
@@ -4833,6 +5286,8 @@ heresy_of_the_rose_heavy_medium,Text,,暴虐惡棍
 heresy_of_the_rose_heavy_very_hard,Text,,殘暴惡棍
 heresy_of_the_rose_info,Text,,靈感源自被火刑處死的神秘主義者瑪格麗特·波瑞特（Marguerite Porete）。她的信徒追求靈魂的徹底消解。除此之外，有些人是虛無主義者，有些自認為是神，大多數人憎惡一切階級制度。他們唯一的共識，就是有權持不同意見。他們的格言是：「有秩序之處，必帶來混沌。」
 heresy_of_the_rose_name,Text,,玫瑰異端
+high_saturation_info,Text,,該聚落的這項資源嚴重供過於求，導致其價值大幅降低。
+high_saturation_name,Text,,庫存過剩
 high_temperature,Text,,高溫
 historical_records_title,Text,,歷史紀錄
 history_title,Text,,歷史
@@ -4932,6 +5387,7 @@ hour_type_tooltip_sleeping,Text,,此時段禁止睡眠。
 hour_type_tooltip_work,Text,,會依工作面板的設定優先執行工作。
 hour_type_working_name,Text,,工作
 hours_spent_in_role,Text,,在此職位的時間
+hud_info_Diplomacy,Text,,查看並管理與其他陣營的外交關係。
 hud_info_HistoricRecords,Text,,查看你聚落的統計數據與歷史紀錄。
 hud_info_Manage,Text,,管理居民的自動裝備與消耗品使用。
 hud_info_PhotoMode,Text,,切換螢幕截圖模式。
@@ -4941,6 +5397,7 @@ hud_info_camera_commands,Text,,顯示鏡頭控制說明
 hud_info_camera_layer_additional,Text,,\n使用 [<style=Shortcut>Shift</style>] + [<style=Shortcut>滑鼠滾輪</style>] 來切換鏡頭鎖定的 <style=DefaultBlue>層級</style>。
 hud_info_camera_layer_down,Text,,鏡頭向下移動一層
 hud_info_camera_layer_up,Text,,鏡頭向上移動一層
+hud_info_factions,Text,,查看區域內的所有陣營
 hud_info_hide_item_indicator,Text,,顯示物品指示標誌。
 hud_info_hide_roof,Text,,隱藏屋頂以便查看室內。
 hud_info_hide_room,Text,,顯示偵測到的房間覆蓋圖層。
@@ -4951,6 +5408,7 @@ hud_info_layer_additional,Text,,"\n使用 [<style=Shortcut>Ctrl</style>] + [<sty
 hud_info_layer_down,Text,,向下檢視一層。
 hud_info_layer_up,Text,,向上檢視一層。
 hud_info_lock_camera_target_layer,Text,,將鏡頭目標鎖定於目前層級。
+hud_info_objectives,Text,,查看所有進行中的目標
 hud_info_order_UrgentHaul,Text,,標記需要緊急搬運的堆疊或物品。
 hud_info_order_allow,Text,,選擇允許或禁止居民使用的堆放區。
 hud_info_order_cancel,Text,,取消指定的指令。
@@ -4990,6 +5448,7 @@ hud_info_takePhoto,Text,,截圖並儲存到硬碟。
 hud_info_toggleUi,Text,,顯示／隱藏此畫面的介面元素。
 hud_info_world,Text,,查看區域地圖與鄰近聚落。
 hud_lb_Almanac,Text,,年鑑
+hud_lb_Diplomacy,Text,,外交
 hud_lb_HistoricRecords,Text,,歷史紀錄
 hud_lb_Manage,Text,,管理
 hud_lb_PhotoMode,Text,,截圖模式
@@ -4999,6 +5458,7 @@ hud_lb_jobs,Text,,工作
 hud_lb_leave_map,Text,,離開
 hud_lb_leave_map_desc,Text,,召集你的商隊並離開當前地點。
 hud_lb_map,Text,,地圖預覽
+hud_lb_objectives,Text,,目標
 hud_lb_order_UrgentHaul,Text,,緊急搬運
 hud_lb_order_allow,Text,,允許
 hud_lb_order_cancel,Text,,取消
@@ -5137,6 +5597,7 @@ job_name_train_alt,Text,,戰鬥訓練
 job_name_urgenthaul,Text,,緊急搬運
 job_not_enabled,Text,,此居民已關閉執行此動作所需的工作項目
 job_overide_info,Text,,<style=AltColor><b><size=18>此工作的優先順序僅在</style> <style=DefaultRed>工作時段</style></b></size> 有效
+job_postings_in_settlement,Text,,聚落中的工作委託
 job_preferences,Text,,工作偏好
 job_priority_High,Text,,優先順序：高
 job_priority_Highest,Text,,優先順序：最高
@@ -5320,6 +5781,7 @@ lb_allow_for_production_info,Text,,切換是否可將此儲存區的資源用於
 lb_force_unequip,Text,,強制卸除配備
 lb_force_unequip_tooltip,Text,,若勾選，居民將丟棄物品欄中不符合條件的物品。
 lb_get_Started,Text,,開始
+lb_guest_bed,Text,,客房床鋪
 lb_newsletter,Text,,電子報
 lb_patch_notes,Text,,更新日誌
 lb_protector,Text,,在此範圍內，小型動物不會被狐狸或鼬等掠食者攻擊。
@@ -5328,6 +5790,7 @@ lb_self_tend,Text,,自我治療
 lb_self_tend_disabled_info,Text,,要讓居民能自我治療，必須在工作面板中啟用『治療』任務。
 lb_self_tend_info,Text,,居民會自行處理傷口，但治療品質僅為他人治療的 25%。要啟用自我治療，必須在工作面板中選取『治療』任務。
 lb_self_tend_title,Text,,允許自我治療傷口
+lb_use_draft_mount,Text,,徵召時騎乘坐騎
 lb_use_rally_points,Text,,使用集結點
 lb_use_rally_points_info,Text,,若未勾選，此居民在集結點啟動時不會被徵召。
 lb_use_rally_points_title,Text,,已分配至集結點
@@ -5391,8 +5854,14 @@ looters_heavy_very_hard,Text,,殘暴惡棍
 looters_info,Text,,當瘟疫蔓延，秩序崩壞，飢荒肆虐。傭兵、強盜貴族與流民在各地橫行，毫無約束，掠奪弱者。這些掠奪者會搶奪一切能帶走的東西，甚至肆意殺戮。
 looters_name,Text,,掠奪者
 lost_villagers,Text,,失蹤居民
+low_saturation_info,Text,,該聚落近期獲得了比平時更多的這項資源，使其價值略微降低。
+low_saturation_name,Text,,供應充裕
 low_temperature,Text,,低溫
 made_by,Text,,製作者：
+major_upate_02_capsule,Text,,外交更新
+major_upate_02_capsule_alt_01,Text,,外交
+major_upate_02_capsule_alt_02,Text,,外交
+major_upate_02_capsule_alt_03,Text,,傭兵
 male_beard_braid,Text,,鬍型 #6
 male_beard_clasic,Text,,鬍型 #7
 male_beard_goate,Text,,鬍型 #8
@@ -5417,6 +5886,8 @@ male_moustache_mutton,Text,,鬍型 #2
 male_moustache_short,Text,,鬍型 #3
 male_moustache_thick,Text,,鬍型 #4
 male_moustache_thin,Text,,鬍型 #5
+manageDefaultPreset_animal_apparel_all,Text,,所有動物裝備
+manageDefaultPreset_animal_apparel_none,Text,,無動物裝備
 manageDefaultPreset_apparel_all,Text,,全部服裝
 manageDefaultPreset_apparel_clothing_only,Text,,僅服裝
 manageDefaultPreset_apparel_none,Text,,無服裝
@@ -5485,6 +5956,7 @@ map_type_wetland,Text,,濕地
 map_type_wetland_info,Text,,水系豐富的濕地地形，植物繁茂、魚類眾多，但陸生動物與可開採資源稀少。
 map_type_wetland_narrative,Text,,旅人們穿過一片柔軟的柳林，閃亮的銀鰻在高高的蘆葦間游動，將河岸與沼澤融為一體。<random_villager> 捧起一捧清甜的河水至唇邊，滿懷感激。他們決定在此定居，並命名為 <village_name>。
 map_type_wetland_narrative_single,Text,,<name> 穿過一片柔軟的柳林，閃亮的銀鰻在高高的蘆葦間游動，將河岸與沼澤融為一體。 [他/她] 捧起一捧清甜的河水至唇邊，滿懷感激。 [他/她] 決定在此定居，並命名為 <village_name>。
+market_saturation_info,Text,,<style=Desc>此聚落的市場庫存已趨飽和，因此以下資源的交易價格可能會受到影響</style>
 mass_carried,Text,,攜帶重量
 max_stack,Text,,最大堆疊量
 max_villagers,Text,,居民上限
@@ -5592,6 +6064,8 @@ menu_furniture,Text,,家具
 menu_group,Text,,群組
 menu_health,Text,,生命值
 menu_heraldry,Text,,紋章
+menu_hire_mercenaries_description,Text,,選擇要雇用的傭兵團以協助你的下一場戰鬥。受雇傭兵將以徵召單位的形式登場。
+menu_hire_mercenaries_title,Text,,雇用傭兵
 menu_hit_points,Text,,生命值
 menu_hue,Text,,色調
 menu_hunger,Text,,食物
@@ -5625,6 +6099,11 @@ menu_main_menu,Text,,主選單
 menu_malnutrition,Text,,飽食度
 menu_map_seed,Text,,隨機種子
 menu_map_seed_placeholder,Text,,輸入任意文字
+menu_mercenary_company_hire,Text,,雇用
+menu_mercenary_company_name,Text,,名稱
+menu_mercenary_company_price,Text,,價格
+menu_mercenary_company_siege_weapons,Text,,攻城武器
+menu_mercenary_company_units,Text,,單位
 menu_migrating,Text,,遷移中
 menu_mirror_horizontal,Text,,水平翻轉
 menu_mirror_vertical,Text,,垂直翻轉
@@ -5670,6 +6149,7 @@ menu_sleep,Text,,睡眠
 menu_source,Text,,來源
 menu_starting_characters,Text,,初始角色
 menu_starting_conditions,Text,,起始條件
+menu_starting_objective,Text,,初始目標
 menu_stockplie_size,Text,,儲藏區大小
 menu_stomach,Text,,腸胃狀況
 menu_storage,Text,,儲存量
@@ -5682,28 +6162,68 @@ menu_translate_y,Text,,垂直位移
 menu_type,Text,,類型
 menu_value,Text,,價值
 menu_village_name,Text,,聚落名稱
+menu_work_for_hire_description,Text,,選擇要雇用的雇工隊伍。雇用後，他們將動身前往你的聚落，並在一段時間後抵達。
 menu_worker_name_placeholder,Text,,輸入任意名稱
 menu_workers,Text,,工人
 menu_x10,Text,,"按住 [<style=Shortcut>Control</style>] 並 <sprite=""ctrl_left_click"" index=t> <b>x10</b>"
 menu_x100,Text,,"按住 [<style=Shortcut>Shift</style>] 並 <sprite=""ctrl_left_click"" index=t> <b>x100</b>"
 menu_zone,Text,,區域
+mercenary_company_description_burgundy_dawn,Text,,這群招搖且唯利是圖的傭兵擅長以緊密的方陣作戰。他們既能護衛商隊，也能在戰場上撕裂敵軍防線。
+mercenary_company_description_dung_lords,Text,,這群百毒不侵、頑強不屈的傭兵樂意替你包辦各種髒活，無論是對水源下毒還是凶險的夜襲。
+mercenary_company_description_duskcrag_vanguard,Text,,暮岩先鋒是專精於高地防禦的山地傭兵，防線穩如泰山。一旦紮穩陣腳，敵人便休想擊潰他們。
+mercenary_company_description_gilded_marksmen,Text,,以遠距離傾瀉毀滅性箭雨而聞名，他們身上的黑白條紋制服能瞬間令敵軍聞風喪膽。
+mercenary_company_description_iron_rook_free_company,Text,,這群講究章法的攻城專家擅長打持久苦戰，在需要耐心、後勤補給與精準幾何計算的戰役中所向披靡。
+mercenary_company_description_maw_of_the_steppe,Text,,既無聲又殘酷，這群傭兵捨棄了笨重鎧甲以換取極致速度。他們以恐怖戰術聞名，許多軍隊甚至寧願花錢消災以免遭其襲擊。
+mercenary_company_description_order_of_the_cross,Text,,由一名前修士率領，這個狂熱的準宗教騎士團將神聖狂熱與冷血專業完美結合，令人膽寒。
+mercenary_company_description_sloga,Text,,這支紀律嚴明的東方精銳騎士團擁有牢不可破的羈絆。他們以絕對忠誠與從不違約而遠近馳名。
+mercenary_company_name_burgundy_dawn,Text,,勃艮第黎明
+mercenary_company_name_dung_lords,Text,,穢土領主
+mercenary_company_name_duskcrag_vanguard,Text,,暮岩先鋒
+mercenary_company_name_gilded_marksmen,Text,,鎏金神射
+mercenary_company_name_iron_rook_free_company,Text,,鐵車自由傭兵團
+mercenary_company_name_maw_of_the_steppe,Text,,荒原巨顎
+mercenary_company_name_order_of_the_cross,Text,,十字修會
+mercenary_company_name_sloga,Text,,同心騎士團
+mercenary_count_to_spawn,Text,,隊伍人數：
+mercenary_groups_available,Text,,可雇用的傭兵團：
+mercenary_left_mood_message,Text,,<name> 離開了聚落！
+mercenary_price_free,Text,,免費（單次使用）
+mercenary_price_range,Text,,<style=AltColor>傭兵價格範圍：</style><price>
+mercenary_type,Text,,雇工類型：
+mercenary_type_botanical_animal_handling,Text,,農夫
+mercenary_type_botanical_animal_handling_plural,Text,,農夫
+mercenary_type_carpentry,Text,,木匠
+mercenary_type_carpentry_plural,Text,,木匠
+mercenary_type_construction,Text,,建築工
+mercenary_type_construction_plural,Text,,建築工
+mercenary_type_culinary,Text,,廚師
+mercenary_type_culinary_plural,Text,,廚師
+mercenary_type_intellectual,Text,,學者
+mercenary_type_intellectual_plural,Text,,學者
+mercenary_type_mining,Text,,礦工
+mercenary_type_mining_plural,Text,,礦工
+mercenary_type_smithing,Text,,鐵匠
+mercenary_type_smithing_plural,Text,,鐵匠
+mercenary_type_tailoring,Text,,裁縫師
+mercenary_type_tailoring_plural,Text,,裁縫師
+mercenary_visit_gold_reward,Text,,<faction_name> 的訪客留下了一些金幣，以感謝你的鼎力相助。
 merchant_event_dialogue_barter,Text,,讓我看看你有什麼貨。
 merchant_event_dialogue_bndit_camp,Text,,我聽說在 <village_name> 附近有個強盜營地。我會盡量避開那裡。最好有人去處理他們。
 merchant_event_dialogue_default,Text,,我有一些貨物可供交易，有興趣看看嗎？
 merchant_event_dialogue_leave,Text,,離開
 merchant_event_dialogue_question_01,Text,,旅途中有遇到什麼麻煩嗎？
-merry_name_Brawler,Text,,迷人
-merry_name_Dainty,Text,,準備挖掘
+merry_name_Brawler,Text,,強大
+merry_name_Dainty,Text,,靈感湧現
 merry_name_Erudite,Text,,巧思
-merry_name_Gourmet,Text,,強大
-merry_name_GreenThumb,Text,,與獸同心
-merry_name_Hefty,Text,,機敏
-merry_name_Infirm,Text,,美食靈感
-merry_name_Vigorous,Text,,重獲新生
-merry_name_Wicche,Text,,靈感湧現
-merry_name_Winsome,Text,,巧手園藝
-merry_name_Wise,Text,,巧思
-merry_name_robust,Text,,恢復活力
+merry_name_Gourmet,Text,,美食靈感
+merry_name_GreenThumb,Text,,巧手園藝
+merry_name_Hefty,Text,,準備挖掘
+merry_name_Infirm,Text,,恢復活力
+merry_name_Vigorous,Text,,精神煥發
+merry_name_Wicche,Text,,與獸同心
+merry_name_Winsome,Text,,迷人
+merry_name_Wise,Text,,機敏
+merry_name_robust,Text,,重獲新生
 message_animal_birth,Text,,<animal> <name> 生下了幼獸。
 message_animal_died,Text,,<animal> <name> 死亡了。
 message_hit_trader,Text,,你攻擊了非敵對人士。剩餘警告次數：<hits_count> 次，超過後他們將變為敵對。
@@ -5734,6 +6254,7 @@ mod_id,Text,,模組 ID
 mod_open_local_directory,Text,,開啟資料夾
 mod_open_local_directory_info,Text,,開啟電腦上儲存此模組的本機資料夾。
 mod_tags,Text,,標籤
+mod_validator_schedule_repository,Text,,警告！\n模組 <ModName> 已過時。遊戲版本：<GameVersion>，模組版本：<ModVersion>。\n在修改過的 ScheduleModelRepository.json 中發現問題：\n存在於程式碼但缺少於 JSON 的目標：\n<goalsMissingFromJson>\n存在於 JSON 但缺少於程式碼的目標：\n<goalsMissingFromCode>\n若遊戲出現異常，請停用此模組並聯繫模組作者！
 mod_version,Text,,模組版本
 mode_info_Wavy,Text,,事件強度會出現不可預測的波動。
 mode_info_plateau,Text,,迅速上升後趨於穩定。
@@ -5763,6 +6284,12 @@ most_damage_delt,Text,,造成最多傷害者
 most_passionate,Text,,最熱衷於
 most_recent_interactions,Text,,最近互動
 most_skilled,Text,,最擅長於
+mount,Text,,騎乘
+mount_reason_must_be_pet,Text,,必須是受過訓練的寵物
+mount_reason_not_owned,Text,,屬於其他人
+mount_reason_panicked,Text,,處於恐慌狀態
+mount_reason_too_young,Text,,年紀太小
+mount_reason_wild,Text,,野生動物
 mountain_bandits_archer_easy,Text,,弓手
 mountain_bandits_archer_hard,Text,,精銳弓手
 mountain_bandits_archer_medium,Text,,熟練弓手
@@ -5808,6 +6335,7 @@ name_prod_make_clothes,Text,,縫製衣物
 name_prod_make_dummy,Text,,縫製訓練假人
 name_prod_make_hat,Text,,製作帽子
 name_prod_make_helemt,Text,,製作頭盔
+name_prod_make_horseshoe,Text,,製作馬蹄鐵
 name_prod_make_practice_target,Text,,製作靶子
 name_prod_make_shield,Text,,製作盾牌
 name_prod_make_weapon,Text,,製作武器
@@ -5850,6 +6378,7 @@ news_info_blight,Text,,指派拓荒者砍除腐壞的作物，以防病害蔓延
 news_name_beggar,Text,,乞丐來訪
 news_name_blight,Text,,作物枯萎
 news_name_broker,Text,,掮客抵達
+news_name_envoy,Text,,使節來訪
 news_name_pilgrim,Text,,朝聖者抵達
 news_name_runaway,Text,,暴力敲詐者
 news_name_scholar,Text,,遊歷學者抵達
@@ -5857,11 +6386,15 @@ news_name_shakedown,Text,,強索物資
 no_active_productions,Text,,目前無生產活動
 no_ammo_loaded,Text,,請裝填彈藥以使用此攻城武器
 no_animalparticipant_message,Text,,沒有可加入事件的家畜。
+no_available_mercenaries,Text,,目前沒有可雇用的傭兵。
 no_item_available,Text,,無法取得物品：<item_name>
+no_meleeparticipant_message,Text,,沒有可用的近戰參賽者。
+no_objectives_selected,Text,,未選擇任何目標
 no_participant_message,Text,,沒有可參加此事件的對象。
 no_piles_allowed,Text,,沒有可用的彈藥儲存堆。
 no_prisonerparticipant_message,Text,,沒有可加入事件的囚犯。
 no_production_item_queued,Text,,沒有排入生產的項目
+no_rangedparticipant_message,Text,,沒有可用的遠程參賽者。
 no_roleparticipant_message,Text,,沒有可參與此事件的角色。
 no_skill_book_message,Text,,你沒有任何教科書
 no_skilled_worker,Text,,沒有具備此技能的拓荒者
@@ -5881,6 +6414,7 @@ not_available_in_demo,Text,,試玩版中無法使用
 not_eligible_for_roles_info,Text,,此居民目前不符合任何職責資格 
 not_enough_construction_materials,Text,,缺少可運送的建材
 not_enough_free_beds,Text,,沒有空床位。請為傷者建造床鋪或臨時睡墊。
+not_enough_gold_coins,Text,,金幣不足，無法支付。
 not_enough_skill_level,Text,,無法裝備，技能等級不足
 notification_new_cropfield,Text,,新作物
 notification_new_production,Text,,新生產項目
@@ -5893,6 +6427,7 @@ oak_brethren_decorations,Text,,橡木教裝飾
 object_inside_prison_cell,Text,,<object_name> 位於牢房內，居民無法使用。
 object_size,Text,,建築尺寸
 objective_Infamy_name,Text,,暴君霸主
+objective_button_blocked_by_event,Text,,目前正在進行另一項事件（<event>）。待該事件結束後即可使用此按鈕
 objective_infamy_info,Text,,儘管已有警告，你的惡名導致地區其他陣營起義，並以消滅你的聚落為目標。
 objective_infamy_survive_attacks,Text,,存活
 objective_infamy_survive_attacks_info,Text,,在 3 波敵人的猛攻中存活下來。若成功，你將奪取終極權力，成為地區的暴君霸主。
@@ -5946,6 +6481,15 @@ objective_religious_name,Text,,朝聖中心
 objective_religious_tooltip,Text,,致力於讓你的聚落成為朝聖中心，這將使你的贖罪教堂成為大教堂。
 objective_religious_visit_relic,Text,,朝聖者傳播福音
 objective_religious_visit_relic_info,Text,,鼓勵朝聖者參觀你的聖物禮拜堂，並讚頌其作為崇拜場所的力量。
+objective_tavern_build_tavern,Text,,建造酒館
+objective_tavern_build_tavern_info,Text,,建造一間符合酒館條件的房間。
+objective_tavern_have_prestige,Text,,提升酒館聲望
+objective_tavern_have_prestige_info,Text,,將你的酒館聲望提升至所需等級。
+objective_tavern_have_taverner,Text,,指派酒館掌櫃
+objective_tavern_have_taverner_info,Text,,指派一名居民擔任酒館掌櫃。
+objective_tavern_info,Text,,建造酒館、指派酒館掌櫃並提升其聲望，以完成此目標。
+objective_tavern_name,Text,,經營酒館
+objective_tavern_tooltip,Text,,顯示你的酒館目標進度。
 objective_trade_build_market_center_marker,Text,,市集十字架
 objective_trade_build_market_center_marker_info,Text,,建造一座市集十字架紀念碑，作為你商業威望的象徵。
 objective_trade_build_merchants_stall,Text,,商人攤位
@@ -6047,8 +6591,10 @@ outside,Text,,戶外
 outsideFog,Text,,霧中的戶外
 outsideRain,Text,,雨中的戶外
 outsideSnow,Text,,雪中的戶外
+over_animal_handling_pool_limit,Text,,此居民無法將這隻動物收為寵物，原因可能是馴獸技能不足，或已達寵物收養上限。
 override_stats,Text,,覆蓋屬性
 owner_name,Text,,擁有者
+ownership_unowned,Text,,無主
 pagan_influence_100,Text,,橡木信仰 +100
 pagan_influence_50,Text,,橡木信仰 +50
 pagan_influence_unlock_in_ui,Text,,在此地區的橡木教聲望正提升中
@@ -6062,6 +6608,8 @@ passion_1_name,Text,,"熱愛 <sprite=""passion_star"" index=t>"
 passion_2_info,Text,,拓荒者在此技能上獲得的經驗值提升 4 倍。
 passion_2_name,Text,,"極度熱愛 <sprite=""passion_star"" index=t><sprite=""passion_star"" index=t>"
 passion_effector,Text,,熱情
+patron_commoner,Text,,平民常客
+patron_well_off,Text,,富裕常客
 perk_info_Ascetic,Text,,<name> 精通自律與禁慾。[他/她] 厭惡享樂，寧願住在寒冷而簡陋的房間裡。
 perk_info_Austere,Text,,<name> 精通節制與自我克制。[他/她] 常以禁食為修行，能數日不食而毫無異樣。
 perk_info_Bareknuckled,Text,,<name> 相信血肉勝於鋼鐵。[他/她] 的拳頭比多數人的刀刃還要致命毫不留情。
@@ -6232,6 +6780,8 @@ perk_name_Wildwyrd,Text,,野性宿命
 perk_name_Winsome,Text,,迷人
 perk_name_Wise,Text,,睿智
 perk_name_Workshy,Text,,愛偷懶
+pet_is_too_far_for_attack,Text,,你的寵物距離目標太遠，無法發動攻擊。
+pet_tab_no_pets,Text,,此居民目前沒有寵物。可選取寵物動物並將此居民指派為其主人，或透過<style=LinkPen>總覽面板</style>進行指派。
 philosophers_of_the_natural_order_archer_easy,Text,,弓手
 philosophers_of_the_natural_order_archer_hard,Text,,神射手
 philosophers_of_the_natural_order_archer_medium,Text,,熟練弓手
@@ -6282,11 +6832,16 @@ pile_tooltip_info_BuildingDamageVeryHigh,Text,,<style=DefaultGreen>極高建築�
 pile_tooltip_info_MissChanceHigh,Text,,<style=DefaultRed>高機率未命中敵人</style>
 pile_tooltip_info_MissChanceLow,Text,,<style=DefaultGreen>低機率未命中敵人</style>
 pile_tooltip_info_MissChanceMed,Text,,<style=DefaultOrange>中等機率未命中敵人</style>
+pile_tooltip_info_MountedDamageHigh,Text,,<style=DefaultGreen>騎乘時造成高傷害</style>
+pile_tooltip_info_MountedDamageVeryHigh,Text,,<style=DefaultGreen>騎乘時造成極高傷害</style>
+pile_tooltip_info_MountedPrecisionLow,Text,,<style=DefaultRed>騎乘時精準度較低</style>
+pile_tooltip_info_MountedSpeedLow,Text,,<style=DefaultRed>騎乘時攻擊速度較慢</style>
 pile_tooltip_info_MovementSpeedHigh,Text,,<style=DefaultRed>大幅影響移動速度</style>
 pile_tooltip_info_MovementSpeedLow,Text,,<style=DefaultOrange>輕微影響移動速度</style>
 pile_tooltip_info_MovementSpeedMed,Text,,<style=DefaultOrange>中度影響移動速度</style>
 pile_tooltip_info_Shackles,Text,,<style=DefaultOrange>用於束縛囚犯，將其變為苦工</style>
 pile_tooltip_info_Shackles2,Text,,<style=DefaultOrange>被鎖鏈束縛的囚犯行動緩慢，逃跑機率較低</style>
+pile_tooltip_info_VsMountDamageVeryHigh,Text,,<style=DefaultGreen>對坐騎造成極高傷害</style>
 pilgrim_oak,Text,,橡木教朝聖者
 pilgrim_pagan,Text,,橡木教朝聖者
 pilgrim_rest,Text,,贖罪教朝聖者
@@ -6318,6 +6873,8 @@ plant_sunlight,Text,,累積日照量
 plant_sunlight_info,Text,,植物所累積的日照量。若日照量偏低，可能導致生長遲緩；若累積日照量降至 0，植物的生命值將會慢慢流失。
 plants_around_skep,Text,,蜜蜂可用的附近植物 
 play_time,Text,,遊戲時間
+player_ambush_opportunity_load_info,Text,,你耐心地埋伏等待商人經過，準備伺機出擊。
+player_ambush_opportunity_load_title,Text,,伏擊商隊地點
 player_triggered_event_cancelled,Text,,<event_name> 已被取消
 player_triggered_event_duration,Text,,事件持續時間
 player_triggered_event_ended,Text,,<event_name> 結束，結果為：<quality_outcome>
@@ -6350,7 +6907,12 @@ point_of_interest_disabled_settlement_info,Text,,他們知道你要來，且已�
 point_of_interest_disabled_settlement_info_02,Text,,此地僅剩瓦礫，短時間內無法再居住。
 point_of_interest_explored,Text,,已探索
 point_of_interest_explored_info,Text,,派遣商隊前往此地，以取回遺留的物資
+point_of_interest_help_faction_with_skirmish,Text,,派遣你的部隊前往此處，協助 <faction_name> 的戰士擊退敵軍攻擊
+point_of_interest_not_enterable,Text,,派遣商隊前往此處交付物資
+point_of_interest_player_ambush_opportunity,Text,,派遣商隊前往此處伏擊該名商人。別忘了，一旦發動伏擊，你與該陣營的關係將會惡化
 point_of_interest_stash,Text,,派遣商隊探索此藏寶地點
+popup_mount_auto_attack,Text,,坐騎攻擊！
+popup_player_stole_mount,Text,,偷取坐騎
 popup_worker_combat_mode_changed_Aggressive,Text,,進攻模式
 popup_worker_combat_mode_changed_DraftedDefault,Text,,預設模式
 popup_worker_combat_mode_changed_DraftedHoldGround,Text,,堅守陣地
@@ -6377,6 +6939,7 @@ prioritise_chop_plant,Text,,優先砍伐：
 prioritise_close_window,Text,,優先關閉窗戶
 prioritise_convalescing,Text,,優先療養休息
 prioritise_cut_all_vegetation_plant,Text,,優先清除植物：
+prioritise_dress_animal,Text,,優先處理：穿戴動物裝備
 prioritise_escort,Text,,優先：押送至牢房
 prioritise_escort_error_no_jail_cell,Text,,目前沒有被指定為牢房的房間。請在任意房間添加監獄標記與儲藏區以轉為牢房。
 prioritise_escort_error_no_reachable_jail_cell,Text,,被指定為牢房的房間無法到達。
@@ -6709,6 +7272,8 @@ research_info_agriculture_lvl1,Text,,解鎖農作物田地，確保冬季前有�
 research_name_agriculture_lvl1,Text,,農業
 research_name_agriculture_lvl2,Text,,農業 II
 research_name_agriculture_lvl3,Text,,農業 III
+research_name_animal_armor_production_lvl1,Text,,動物製甲術
+research_name_animal_armor_production_lvl2,Text,,動物製甲術 II
 research_name_architecture_lvl1,Text,,建築學
 research_name_armor_production_lvl1,Text,,製甲術
 research_name_armor_production_lvl2,Text,,製甲術 II
@@ -6834,6 +7399,7 @@ resource_group_Ammo,Text,,彈藥
 resource_group_AmmoMultishot,Text,,投石機彈藥
 resource_group_AmmoPierce,Text,,弩砲彈藥
 resource_group_AmmoProjectile,Text,,重力拋石機彈藥
+resource_group_Animalarmor,Text,,動物裝備
 resource_group_Apparel,Text,,衣物
 resource_group_ApparelClothing,Text,,服裝
 resource_group_ApparelHeadware,Text,,帽子
@@ -7274,6 +7840,8 @@ resource_name_honey,Text,,蜂蜜
 resource_name_honey_biscuits,Text,,蜂蜜脆餅
 resource_name_honey_glazed_fruit,Text,,蜜漬水果
 resource_name_honey_glazed_vegetables,Text,,蜜汁蔬菜
+resource_name_horse_carcass,Text,,馬屍體
+resource_name_horse_head_trophy,Text,,馬首戰利品
 resource_name_human_carcass,Text,,居民屍體
 resource_name_human_carcass_old,Text,,人類屍體
 resource_name_ice_block,Text,,冰塊
@@ -7298,6 +7866,7 @@ resource_name_leather_donkey,Text,,皮革（驢）
 resource_name_leather_fox,Text,,皮革（狐狸）
 resource_name_leather_goat,Text,,皮革（山羊）
 resource_name_leather_hare,Text,,皮革（野兔）
+resource_name_leather_horse,Text,,皮革（馬）
 resource_name_leather_human,Text,,皮革（人類）
 resource_name_leather_polecat,Text,,皮革（臭鼬）
 resource_name_leather_rat,Text,,皮革（老鼠）
@@ -7519,6 +8088,8 @@ role_sergeant_description,Text,,軍士長秉持騎士精神並以鐵腕執行正
 role_sergeant_name,Text,,軍士長
 role_shaman_description,Text,,德魯伊是土地哲學與古老神靈的專家，在指定時段於橡木教神殿冥想，並接待前來的居民。他們亦會主持獻祭與儀式活動。
 role_shaman_name,Text,,德魯伊
+role_taverner_description,Text,,在指定工作時段內負責招待並服務賓客的職位
+role_taverner_name,Text,,酒館掌櫃
 role_visitor_leaving,Text,,<faction_name> 的 <role_name> 正離開你的聚落
 role_warden_description,Text,,獄卒負責監督囚犯勞動，並與他們交談以嘗試招募加入你的聚落。
 role_warden_name,Text,,獄卒
@@ -7584,6 +8155,7 @@ room_info_library,Text,,寂靜的書房，書架滿載皮革裝訂的古書，�
 room_info_medical,Text,,這裡是治療、休息與祈禱的避難所，痛苦常在，死亡近旁。
 room_info_prison_cell,Text,,關押失去自由的客人。牢固的鎖是必要的。
 room_info_roof_isolation,Text,,屋頂隔熱
+room_info_tavern,Text,,供顧客前來享用美饌與佳飲、花費金幣消費的場所
 room_info_temperature,Text,,室內溫度
 room_info_total_isolation,Text,,總體隔熱
 room_info_training,Text,,透過在此房間放置訓練裝備，這裡成為居民可以造訪以提升訓練速度的空間。
@@ -7616,12 +8188,15 @@ room_type_library,Text,,書房
 room_type_medical,Text,,醫療室
 room_type_not_found_legend,Text,,找不到此類型的房間：{type}
 room_type_prison_cell,Text,,囚室
+room_type_tavern,Text,,酒館大廳
 room_type_training,Text,,訓練室
 room_type_treasury,Text,,金庫
 room_type_workshop,Text,,工坊
 room_types_legend,Text,,房間類型圖例
 runaway_faction_wont_trade_tooltip,Text,,此派系只要 <name>，其他一概不接受。
 running_away,Text,,逃跑中
+saturation_info,Text,,該聚落的這項資源已趨飽和，導致其價值降低。
+saturation_name,Text,,市場飽和
 save_failed,Text,,儲存失敗
 save_failed_directory,Text,,無法建立儲存目錄。請嘗試僅以英文字元為聚落命名。若問題持續，請聯絡 support@foxyvoxel.io
 save_file_already_exists,Text,,已有同名存檔
@@ -7650,6 +8225,7 @@ scenario_condition_VillagerClothes,Text,,居民服裝
 scenario_condition_VillagerConstraints,Text,,居民限制
 scenario_condition_VillagerPerks,Text,,居民特長
 scenario_condition_VillagerStats,Text,,居民屬性
+scenario_condition_startingstructures,Text,,初始建築結構
 scenario_default_1_info,Text,,每位居民都曾有一段被遠遠拋下的過去，如今這支破碎的隊伍有了共同目標：一起建立新家。
 scenario_default_1_narrative,Text,,瘟疫蹂躪不列顛群島，留下滿目瘡痍。無數生命早逝，倖存者亦陷於貧困，被親眼所見的恐怖深深烙印。一切再也回不去了。\n\n在 <year> 年的<season_description>，<all_villagers> 走入荒野，依照上帝與律法的允許，主張一片屬於自己的土地。在此他們或可奠基未來；也許，希望會隨之而來。
 scenario_default_1_title,Text,,新生活
@@ -7683,7 +8259,15 @@ scenario_game_difficulty,Text,,難度
 scenario_game_mode,Text,,模式
 scenario_map_size,Text,,地圖大小
 scenario_map_type,Text,,地圖類型
+scenario_starting_structures_count,Text,,建築結構數量
+scenario_starting_structures_ownership,Text,,所有權
+scenario_starting_structures_presets,Text,,可能的建築結構
+scenario_starting_structures_voxel_types,Text,,允許的地面類型
+scenario_starting_structures_water_levels,Text,,允許的水位高度
 scenario_starting_villagers,Text,,居民
+scenario_tavern_info,Text,,帶領一群立志建造並成功經營酒館的居民展開新局。
+scenario_tavern_narrative,Text,,居民們決定在此建立一座酒館，以款待四方旅人維生。
+scenario_tavern_title,Text,,冠軍客棧
 scenario_title,Text,,情境
 schedule_default_1_title,Text,,簡單
 schedule_default_2_title,Text,,普通
@@ -7788,6 +8372,9 @@ society_of_fellows_info,Text,,由張揚的鍊金術士蓋烏斯・奧托拉努�
 society_of_fellows_name,Text,,同儕學會
 sow_recomended_time,Text,,建議播種期
 sow_tooltip_TreeStuntedInfo,Text,,<style=DefaultOrange>樹木請以行列播種，避免因過度擁擠而生長受阻。</style>
+spawn_allies_prompt_no,Text,,這次先不用
+spawn_allies_prompt_text,Text,,你的盟友已準備好回應號召，在這場襲擊中與你並肩作戰。要現在召喚他們進場嗎？這將會消耗該次人情。
+spawn_allies_prompt_yes,Text,,是的，召喚他們
 spring_description_1,Text,,春回大地之時
 spring_description_2,Text,,嚴寒退卻、宣告春臨之際
 spring_description_3,Text,,在春季
@@ -7799,7 +8386,15 @@ starting_event,Text,,起始事件
 starting_event_schedule,Text,,起始事件時程
 starting_hour,Text,,起始時刻
 starting_season,Text,,起始季節
-stat_disabled,Text,,此數值已停用；其數值不會變化，也不會帶來任何相關增益或減益。
+starting_structure_a,Text,,啤酒塔
+starting_structure_f,Text,,矮牆
+starting_structure_g,Text,,石柱
+starting_structure_ruin_a,Text,,石造廢墟
+starting_structure_ruin_b,Text,,黏土屋廢墟
+starting_structure_ruin_c,Text,,拱門遺跡
+starting_structure_ruin_d,Text,,城門樓廢墟
+starting_structure_tavern,Text,,酒館
+stat_disabled,Text,,此數值已停用。其數值不會變化，也不會帶來任何相關增益或減益。
 stat_locked,Text,,此數值已鎖定；數值不會變化，但其相關增益仍會存在。
 stat_target,Text,,目標值
 statistics_title,Text,,統計
@@ -7822,6 +8417,14 @@ structure_change_state,Text,,受指派為總管的居民會將此建築的狀態
 structure_in_water,Text,,在水中
 structure_info_uninstall,Text,,居民會拆除此建築。
 structure_info_well,Text,,井類建築只有在井筒能夠到達其下方任一層的水時才會運作。
+structure_preset_starting_structure_a,Text,,啤酒塔
+structure_preset_starting_structure_f,Text,,矮牆
+structure_preset_starting_structure_g,Text,,石柱
+structure_preset_starting_structure_ruin_a,Text,,石造廢墟
+structure_preset_starting_structure_ruin_b,Text,,黏土屋廢墟
+structure_preset_starting_structure_ruin_c,Text,,拱門遺跡
+structure_preset_starting_structure_ruin_d,Text,,城門樓廢墟
+structure_preset_starting_structure_tavern,Text,,酒館
 stunted_yeald_info,Text,,生長受阻的產量
 summer_description_1,Text,,在夏初
 summer_description_2,Text,,在仲夏時節
@@ -7881,6 +8484,9 @@ third_basic_med,Text,,「第三次降臨」兇猛掠奪者
 third_heavy_easy,Text,,「第三次降臨」暴徒
 third_heavy_hard,Text,,「第三次降臨」兇殘暴徒
 third_heavy_med,Text,,「第三次降臨」殘酷暴徒
+tooltip_assigned_mount,Text,,已指派的坐騎。若開啟「徵召時騎乘坐騎」，居民在被徵召時將會自動騎乘此動物。
+tooltip_job_not_allowed,Text,,此類型的勞工禁止執行這項工作。
+tooltip_use_draft_mount,Text,,徵召時自動騎乘
 topic_belief_1,Text,,蓋倫的教誨
 topic_belief_10,Text,,君主制
 topic_belief_11,Text,,皮爾斯・加維斯頓
@@ -7991,6 +8597,63 @@ torch_on_info,Text,,點燃時會散發熱量與光線
 torch_state_off,Text,,關
 torch_state_on,Text,,開
 total_spaces,Text,,總格數
+tournament_announce,Text,,宣布舉辦競技大會
+tournament_announce_info,Text,,受邀陣營的參賽者將在接下來的 <hours> 小時內報名參賽。
+tournament_another_is_running,Text,,另一場競技大會正在進行中。
+tournament_arena_closed,Text,,競技場目前已關閉
+tournament_arena_closed_opens_at,Text,,競技場已關閉，將於 <time> 開放
+tournament_bracket_bye,Text,,輪空
+tournament_cancel_confirm_prize_lost,Text,,確定要取消競技大會嗎？已提供的獎品將會損失。
+tournament_cancel_confirm_refund,Text,,確定要取消競技大會嗎？獎品將會退還。
+tournament_cancel_reason_animal_died,Text,,參賽者的動物死亡
+tournament_cancel_reason_arena_destroyed,Text,,競技場遭到摧毀
+tournament_cancel_reason_by_player,Text,,已由玩家取消
+tournament_cancel_reason_contestant_attacked,Text,,有參賽者遭到攻擊
+tournament_cancel_reason_too_few_contestants,Text,,參賽人數過少
+tournament_canceled_message,Text,,競技大會「<name>」已取消：<reason>。
+tournament_cant_announce,Text,,目前無法宣布舉辦競技大會。
+tournament_champion_popup,Text,,冠軍！
+tournament_contestants_count,Text,,參賽人數
+tournament_default_name_archery,Text,,<settlement>射箭錦標賽
+tournament_default_name_brawling,Text,,<settlement>格鬥錦標賽
+tournament_default_name_jousting,Text,,<settlement>長槍比武大會
+tournament_invite_factions,Text,,邀請陣營：
+tournament_invited_factions,Text,,已邀請陣營：<count>
+tournament_joust_miss,Text,,未命中！
+tournament_joust_unhorsed,Text,,<name> 落馬！
+tournament_match_joust_extra_run,Text,,，加賽回合，<hits_a> : <hits_b>
+tournament_match_joust_runs,Text,,，第 <shot>/<shots> 輪交鋒，<hits_a> : <hits_b>
+tournament_match_next,Text,,下一場：<round>，<contestant_a> 對決 <contestant_b>
+tournament_match_now,Text,,當前賽況：<round>，<contestant_a> 對決 <contestant_b>
+tournament_match_shoot_off,Text,,，決勝加射，<hits_a> : <hits_b>
+tournament_match_short,Text,,<round>：<contestant_a> 對決 <contestant_b>
+tournament_match_shots,Text,,，第 <shot>/<shots> 箭，<hits_a> : <hits_b>
+tournament_match_winner,Text,,<name> 獲勝！
+tournament_other_running_named,Text,,另一場競技大會正在舉行中：「<name>」。
+tournament_prize,Text,,獎品
+tournament_prize_animals,Text,,動物
+tournament_prize_none,Text,,無
+tournament_prize_resources,Text,,資源
+tournament_prize_text,Text,,獎品：<prize>
+tournament_prize_wealth,Text,,獎品價值：<wealth> / <min>
+tournament_round_final,Text,,決賽
+tournament_round_number,Text,,第 <number> 回合
+tournament_round_quarterfinal,Text,,八強賽
+tournament_round_semifinal,Text,,準決賽
+tournament_shot_score,Text,,<name_a>：<hits_a>，<name_b>：<hits_b>
+tournament_status_arriving,Text,,參賽者正在抵達
+tournament_status_canceled,Text,,已取消
+tournament_status_champion,Text,,冠軍：<champion>
+tournament_status_opening_ceremony,Text,,開幕儀式
+tournament_status_signed_up,Text,,已報名：<count> / <max>
+tournament_status_signups_close,Text,,報名截止剩餘時間：<time>
+tournament_time_left,Text,,<hours>時 <minutes>分
+tournament_validation_no_arena,Text,,沒有可用的競技場。
+tournament_validation_no_faction,Text,,請至少邀請一個陣營。
+tournament_validation_no_name,Text,,請為競技大會命名。
+tournament_validation_other_running,Text,,另一場競技大會正在舉行中。
+tournament_validation_prize_wealth,Text,,獎品價值必須至少達到 <min>。
+tournament_view,Text,,查看
 trade_animal_locked,Text,,此動物無法接近
 trade_balance_bargain,Text,,議價門檻
 trade_balance_desc,Text,,若平衡向右偏（有利於你的聚落），表示你索求的多於你提供的；若向左偏（有利於商人），表示你給的多於你要的。只有低於議價門檻的交易才可成立。議價門檻會受進行易貨的居民「口才」技能影響。
@@ -8031,6 +8694,7 @@ train_try_maximum,Text,,今天已對此動物嘗試過訓練
 training_skill_level_low,Text,,無法訓練，技能等級不足
 training_successful_message,Text,,訓練嘗試成功
 trap_misfire,Text,,陷阱誤觸！
+travel_expenses,Text,,旅費
 trebuchet,Text,,可移動投石機
 trebuchet2,Text,,可移動投石機
 trebuchet3,Text,,可移動投石機
@@ -8431,9 +9095,12 @@ uprade_building_info,Text,,選擇要替換的建築結構。\n部分建築結構
 uprade_building_possible,Text,,可替換項目
 uprade_building_selected,Text,,已選取
 uprade_building_title,Text,,替換建築
+use_mounts,Text,,使用坐騎
 used_for_constructing,Text,,用於建造
 used_in_production_stations,Text,,用於生產設施
 used_spaces,Text,,已用格數
+view_jobs_tooltip,Text,,工作委託
+view_jobs_tooltip_unavailable,Text,,此聚落目前沒有工作委託
 village_enemy,Text,,敵對定居點
 village_friendly,Text,,友好定居點
 village_location,Text,,定居點位置
@@ -8453,6 +9120,8 @@ villager_constraint_height_range,Text,,身高範圍
 villager_constraint_weight_range,Text,,體重範圍
 villager_constraints,Text,,居民限制
 villagers_died,Text,,陣亡居民
+visitor_dropped_gift,Text,,友善訪客留下的禮物。
+visitors_leaving,Text,,<faction_name> 的訪客正在離開。
 voxel_clay,Text,,黏土
 voxel_coal,Text,,煤炭
 voxel_dirt,Text,,土壤
@@ -8472,6 +9141,8 @@ walls_deconstruct,Text,,僅選擇牆體
 warning_choose_settler_name,Text,,請選擇居民名稱
 warning_choose_village_name,Text,,請選擇定居點名稱
 warning_message_info_AnimalRaid,Text,,一群野生動物出現在你的聚落附近。牠們幾天後會離開，因此最好不要打擾牠們，以免有人受傷。
+warning_message_info_AnimalsArrivingCountdown,Text,,一群野生動物嗅到了負傷訪客的氣味，即將闖入你的聚落。
+warning_message_info_AnimalsLeaveCountdown,Text,,具攻擊性的野生動物在一段時間後便會失去興趣並離開。
 warning_message_info_AttackCountdown,Text,,準備好你的居民，<faction_name> 正在前來。
 warning_message_info_AvailableResearch,Text,,你已獲得足夠知識，可解鎖新的研究項目。
 warning_message_info_Bleeding,Text,,在工作面板中指派『療養』，以便其他居民替他們包紮傷口並止血。
@@ -8479,6 +9150,7 @@ warning_message_info_Cold,Text,,製作適當的衣物以抵禦寒冷。
 warning_message_info_CriticalCondition,Text,,你的居民生命值偏低。休養與睡眠能幫助恢復。
 warning_message_info_DefensiveStructure,Text,,建造城垛與陷阱等防禦設施，以防禦潛在的敵軍襲擊。
 warning_message_info_EndGameEvent,Text,,你已觸發終局活動。很快地，其他人將抵達扮演他們的角色，而你將實現你的命運。
+warning_message_info_EnvoyCountdown,Text,,"一名使節已抵達你的聚落。請選取一名居民並對使節按 <sprite="ctrl_right_click" index=t>，然後選擇<b>交談</b>選項以聽取其請求。"
 warning_message_info_FinalRaidCountdown,Text,,做好準備，<faction_name> 正在前往你的聚落途中
 warning_message_info_Hunger,Text,,採收更多食物或利用營火、爐灶等設備烹煮餐點。
 warning_message_info_HunterMissingWeapon,Text,,居民被指派為獵人，但未配備遠程武器。\n請為獵人裝備遠程武器，以便狩獵。
@@ -8502,6 +9174,7 @@ warning_message_info_UnarmedVillagers,Text,,為居民配備武器，以便在遭
 warning_message_info_Unconscious,Text,,居民已失去意識，可能因傷勢或睡眠不足所致。派其他居民將他們抬至床上休養。
 warning_message_info_Warmth,Text,,讓他們待在室內，或製作適合炎熱天氣的衣物。
 warning_message_info_WinterClothes,Text,,為寒冷季節做準備，讓居民穿上保暖衣物。\n\n可在裁縫台縫製冬裝。
+warning_message_info_WorkForHireIncoming,Text,,來自 <village_name> 的雇工正朝你的聚落前來。
 warning_message_info_ambush,Text,,你的商隊遭到襲擊。請選擇應對方式，否則時間到後商隊將自動投降。
 warning_message_info_animals_hungry,Text,,你的動物飢餓。請餵食牠們，否則可能會餓死。可在年鑑中查看每種動物的食性，並確保牠們能取得合適食物堆。
 warning_message_info_beggar,Text,,一名乞丐抵達並在你的聚落中遊蕩。
@@ -8516,6 +9189,7 @@ warning_message_info_gaoler_missing,Text,,你有囚犯但無獄卒。這代表�
 warning_message_info_group_of_animals_leave,Text,,<animal> 群已離開。
 warning_message_info_group_of_animals_start,Text,,一群動物到來（<number> <animal>）
 warning_message_info_map_markers_available,Text,,你的區域地圖上有多個標記的重點地點。
+warning_message_info_mercenaries_for_hire_visiting,Text,,巡迴雇工已抵達你的聚落。與他們交談即可雇用他們為你工作。
 warning_message_info_no_role_hour,Text,,有居民的職務已指派但未設置專用時段。部分職務需在專屬時段執行。
 warning_message_info_pass_through_destroyed,Text,,有人或有東西推倒了你的圍欄
 warning_message_info_pilgrim_oak,Text,,一名橡木教朝聖者已抵達，正在祝福你的聚落 
@@ -8532,25 +9206,33 @@ warning_message_info_warden_recruit,Text,,指派居民擔任『監獄典獄長�
 warning_message_pass_through_destroyed,Text,,圍欄被突破！
 warning_message_room_created,Text,,房間已建立：<room_type>
 warning_message_short_AnimalRaid,Text,,<style=DefaultRed>敵對動物</style>
+warning_message_short_AnimalsArrivingCountdown,Text,,<style=DefaultRed>兇猛野獸來襲</style>
+warning_message_short_AnimalsLeaveCountdown,Text,,野獸即將離開
 warning_message_short_AttackCountdown,Text,,<style=DefaultRed>敵人逼近。</style>
 warning_message_short_AvailableResearch,Text,,可進行研究
-warning_message_short_Bleeding,Text,,<style=DefaultRed>居民正在流血</style>
-warning_message_short_Cold,Text,,居民受寒
+warning_message_short_Bleeding,Text,,<style=DefaultRed>正在流血</style>
+warning_message_short_Bleeding_old,Text,,<style=DefaultRed>居民正在流血</style>
+warning_message_short_Cold,Text,,受寒
+warning_message_short_Cold_old,Text,,居民受寒
 warning_message_short_CriticalCondition,Text,,<style=DefaultRed>危急狀態</style>
 warning_message_short_DefensiveStructure,Text,,強化防禦
 warning_message_short_EndGameEvent,Text,,終局活動
+warning_message_short_EnvoyCountdown,Text,,使節
 warning_message_short_FinalRaidCountdown,Text,,<style=DefaultRed>敵人正在接近。</style>
-warning_message_short_Hunger,Text,,<style=DefaultRed>居民飢餓</style>
+warning_message_short_Hunger,Text,,<style=DefaultRed>飢餓</style>
+warning_message_short_Hunger_old,Text,,<style=DefaultRed>居民飢餓</style>
 warning_message_short_HunterMissingWeapon,Text,,獵人缺少遠程武器
 warning_message_short_Idle,Text,,居民閒置中
 warning_message_short_LowStockpileFood,Text,,儲藏區食物存量不足
 warning_message_short_MealProduction,Text,,缺少餐點製作
 warning_message_short_MissingBed,Text,,床位不足
 warning_message_short_MissingStockpile,Text,,沒有資源儲放區
-warning_message_short_MoodAnnoyed,Text,,居民開始感到煩躁
+warning_message_short_MoodAnnoyed,Text,,開始感到煩躁
+warning_message_short_MoodAnnoyed_old,Text,,居民開始感到煩躁
 warning_message_short_MoodLow,Text,,<style=DefaultRed>居民心情低落</style>
 warning_message_short_MoodLowRevolt,Text,,<style=Rebellious>反叛</style>
-warning_message_short_NeedTending,Text,,<style=DefaultRed>居民傷口需處理</style>
+warning_message_short_NeedTending,Text,,<style=DefaultRed>傷口需要處理</style>
+warning_message_short_NeedTending_old,Text,,<style=DefaultRed>居民傷口需處理</style>
 warning_message_short_NegotiationCountdown,Text,,談判者
 warning_message_short_Raid,Text,,<style=DefaultRed>襲擊！</style>
 warning_message_short_RaidCountdown,Text,,<style=DefaultRed>搜索隊接近中。</style>
@@ -8558,11 +9240,15 @@ warning_message_short_Recreation,Text,,休閒活動
 warning_message_short_ResearchBench,Text,,缺少研究桌
 warning_message_short_RoomNew,Text,,房間已建立
 warning_message_short_Sleep,Text,,<style=DefaultRed>居民疲憊不堪</style>
-warning_message_short_Suffocating,Text,,<style=DefaultRed>居民正在窒息</style>
+warning_message_short_Suffocating,Text,,<style=DefaultRed>正在窒息</style>
+warning_message_short_Suffocating_old,Text,,<style=DefaultRed>居民正在窒息</style>
 warning_message_short_UnarmedVillagers,Text,,居民未武裝
-warning_message_short_Unconscious,Text,,<style=DefaultRed>居民失去意識</style>
-warning_message_short_Warmth,Text,,居民因酷熱而難受
+warning_message_short_Unconscious,Text,,<style=DefaultRed>失去意識</style>
+warning_message_short_Unconscious_old,Text,,<style=DefaultRed>居民失去意識</style>
+warning_message_short_Warmth,Text,,因酷熱而難受
+warning_message_short_Warmth_old,Text,,居民因酷熱而難受
 warning_message_short_WinterClothes,Text,,冬季將至
+warning_message_short_WorkForHireIncoming,Text,,雇工即將抵達
 warning_message_short_ambush,Text,,<style=DefaultRed>埋伏！</style>
 warning_message_short_animals_hungry,Text,,<style=DefaultRed>動物飢餓</style>
 warning_message_short_beggar,Text,,乞丐
@@ -8576,6 +9262,7 @@ warning_message_short_event_possible,Text,,可舉辦活動
 warning_message_short_fire,Text,,<style=DefaultRed>起火了！</style>
 warning_message_short_gaoler_missing,Text,,需要獄卒
 warning_message_short_map_markers_available,Text,,有可探索地點
+warning_message_short_mercenaries_for_hire_visiting,Text,,待雇勞工
 warning_message_short_no_role_hour,Text,,缺少職務時段安排
 warning_message_short_pilgrim_oak,Text,,橡木教朝聖者
 warning_message_short_pilgrim_rest,Text,,贖罪教朝聖者
@@ -8608,6 +9295,8 @@ weather_snow,Text,,降雪
 weather_thunderstorm,Text,,雷暴
 web_migration_link_text,Text,,連結
 whiped_back_name,Text,,鞭打背部
+will_leave_in,Text,,離開倒數：
+will_receive_next_wage_in,Text,,下次支薪倒數：
 window_state_closed,Text,,關閉
 window_state_open,Text,,開啟
 winter_description_1,Text,,隆冬之際
@@ -8616,6 +9305,8 @@ winter_description_3,Text,,嚴寒的季末
 winter_description_4,Text,,深冬的寒氣中
 with_default_1,Text,,與
 with_default_2,Text,,與 [他/她]
+work_for_hire_price_explanation,Text,,旅費需預先支付，而日薪則於每天早上 9 點支付
+work_for_hire_price_range,Text,,<style=AltColor>雇工價格範圍：</style><price>
 workbenchfurniture_deconstruct,Text,,僅選擇工作台／家具
 worker_action_AnimalFeederHaulingGoal,Text,,填滿飼料槽
 worker_action_AnimalFleeingIdleGoal,Text,,閒置
@@ -8684,6 +9375,8 @@ worker_action_StockpileUrgentHaulingGoal,Text,,搬運至儲藏區
 worker_action_StripCaptiveGoal,Text,,脫去囚犯物品
 worker_action_StripCarcassGoal,Text,,剝除物品
 worker_action_TakeOutFireGoal,Text,,滅火中
+worker_action_TournamentFightPositionGoal,Text,,步入競技場
+worker_action_TournamentWaitGoal,Text,,等待下一場比賽
 worker_action_TradeGoal,Text,,交易中
 worker_action_TraderIdleGoal,Text,,閒置
 worker_action_TrainingEventGoalMelee,Text,,參加訓練活動
@@ -8691,6 +9384,7 @@ worker_action_TrainingEventGoalRanged,Text,,參加訓練活動
 worker_action_TrainingEventGoalSergeant,Text,,主持訓練活動
 worker_action_UninstallBuildingGoal,Text,,拆除建築
 worker_action_WardenRoleGoal,Text,,監督勞工
+worker_action_WatchTournamentGoal,Text,,觀看競技比賽
 worker_action_attackgoal,Text,,攻擊中
 worker_action_autoequipgoal,Text,,自動裝備中
 worker_action_burybodygoal,Text,,埋葬遺體
@@ -8724,6 +9418,7 @@ worker_action_delivertailoringresourcedismantlegoal,Text,,取得待拆解物品
 worker_action_delivertailoringresourcesgoal,Text,,搬運資源
 worker_action_diggoal,Text,,採礦／挖掘中
 worker_action_drafted,Text,,徵召中
+worker_action_dressupanimalgoal,Text,,為動物穿戴裝備
 worker_action_drinkgoal,Text,,飲酒中
 worker_action_enemyselfdefensegoal,Text,,攻擊中
 worker_action_entertainmentgoal,Text,,享受娛樂
@@ -8741,6 +9436,7 @@ worker_action_huntinggoal,Text,,狩獵中
 worker_action_idlegoal,Text,,閒置
 worker_action_incaravan,Text,,旅行中
 worker_action_leavemapgoal,Text,,離開中
+worker_action_lended,Text,,外借中
 worker_action_npcidlewalkgoal,Text,,漫步
 worker_action_off_shackling,Text,,解開枷鎖
 worker_action_petAnimalGoal,Text,,與寵物互動
@@ -8769,7 +9465,12 @@ worker_action_setuptrapgoal,Text,,重設陷阱
 worker_action_shelfhaulinggoal,Text,,搬運至儲藏區
 worker_action_slaughterAnimalGoal,Text,,屠宰動物
 worker_action_sleepgoal,Text,,睡眠中
+worker_action_sleepgoalanimal,Text,,睡眠中
+worker_action_sleepgoalnpc,Text,,睡眠中
+worker_action_sleepgoalworker,Text,,睡眠中
+worker_action_stationed_at_place,Text,,駐紮在外
 worker_action_stockpilehaulinggoal,Text,,搬運至儲藏區
+worker_action_talktogoal,Text,,交談中
 worker_action_tameAnimalGoal,Text,,馴化動物
 worker_action_tendwoundsgoal,Text,,處理傷口
 worker_action_trainAnimalGoal,Text,,訓練動物
@@ -8796,6 +9497,7 @@ worker_left_mood_message,Text,,<name> 因為不滿而離開了你的聚落！
 worker_low_mood_message,Text,,<name> 現在反叛了！
 worker_mood,Text,,心情
 worker_overweight_slowdown,Text,,該居民負重過高，因此行動速度減慢。
+worker_pets_tab,Text,,寵物
 worker_skills,Text,,技能
 worker_social,Text,,社交
 worker_stance_DraftedDefault_title,Text,,預設
@@ -8847,6 +9549,7 @@ wounding_default_6,Text,,因 [他/她] 的傷口而驚慌
 wounding_default_7,Text,,立刻感覺到 [他/她] 的
 wounding_default_8,Text,,哭得不能自已，知道 [他/她] 有
 wounding_default_9,Text,,結果留下了
+wounds_need_tending_animal_info,Text,,可透過優先指派或趁動物睡眠時治療傷口
 wounds_need_tending_info,Text,,必須休息或睡眠，才能治療傷口
 wounds_need_tending_title,Text,,傷口需要處理！
 xp_cap_reached,Text,,已達每日經驗上限（<daily_xp>）。之後獲得的經驗將僅有 10% 效果。
