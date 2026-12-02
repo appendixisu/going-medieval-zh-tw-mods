@@ -33,6 +33,10 @@ Loved_name,Text,,高價搶手
 Mediocre,Text,,普通
 MoodAverage_info,Text,,隨時間變化的平均心情
 MoodAverage_title,Text,,居民心情
+PatronTier01,Text,,貧窮
+PatronTier02,Text,,普通
+PatronTier03,Text,,小康
+PatronTier04,Text,,富裕
 Piles_apply_order,Text,,資源
 PopulationCount_info,Text,,隨時間變化的居民數量
 PopulationCount_title,Text,,人口數量
@@ -495,6 +499,8 @@ animal_name_sheep,Text,,綿羊
 animal_name_water_vole,Text,,水田鼠
 animal_name_wolf,Text,,狼
 animal_pen_disabled_outside,Text,,此畜欄標記必須位於圍欄區域內才能運作。
+animal_pen_for_guests,Text,,供訪客使用
+animal_pen_for_guests_tooltip,Text,,將此畜欄保留給訪客的動物使用。訪客會將他們的坐騎與牲畜安置於此，你的居民不會在此飼養自己的動物。
 animal_pen_panel_description,Text,,選擇要飼養的動物種類。
 animal_pen_panel_title,Text,,畜欄
 animal_pest_control,Text,,害獸控制
@@ -961,7 +967,6 @@ bg_old_info_quacksalver,Text,,<name> 用戲法和拼湊的祈禱來治病，有�
 bg_old_info_quartermaster,Text,,自內維爾十字之戰對抗蘇格蘭人以來，<name> 便深知維持補給的重要。[他/她] 能包紮傷口、給人穿衣，或討價還價買個桶子，卻從未射過一支箭。
 bg_old_info_recuperant,Text,,<name> 在縫合傷口與等待呼吸回來的日子裡學會了耐心。世事滄桑， [他/她] 修得少有人察覺的沉著與韌性。
 bg_old_info_squire,Text,,<name> 打磨甲械、學會謙卑，夢想有朝一日扛起旗幟。 [他/她] 學著拭刃、受傷、早起。
-bg_old_info_tanner,Text,,<name> 懂得如何以動物腦髓，配合木灰、糞便與腐爛樹皮的秘法來鞣製皮革。要是沒有 <name>，大家就沒有鞋子、護甲或馬鞍可用。但 [他/她] 卻不太受歡迎——就工作而言，<name> 的差事實在臭不可聞。
 bg_old_info_turnkey,Text,,餵食、清掃、審問<name> 熟悉鑰匙的份量與潮草的氣味。囚犯已經嚇不倒 [他/她] 了。
 bg_old_info_tutor,Text,,若 <name> 能將[他/她]對學習的熱愛灌輸給學生，那本身就是回報。遺憾的是那些年輕的少爺都是被寵壞的小鬼，沒什麼出息。
 bg_old_info_wright,Text,,大火之後，<name> 幾乎重建了半座城。煤煙成了第二層皮膚，每根落下的樑木，都是向火焰祈禱的護符。
@@ -1029,7 +1034,6 @@ bg_old_name_quacksalver,Text,,江湖郎中
 bg_old_name_quartermaster,Text,,軍需官
 bg_old_name_recuperant,Text,,復健者
 bg_old_name_squire,Text,,侍從
-bg_old_name_tanner,Text,,鞣皮匠
 bg_old_name_turnkey,Text,,獄卒
 bg_old_name_tutor,Text,,家庭教師
 bg_old_name_wright,Text,,工匠
@@ -1275,8 +1279,8 @@ building_info_fletchers_table,Text,,備有木料、工具與繩索的工作台�
 building_info_foxy_statue,Text,,相當狡詰……
 building_info_foxy_statue2,Text,,非常像狐狸……
 building_info_gallows,Text,,橫木樑架，用以懸掛絞索。罪人於其下“起舞”，死亡陰影隨風搖曳。
-building_info_grand_ trophy_rack_wall,Text,,氣派的壁掛式大型戰利品展示架。
 building_info_grand_research_table,Text,,一張沾滿墨漬的古老厚重桌子。非常適合彙集大量手稿並參考撰寫具影響力的論文。
+building_info_grand_trophy_rack_wall,Text,,氣派的壁掛式大型戰利品展示架。
 building_info_grated_door,Text,,帶有鐵柵的門，可在開啟前先確認門外是誰或是什麼。
 building_info_grave,Text,,生命的終點於此標記。安息吧，旅人。
 building_info_hanging_canopy_decoration,Text,,固定於兩點之間的懸垂布幔，不僅能提供舒適的遮蔭，還能遮擋雨水。
@@ -1636,8 +1640,8 @@ building_name_gold_oil_lamp,Text,,油燈（金）
 building_name_gold_oil_lamp_wall,Text,,壁掛油燈（金）
 building_name_gold_torch,Text,,火炬（金）
 building_name_gold_torch_wall,Text,,壁掛火炬（金）
-building_name_grand_ trophy_rack_wall,Text,,大型戰利品掛架
 building_name_grand_research_table,Text,,宏偉研究桌
+building_name_grand_trophy_rack_wall,Text,,大型戰利品掛架
 building_name_grated_door,Text,,柵門
 building_name_grave,Text,,墳墓
 building_name_hanging_canopy_net,Text,,懸垂網篷
@@ -1986,6 +1990,7 @@ cannot_mount_reasons,Text,,無法騎乘此動物：<reasons>
 cannot_negotiate_broker_level_too_low,Text,,只有你的掮客能進行談判
 cannot_negotiate_with_leaving_npc,Text,,無法與離開中的角色談判
 cannot_negotiate_with_non_broker,Text,,只有你的掮客能進行談判
+cannot_outfit_reasons,Text,,無法為此動物裝備物品：<reasons>
 cannot_passive_production,Text,,無法優先處理被動生產
 cannot_pet_tournament_animal,Text,,牠正在參加競技大會。
 cannot_place_stockpile_on_edge,Text,,無法在地圖邊緣放置儲藏區
@@ -2162,6 +2167,38 @@ combat_block_pattern,Text,,<defender_name> 的 <armor_name> <block_description>
 combat_hit_beast_pattern,Text,,<attacker_name> <hit_action> <defender_name>
 combat_hit_pattern,Text,,<attacker_name> <hit_action> <defender_name><hit_description><with><weapon_name>
 combat_hit_unarmed_pattern,Text,,<attacker_name> <hit_action> <defender_name>
+combat_preview_armor,Text,,目標護甲
+combat_preview_base,Text,,基礎
+combat_preview_charge,Text,,衝鋒加成
+combat_preview_cover,Text,,掩體
+combat_preview_crit_chance,Text,,爆擊率
+combat_preview_damage,Text,,傷害：{0}（爆擊：{1}）
+combat_preview_damage_no_crit,Text,,傷害：{0}
+combat_preview_distance,Text,,距離（{0}）
+combat_preview_evasion,Text,,目標閃避
+combat_preview_fire_round,Text,,燃燒彈藥
+combat_preview_high_ground,Text,,高地優勢
+combat_preview_hit_chance,Text,,命中率：{0}%
+combat_preview_ladder,Text,,位於梯子上
+combat_preview_low_ground,Text,,低地劣勢
+combat_preview_min_damage,Text,,最低傷害
+combat_preview_mounted,Text,,騎乘中
+combat_preview_no_los,Text,,無視線，將先移動位置
+combat_preview_obstacles,Text,,障礙物 ×{0}
+combat_preview_other,Text,,其他
+combat_preview_perks,Text,,特長
+combat_preview_shield,Text,,目標盾牌
+combat_preview_shooter,Text,,射手
+combat_preview_skill,Text,,技能
+combat_preview_skill_level,Text,,技能等級
+combat_preview_unarmed,Text,,徒手
+combat_preview_vs_armor,Text,,武器對護甲
+combat_preview_vs_building,Text,,對建築物
+combat_preview_vs_mounted,Text,,對騎乘目標
+combat_preview_water,Text,,位於水中
+combat_preview_weapon,Text,,武器
+combat_preview_will_reposition,Text,,將先移動至合適位置
+combat_preview_wounds,Text,,傷勢
 comfort_treshold_02,Text,,非常舒適
 comfort_treshold_03,Text,,舒適
 comfort_treshold_04,Text,,不太舒適
@@ -2562,6 +2599,18 @@ dev_marketing_mode,Text,,行銷模式
 dev_menu_combat,Text,,戰鬥
 dev_mining_speed_10,Text,,挖掘速度：×10
 dev_mining_speed_reset,Text,,重設挖掘速度
+dev_music,Text,,音樂
+dev_music_enter_combat,Text,,進入戰鬥音樂
+dev_music_exit_combat,Text,,退出戰鬥音樂（尾聲）
+dev_music_play,Text,,播放音樂
+dev_music_short_gap,Text,,縮短音樂間隔（10秒）
+dev_music_short_post_combat,Text,,縮短戰後靜音（2秒）
+dev_music_skip,Text,,跳過曲目或計時器
+dev_music_state,Text,,記錄音樂狀態
+dev_music_stop,Text,,停止音樂（等待曲目或尾聲播畢）
+dev_music_stop_now,Text,,立即停止音樂（淡出）
+dev_near_camera_fade_off,Text,,近鏡頭淡出：關閉
+dev_near_camera_fade_on,Text,,近鏡頭淡出：開啟
 dev_npc_behaviour_select,Text,,選擇要設定的 NPC 行為類型：
 dev_npc_faction_select,Text,,選擇要切換的陣營
 dev_particle_DustParticles,Text,,塵埃效果 2
@@ -2674,6 +2723,7 @@ dev_pregnant,Text,,設定懷孕動物
 dev_production,Text,,生產
 dev_production_speed_max,Text,,生產速度：最大
 dev_production_speed_normal,Text,,生產速度：正常
+dev_random,Text,,隨機
 dev_random_item,Text,,隨機物品
 dev_recount_haul_piles,Text,,重新統計搬運堆放物
 dev_recount_piles,Text,,重新統計堆放物
@@ -2845,6 +2895,7 @@ dev_tooltip_mark_for_roping,Text,,標記被點擊的動物以進行繫繩。
 dev_tooltip_marketing_mode,Text,,開啟行銷模式。
 dev_tooltip_mood_minus,Text,,滑鼠點擊時使居民心情 -10。
 dev_tooltip_mood_plus,Text,,滑鼠點擊時使居民心情 +10。
+dev_tooltip_near_camera_fade,Text,,切換靠近鏡頭的建築與樹木之網點淡出效果。
 dev_tooltip_node_visualizer,Text,,更新節點可視化。
 dev_tooltip_particle,Text,,滑鼠點擊時生成選定的粒子效果。
 dev_tooltip_pathing_lines,Text,,切換路徑線偵錯顯示。
@@ -5778,6 +5829,10 @@ lastwords_default_8,Text,,滿天都是星星。
 lastwords_default_9,Text,,我告訴你我把金子藏在哪裡……
 lb_allow_for_production,Text,,允許用於生產：
 lb_allow_for_production_info,Text,,切換是否可將此儲存區的資源用於任何生產。若關閉，該資源將禁止用於生產，但仍可被消耗、搬運、裝備，或用於播種與建造等其他工作。
+lb_contestants,Text,,參賽者
+lb_contestants_from_your_settlment,Text,,來自你聚落的參賽者
+lb_contestants_from_your_settlment_info,Text,,替你的居民報名，讓他們也能參加競技大會
+lb_contestants_in_progress,Text,,參賽者尚未報名此競技大會
 lb_force_unequip,Text,,強制卸除配備
 lb_force_unequip_tooltip,Text,,若勾選，居民將丟棄物品欄中不符合條件的物品。
 lb_get_Started,Text,,開始
@@ -5980,6 +6035,7 @@ menu_TemperatureHot,Text,,高溫
 menu_accessories,Text,,飾品
 menu_action_alt_select_active,Text,,"按住 [<style=Shortcut>Alt</style>] 並 <sprite=""ctrl_left_click"" index=t>，查看更多資訊"
 menu_action_attack,Text,,"<sprite=""ctrl_left_click"" index=t> 點擊目標以 <style=DefaultBlue>攻擊</style>"
+menu_action_chandelier,Text,,"<sprite=""ctrl_left_click"" index=t> 點擊<style=DefaultBlue>橫樑</style>以放置"
 menu_action_click_layer,Text,,"<sprite=""ctrl_left_click"" index=t> 點擊任意物件或地面 \n可跳至該 <style=DefaultBlue>層級</style>"
 menu_action_dismiss,Text,,"<sprite=""ctrl_right_click"" index=t> 以取消"
 menu_action_order_hunt_area,Text,,"<sprite=""ctrl_left_click"" index=t> + 拖曳以標記區域內的多隻動物"
@@ -6551,6 +6607,7 @@ options_enviroment_particles,Text,,環境粒子效果
 options_enviroment_particles_info,Text,,像樹葉、樹枝被砍落後飛散，塵土隨風飄揚。天氣效果如雨或霧不受影響。
 options_fullscreen,Text,,全螢幕
 options_game,Text,,遊戲
+options_globalIllumination,Text,,全域照明
 options_graphics,Text,,圖像
 options_grass_toggle,Text,,草地
 options_hover_intensity,Text,,懸停視覺效果不透明度
@@ -6609,7 +6666,31 @@ passion_2_info,Text,,拓荒者在此技能上獲得的經驗值提升 4 倍。
 passion_2_name,Text,,"極度熱愛 <sprite=""passion_star"" index=t><sprite=""passion_star"" index=t>"
 passion_effector,Text,,熱情
 patron_commoner,Text,,平民常客
+patron_expected_hospitality,Text,,期望款待
+patron_has_given_prestige,Text,,已提供聲望
+patron_has_paid,Text,,已支付
+patron_leave_in_the_morning,Text,,清晨
+patron_max_prestige,Text,,滿意時最高聲望
+patron_min_bed_comfort,Text,,最低床鋪舒適度
+patron_min_drink_quality,Text,,最低飲品品質
+patron_min_food_quality,Text,,最低食物品質
+patron_pay_per_bed,Text,,每張床鋪費用
+patron_pay_per_drink,Text,,每杯飲品費用
+patron_pay_per_meal,Text,,每份餐點費用
+patron_requirement_alcohol,Text,,飲用酒水
+patron_requirement_bed,Text,,在床上入睡
+patron_requirement_chapel,Text,,在 {0} 祈禱
+patron_requirement_entertainment,Text,,享受娛樂
+patron_requirement_faith,Text,,祈禱
+patron_requirement_food,Text,,進食食物
+patron_requirement_meal,Text,,享用正餐
+patron_requirement_petanimal,Text,,撫摸動物
+patron_requirement_specificentertainment,Text,,指定娛樂：{0}
+patron_tier,Text,,常客等級
 patron_well_off,Text,,富裕常客
+patron_will_give_prestige,Text,,將提供聲望
+patron_will_leave_after,Text,,預計離開時間
+patron_will_pay,Text,,預計支付
 perk_info_Ascetic,Text,,<name> 精通自律與禁慾。[他/她] 厭惡享樂，寧願住在寒冷而簡陋的房間裡。
 perk_info_Austere,Text,,<name> 精通節制與自我克制。[他/她] 常以禁食為修行，能數日不食而毫無異樣。
 perk_info_Bareknuckled,Text,,<name> 相信血肉勝於鋼鐵。[他/她] 的拳頭比多數人的刀刃還要致命毫不留情。
@@ -6825,6 +6906,9 @@ pile_tooltip_info_AttckSpeedMed,Text,,<style=DefaultOrange>中等攻擊速度</s
 pile_tooltip_info_BonusAgainstSun,Text,,<style=DefaultGreen>可抵禦強烈日曬</style>
 pile_tooltip_info_BonusHigherGround,Text,,<style=DefaultGreen>從高地攻擊時獲得加成</style>
 pile_tooltip_info_BonusOnLadders,Text,,<style=DefaultGreen>在梯子上時獲得額外爆擊率</style>
+pile_tooltip_info_BonusSpeed,Text,,<style=DefaultGreen>提升坐騎移動速度</style>
+pile_tooltip_info_BonusToChargeDamage,Text,,<style=DefaultGreen>提升騎手衝鋒攻擊的額外傷害</style>
+pile_tooltip_info_BonusToThrowingOff,Text,,<style=DefaultGreen>降低騎手被甩落坐騎的機率</style>
 pile_tooltip_info_BuildingDamageHigh,Text,,<style=DefaultGreen>高建築傷害</style>
 pile_tooltip_info_BuildingDamageLow,Text,,<style=DefaultGreen>低建築傷害</style>
 pile_tooltip_info_BuildingDamageMed,Text,,<style=DefaultOrange>中等建築傷害</style>
@@ -6911,6 +6995,7 @@ point_of_interest_help_faction_with_skirmish,Text,,派遣你的部隊前往此�
 point_of_interest_not_enterable,Text,,派遣商隊前往此處交付物資
 point_of_interest_player_ambush_opportunity,Text,,派遣商隊前往此處伏擊該名商人。別忘了，一旦發動伏擊，你與該陣營的關係將會惡化
 point_of_interest_stash,Text,,派遣商隊探索此藏寶地點
+popup_charge_bonus,Text,,衝鋒加成 +{0}%
 popup_mount_auto_attack,Text,,坐騎攻擊！
 popup_player_stole_mount,Text,,偷取坐騎
 popup_worker_combat_mode_changed_Aggressive,Text,,進攻模式
@@ -6925,6 +7010,9 @@ precision_falloff,Text,,距離造成的精準度衰減
 precision_weapon,Text,,所裝備武器的精準度
 predators_cant_attack,Text,,無法被掠食者攻擊
 preset_name_weapon_melee_twohanded,Text,,雙手武器
+prestige_research_points,Text,,聲望點數
+prestige_research_points_info,Text,,透過提升酒館的聲望等級獲得，可用於解鎖酒館研究項目。
+prestige_research_points_next_level,Text,,距離下一聲望等級進度：{0}/{1}
 priest_visitor_1,Text,,牧師
 prioritise_always_open_door,Text,,優先開啟門
 prioritise_animal_harvest,Text,,優先採收動物資源
@@ -7267,6 +7355,7 @@ research_available,Text,,可用
 research_available_error,Text,,可用書籍不足
 research_available_info,Text,,可用於解鎖新研究項目的書籍數量。
 research_available_info_negative,Text,,可用數量為負，代表你的知識書籍已遺失。你需要重新取得相同數量的書籍才能開始新研究。
+research_available_prestige_points_error,Text,,可用聲望點數不足
 research_books,Text,,研究書籍
 research_info_agriculture_lvl1,Text,,解鎖農作物田地，確保冬季前有穩定的糧食供應。
 research_name_agriculture_lvl1,Text,,農業
@@ -7287,6 +7376,7 @@ research_name_beekeeping_lvl1,Text,,養蜂術
 research_name_blacksmithing_lvl1,Text,,鍛造術
 research_name_brewing_lvl1,Text,,釀造術
 research_name_cartography,Text,,地圖製作
+research_name_chandeliers_01,Text,,吊燈
 research_name_chemistry_lvl1,Text,,化學 I
 research_name_chemistry_lvl2,Text,,化學 II
 research_name_clay_brick_production_lvl1,Text,,製磚術
@@ -7312,6 +7402,8 @@ research_name_furniture_lvl1,Text,,家具製作
 research_name_furniture_lvl2,Text,,家具製作 II
 research_name_furniture_lvl3,Text,,家具製作 III
 research_name_furniture_lvl4,Text,,家具製作 IV
+research_name_hanging_decorations_01,Text,,懸掛裝飾
+research_name_horn_lanterns_01,Text,,角燈
 research_name_ice_production_lvl1,Text,,製冰術
 research_name_incendiary_ammunition,Text,,燃燒彈藥
 research_name_iron_constructions_lvl1,Text,,鐵製建築
@@ -7324,6 +7416,7 @@ research_name_merchant_structure_01,Text,,商人建築 I
 research_name_merchant_structure_02,Text,,商人建築 II
 research_name_merchant_structure_03,Text,,商人建築 III
 research_name_metal_art_01,Text,,鍍銀技術
+research_name_oil_lamps_01,Text,,油燈
 research_name_oil_press_lvl1,Text,,壓油術
 research_name_painting_01,Text,,繪畫
 research_name_preserving_food_lvl1,Text,,食物保存
@@ -7344,15 +7437,30 @@ research_name_strategy_equipment_lvl1,Text,,戰略建築 I
 research_name_strategy_equipment_lvl2,Text,,戰略建築 II
 research_name_swords_lvl2,Text,,製劍術
 research_name_tapestry_01,Text,,掛毯織造
+research_name_tavern_archery_contest_01,Text,,射箭競賽
+research_name_tavern_bar_01,Text,,酒館櫃台
+research_name_tavern_bards_stage_01,Text,,吟遊詩人舞台
+research_name_tavern_hall_of_champions_01,Text,,冠軍大廳
+research_name_tavern_jousting_01,Text,,長槍比武
+research_name_tavern_lists_01,Text,,比武場地
+research_name_tavern_noble_stands_01,Text,,貴族看台
+research_name_tavern_sign_01,Text,,酒館招牌
+research_name_tavern_taproom_01,Text,,飲酒廳
 research_name_terraforming,Text,,地形改造
 research_name_terraforming_alt,Text,,景觀改造
 research_name_training_equipment_lvl1,Text,,戰鬥訓練裝備
 research_name_trophy,Text,,戰利品掛飾
+research_name_wall_panels_01,Text,,護牆板
+research_name_wall_panels_02,Text,,華麗內裝
 research_name_war_machines_lvl1,Text,,攻城器械 I
 research_name_war_machines_lvl2,Text,,攻城器械 II
 research_name_woodwork_lvl1,Text,,木工技術
 research_name_woodwork_lvl2,Text,,木工技術 II
 research_panel_unlocked,Text,,你已解鎖研究面板。
+research_prestige_points_allocated_info,Text,,已用於解鎖酒館研究的聲望點數
+research_prestige_points_available_info,Text,,可用於解鎖新酒館研究的聲望點數
+research_tab_tavern,Text,,酒館
+research_tab_village,Text,,聚落
 reserved_by,Text,,預留者
 reserved_spaces,Text,,預留空間
 resource_categories,Text,,資源分類
@@ -8471,6 +8579,27 @@ tame_try_maximum,Text,,今天已對此動物嘗試過馴服
 tameable,Text,,可馴化
 tameable_info,Text,,馴服嘗試成功的機率（執行馴服的居民也會乘上此機率）
 taming_skill_level_low,Text,,無法馴服，技能等級不足
+tavern_expected_patrons_per_day,Text,,每日預計常客數
+tavern_expected_requirements_per_day,Text,,預計常客需求
+tavern_prestige_level,Text,,聲望等級 {0}
+tavern_prestige_max_level,Text,,最高聲望等級
+tavern_summary_drinks_drunk,Text,,今日飲酒數量
+tavern_summary_gold_earned,Text,,總計獲得金幣
+tavern_summary_guests,Text,,今日賓客總數
+tavern_summary_meals_eaten,Text,,今日用餐數量
+tavern_summary_prestige_earned,Text,,總計獲得聲望
+tavern_summary_title,Text,,每日結算摘要
+tavern_summary_unpaid_order,Text,,常客 {0} 對供應的 {1} 不滿意，拒絕付款
+tavern_summary_unsatisfied_alcohol,Text,,對酒水不滿意：{0}
+tavern_summary_unsatisfied_bed,Text,,對床鋪不滿意：{0}
+tavern_summary_unsatisfied_chapel,Text,,無法在 {1} 祈禱：{0}
+tavern_summary_unsatisfied_entertainment,Text,,對娛樂不滿意：{0}
+tavern_summary_unsatisfied_faith,Text,,無法祈禱：{0}
+tavern_summary_unsatisfied_food,Text,,對食物不滿意：{0}
+tavern_summary_unsatisfied_meal,Text,,對正餐不滿意：{0}
+tavern_summary_unsatisfied_petanimal,Text,,無法撫摸動物：{0}
+tavern_summary_unsatisfied_specificentertainment,Text,,對指定娛樂不滿意：{0}
+tavern_summary_warnings,Text,,警告
 temperature_out_of_range,Text,,溫度不適宜
 tended_wounds_pattern,Text,,<agent_name> 照料了 <target_name> 的傷口
 thermal_emission,Text,,熱量輸出
@@ -8597,7 +8726,10 @@ torch_on_info,Text,,點燃時會散發熱量與光線
 torch_state_off,Text,,關
 torch_state_on,Text,,開
 total_spaces,Text,,總格數
+tournament_active_warning,Text,,競技大會
+tournament_active_warning_tooltip,Text,,<tournament_name> 正在舉行中。點擊以選取競技場。
 tournament_announce,Text,,宣布舉辦競技大會
+tournament_announce_competitor_count,Text,,<count>（+<settlers> 名居民）
 tournament_announce_info,Text,,受邀陣營的參賽者將在接下來的 <hours> 小時內報名參賽。
 tournament_another_is_running,Text,,另一場競技大會正在進行中。
 tournament_arena_closed,Text,,競技場目前已關閉
@@ -8613,6 +8745,8 @@ tournament_cancel_reason_too_few_contestants,Text,,參賽人數過少
 tournament_canceled_message,Text,,競技大會「<name>」已取消：<reason>。
 tournament_cant_announce,Text,,目前無法宣布舉辦競技大會。
 tournament_champion_popup,Text,,冠軍！
+tournament_contestant_animal_cant_reach,Text,,<settler> 的坐騎 <animal> 無法前往 <tournament_name> 的競技場！
+tournament_contestant_cant_reach,Text,,<settler> 無法前往 <tournament_name> 的競技場！
 tournament_contestants_count,Text,,參賽人數
 tournament_default_name_archery,Text,,<settlement>射箭錦標賽
 tournament_default_name_brawling,Text,,<settlement>格鬥錦標賽
@@ -8641,6 +8775,9 @@ tournament_round_number,Text,,第 <number> 回合
 tournament_round_quarterfinal,Text,,八強賽
 tournament_round_semifinal,Text,,準決賽
 tournament_shot_score,Text,,<name_a>：<hits_a>，<name_b>：<hits_b>
+tournament_signup_settlers_full,Text,,最多只能有 <max> 名居民報名。
+tournament_signup_warning,Text,,競技大會報名
+tournament_signup_warning_tooltip,Text,,參賽者正在報名參加 <tournament_name>。點擊以檢視競技大會。
 tournament_status_arriving,Text,,參賽者正在抵達
 tournament_status_canceled,Text,,已取消
 tournament_status_champion,Text,,冠軍：<champion>
@@ -9145,6 +9282,7 @@ warning_message_info_AnimalsArrivingCountdown,Text,,一群野生動物嗅到了�
 warning_message_info_AnimalsLeaveCountdown,Text,,具攻擊性的野生動物在一段時間後便會失去興趣並離開。
 warning_message_info_AttackCountdown,Text,,準備好你的居民，<faction_name> 正在前來。
 warning_message_info_AvailableResearch,Text,,你已獲得足夠知識，可解鎖新的研究項目。
+warning_message_info_AvailableTavernResearch,Text,,你已獲得足夠聲望點數，可解鎖新的酒館研究項目。
 warning_message_info_Bleeding,Text,,在工作面板中指派『療養』，以便其他居民替他們包紮傷口並止血。
 warning_message_info_Cold,Text,,製作適當的衣物以抵禦寒冷。
 warning_message_info_CriticalCondition,Text,,你的居民生命值偏低。休養與睡眠能幫助恢復。
@@ -9210,6 +9348,7 @@ warning_message_short_AnimalsArrivingCountdown,Text,,<style=DefaultRed>兇猛野
 warning_message_short_AnimalsLeaveCountdown,Text,,野獸即將離開
 warning_message_short_AttackCountdown,Text,,<style=DefaultRed>敵人逼近。</style>
 warning_message_short_AvailableResearch,Text,,可進行研究
+warning_message_short_AvailableTavernResearch,Text,,可進行酒館研究（<tavern_research_count>）
 warning_message_short_Bleeding,Text,,<style=DefaultRed>正在流血</style>
 warning_message_short_Bleeding_old,Text,,<style=DefaultRed>居民正在流血</style>
 warning_message_short_Cold,Text,,受寒
@@ -9555,3 +9694,4 @@ wounds_need_tending_title,Text,,傷口需要處理！
 xp_cap_reached,Text,,已達每日經驗上限（<daily_xp>）。之後獲得的經驗將僅有 10% 效果。
 zone_info_cropfield,Text,,用於種植糧食或其他資源的區域。
 zone_name_cropfield,Text,,農田
+уже уходит,Text,,離開中
